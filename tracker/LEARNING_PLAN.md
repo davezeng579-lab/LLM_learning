@@ -1,0 +1,252 @@
+# 🎯 LLM 从 0 到 1 学习计划
+
+> 基于 [`mini_transformer_lm.py`](../code/src/mini_transformer_lm.py)（≈450 行 NumPy 纯手写 GPT）的系统学习路线。
+> 配套追踪器：[`LEARNING_TRACKER.md`](LEARNING_TRACKER.md)（34 个话题 + checkbox）
+
+---
+
+## 〇、学习前准备
+
+### 先修知识
+
+| 知识 | 最低要求 | 推荐资源 |
+|:-----|:--------|:--------|
+| Python | 能读写函数、类、numpy 基础 | — |
+| 线性代数 | 理解矩阵乘法 (`@`)、转置、点积 | 3Blue1Brown 线性代数 |
+| 概率论 | 理解概率分布、softmax | — |
+| 微积分 | 理解链式法则（偏导数） | — |
+
+### 环境准备
+
+```bash
+git clone <this-repo>
+cd LLM_learning
+python3 -m pip install numpy
+./run_demo.sh          # 一键训练 + 生成
+```
+
+### 学习原则
+
+> 🔑 **每学一个概念，必须：看懂公式 → 找到代码 → 跑通 Demo → 勾选 tracker**
+
+---
+
+## 一、第一阶段：Loss 与梯度（1-2 天）
+
+**目标：理解模型如何衡量"对错"，以及梯度从何而来。**
+
+### 话题清单
+
+- [x] 1.1 `cross_entropy_with_grad` — 交叉熵损失 & 梯度
+- [x] 1.2 `dlogits` — 反向传播的"第一棒"
+- [x] 1.3 `grads['Wlm'] = h2ᵀ @ dlogits` — LM Head 的梯度
+- [ ] 1.4 Softmax 的数学推导 — 为什么 softmax + cross_entropy 的梯度这么简洁？
+
+### 配套 Demo
+
+| Demo | 内容 | 命令 |
+|:-----|:-----|:-----|
+| [`demo_cross_entropy.py`](../code/test/demo_cross_entropy.py) | 自信正确 vs 自信错误 vs 不确定三场景 loss 对比 | `python3 code/test/demo_cross_entropy.py` |
+| [`demo_dlogits.py`](../code/test/demo_dlogits.py) | dlogits 逐步手算 + 三种场景梯度大小 | `python3 code/test/demo_dlogits.py` |
+
+### 关键公式
+
+```
+dlogits = (softmax(logits) - one_hot(target)) / N
+         ─────────────────   ──────────────
+              预测概率         正确答案标记(0/1)
+
+规则: 正确答案位置梯度 < 0 (增大logit)
+      错误答案位置梯度 > 0 (减小logit)
+```
+
+---
+
+## 二、第二阶段：手动反向传播（2-3 天）
+
+**目标：理解从 loss 到 embedding 的完整梯度链路。**
+
+### 话题清单
+
+- [x] 2.1 `loss_and_grads` 全流程 — forward 拿 cache → 逐层手动链式法则
+- [x] 2.2 残差连接的梯度三规则 — 复制(分叉) + 累加(汇聚) + 不覆盖
+- [x] 2.3 ReLU 的梯度 — `dff_pre = dff × (ff_pre > 0)`
+- [x] 2.4 `add.at(tok_emb, idx, dx)` — token 重复出现时的梯度累加
+- [ ] 2.5 Softmax 的反向传播 — `dscores = att × (datt - Σ(datt×att))` 推导
+
+### 配套 Demo
+
+| Demo | 内容 | 命令 |
+|:-----|:-----|:-----|
+| [`demo_loss_and_grads.py`](../code/test/demo_loss_and_grads.py) | 手动反向传播 + finite difference 数值梯度校验 | `python3 code/test/demo_loss_and_grads.py` |
+
+### 核心链路
+
+```
+dlogits → Wlm → dh2 → 残差②分叉 → FFN(W2→ReLU→W1) + dh
+                                  → 残差①分叉 → Attention(Wo→softmax→QKV) + dx
+                                              → tok_emb
+```
+
+### 残差梯度三规则
+
+```
+规则① 复制：h = x + proj → dx = dh, dproj = dh  (一分为二)
+规则② 累加：dx += dq·Wqᵀ + dk·Wkᵀ + dv·Wvᵀ       (多路汇聚)
+规则③ 不覆盖：两条路径走不同的子层，梯度天然正交
+```
+
+---
+
+## 三、第三阶段：模型架构逐层理解（3-4 天）
+
+**目标：理解 Transformer 的每一层在做什么、为什么这样设计。**
+
+### 话题清单
+
+- [x] 3.1 Embedding 层 — `tok_emb` 查表 + `pos_emb` 切片 + 为什么加法而非拼接
+- [x] 3.2 Q / K / V 投影 — `@` 矩阵乘法 + Wq≠Wk≠Wv 的不对称设计
+- [x] 3.3 Scaled Dot-Product Attention — `QKᵀ/√c` + causal mask + softmax 归一化
+- [x] 3.4 Output Projection + Residual ① — `h = x + proj`
+- [x] 3.5 Feed-Forward Network — `h → W1 → ReLU → W2 → ff_out`，维度 `c → h → c`
+- [ ] 3.6 为什么是 ReLU 而非 GELU/Swish？
+
+### 配套 Demo
+
+| Demo | 内容 | 命令 |
+|:-----|:-----|:-----|
+| [`demo_embedding.py`](../code/test/demo_embedding.py) | tok_emb + pos_emb 查表 & 加法全过程 | `python3 code/test/demo_embedding.py` |
+| [`demo_qkv_projection.py`](../code/test/demo_qkv_projection.py) | x@Wq 手算验证 & QKV 三角色直觉 | `python3 code/test/demo_qkv_projection.py` |
+
+### 架构文档
+
+| 文档 | 内容 |
+|:-----|:-----|
+| [`model_architecture.md`](model_architecture.md) | Mermaid 流程图：Forward 全流程、残差梯度流、维度变化、参数总览、Causal Mask |
+
+---
+
+## 四、第四阶段：训练与数据流（2-3 天）
+
+**目标：理解训练数据如何组织、X 和 Y 的关系、超参数如何影响训练。**
+
+### 话题清单
+
+- [x] 4.1 `batch` vs `steps` — batch 是并行句数，steps 是每句 token 数
+- [x] 4.2 自监督 — X 和 Y 来自同一文本，Y = X 右移一位
+- [x] 4.3 `c = embed_dim` — 贯穿全文的"管道宽度"
+- [x] 4.4 训练规模实验 — steps/embed_dim/语料对效果的影响
+- [ ] 4.5 Tokenizer (`CharTokenizer`) — 字符级分词 vs BPE
+- [ ] 4.6 Adam 优化器 — 动量 + 自适应学习率
+- [ ] 4.7 梯度裁剪 (`clip_grad_norm`) — 防止梯度爆炸
+
+### 自监督原理
+
+```python
+# sample_batch() — mini_transformer_lm.py L407-414
+ids = [A, B, C, D, E, F, G, H, ...]    # 整段文本编码
+x = ids[i : i + block_size]             # 前 N 个 token = 输入
+y = ids[i+1 : i + block_size + 1]       # 右移一位 = 标签
+```
+
+> 📌 **不需要人工标注。GPT 能吞下全网文本，就是因为标签是免费的。**
+
+### 当前实验参数
+
+| 参数 | 值 | 说明 |
+|:-----|:---|:-----|
+| `steps` | 3000 | 训练迭代次数 |
+| `embed_dim` | 128 | token 向量维度 |
+| `hidden_dim` | 256 | FFN 隐藏层（扩张比 2x） |
+| `block_size` | 64 | 上下文窗口 |
+| `batch_size` | 16 | 并行段数 |
+| 总参数 | ≈0.8M | — |
+| 训练语料 | 水滸傳原文 + QA 格式语料 | `data/train_data/` |
+
+---
+
+## 五、第五阶段：生成与推理（1-2 天）
+
+**目标：理解模型如何从 prompt 出发，一个字一个字地生成文本。**
+
+### 话题清单
+
+- [ ] 5.1 Temperature 采样 — `t→0` 贪婪确定性，`t→∞` 随机
+- [ ] 5.2 Top-K 采样 — 只从概率最高的 K 个 token 中选
+- [ ] 5.3 自回归生成 — 预测 → 拼回输入 → 再预测 → 循环
+
+### 代码位置
+
+```python
+# mini_transformer_lm.py L351-L373
+next_logits = logits[0, -1] / max(temperature, 1e-6)  # Temperature
+keep = np.argpartition(next_logits, -top_k)[-top_k:]   # Top-K
+next_id = int(self.rng.choice(vocab_size, p=probs))    # 采样
+ids.append(next_id)                                     # 拼回输入
+```
+
+---
+
+## 六、第六阶段：进阶话题（按需学习）
+
+**目标：理解当前模型的局限，以及真实 LLM 做了什么来克服它们。**
+
+### 推荐学习顺序（按价值排序）
+
+| 优先级 | 话题 | 学习价值 | 预计时间 |
+|:------:|:-----|:--------|:--------|
+| 🔥 | **Multi-Head Attention** | 理解"多个头关注不同模式"不是魔法 | 1-2 天 |
+| 🔥 | **LayerNorm + 多层堆叠** | 亲眼看到加深→变强→但更难训练 | 1-2 天 |
+| ⭐ | **GELU + Dropout** | 理解真实 GPT 不用 ReLU 的原因 | 0.5 天 |
+| ⭐ | **BPE Tokenizer** | 子词分词，大幅提升语义密度 | 1 天 |
+| ⭐ | **学习率调度器** | Warmup + Cosine Decay | 0.5 天 |
+| 💡 | **PyTorch 重写** | `loss.backward()` 自动求导 | 2-3 天 |
+| 💡 | **训练更大模型** | 增大 embed_dim / 层数 / 数据量 | 按需 |
+
+### 每阶段标准动作
+
+```
+1. 修改 mini_transformer_lm.py → 实现新特性
+2. 创建 demo_xxx.py → 手算验证理解
+3. 小规模训练对比 → 跑前后 loss 对比
+4. 记录到 EXPERIMENTS.md → 填一行实验记录
+5. 更新 model_architecture.md → 补充新结构到流程图
+6. 勾选 LEARNING_TRACKER.md → 标记进度
+```
+
+---
+
+## 七、当前已发现的关键规律
+
+1. **embed_dim 从 96→128, hidden_dim 从 96→256**：loss 从 0.85 降至 0.31
+2. **语料格式统一**：`問：...答：...` 格式比散乱 Q&A 效果好得多
+3. **block_size 从 32→64**：让模型抓取更完整的 Q&A 上下文
+4. **偶有幻觉**：训练数据中高频共现的角色会被模型混淆（如"王进就是高俅"）
+5. **模型不是理解，是统计**：没见过的问法不会答，说明只是模式匹配而非推理
+6. **残差连接是深层网络的关键**：梯度不会在某层衰减到 0
+
+---
+
+## 八、文件导航
+
+```
+LLM_learning/
+├── code/src/mini_transformer_lm.py  ← 🔥 核心源码
+├── code/test/demo_*.py (5个)        ← 🧪 配套验证 Demo
+├── code/lib/model_architecture.py   ← ASCII 架构图
+├── tracker/
+│   ├── LEARNING_TRACKER.md          ← 🗺️ 34 个话题 + checkbox
+│   ├── LEARNING_PLAN.md             ← 📖 本文件
+│   ├── EXPERIMENTS.md               ← 🧪 实验记录
+│   └── model_architecture.md        ← 📐 Mermaid 架构图
+├── data/train_data/                 ← 📝 训练语料
+├── README.md                        ← 📖 项目入口
+├── AGENTS.md                        ← 🤖 Agent 协作规范
+└── run_demo.sh                      ← 🚀 一键训练+生成
+```
+
+---
+
+> 💡 **使用建议**：跟着阶段顺序走，每个 Demo 跑通后再进下一阶段。LEARNING_TRACKER.md 勾 checkbox 会给你正反馈。
+>
+> 最后更新：2026-05-30

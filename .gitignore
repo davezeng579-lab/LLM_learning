@@ -5,7 +5,8 @@ __pycache__/
 venv/
 .DS_Store
 
-# Training corpora can grow large; keep them local unless explicitly whitelisted.
-data/train_data/*
-!data/train_data/.gitkeep
-!data/train_data/README.md
+# Checkpoints are large binary files
+checkpoints/*.npz
+
+# Generated/merged training file — source corpora in train_data/ are tracked
+data/train_data/all_train.txt

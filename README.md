@@ -113,11 +113,15 @@ python3 code/src/mini_transformer_lm.py generate --prompt "史進"
 
 ## 当前实验设置
 
-已完成一轮增强实验：
-
-1. `steps` 从 220 改到 1000，让模型多更新参数。
-2. `embed_dim` 从 48 改到 96，让每个 token 的向量表示更宽。
-3. `data/train_data/` 换成 Project Gutenberg 公版《水滸傳》正文片段，训练文本从几百字增加到一万多字。
+| 参数 | 值 | 说明 |
+|:-----|:---|:-----|
+| `steps` | 3000 | 训练迭代次数 |
+| `batch_size` | 16 | 每次并行处理 16 段 |
+| `block_size` | 64 | 上下文窗口 64 个字符 |
+| `embed_dim` | 128 | token 向量维度 |
+| `hidden_dim` | 256 | FFN 隐藏层维度（扩张比 2x） |
+| 总参数量 | ≈ 0.8M | 约 80 万参数 |
+| 训练语料 | `data/train_data/` | 水滸傳原文 + QA 格式语料
 
 ## 下一步学习路线
 

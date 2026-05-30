@@ -183,16 +183,19 @@ LLM_learning/
 ├── run_demo.sh                 ← 🚀 一键训练+生成
 ├── requirements.txt
 │
-├── data/
-│   └── tiny_story.txt          ← 训练语料 (水滸傳片段)
+├── data/train_data/
+│   ├── tiny_story.txt, qa_*.txt  ← 训练语料源文件
+│   └── all_train.txt             ← 自动合并的训练文件
 │
-├── checkpoints/                ← 训练后保存模型参数
+├── checkpoints/                ← 训练后保存模型参数 (含时间戳副本)
 │
 ├── tracker/                    ← 📚 学习追踪 & 架构文档
-│   ├── LEARNING_TRACKER.md     ← 🗺️ 本文件 (学习追踪器)
+│   ├── LEARNING_TRACKER.md     ← 🗺️ 学习追踪器 (34个话题 + checkbox)
+│   ├── LEARNING_PLAN.md        ← 📖 学习计划文档 (阶段路线图)
+│   ├── EXPERIMENTS.md          ← 🧪 实验记录 (参数 + loss 对比)
 │   └── model_architecture.md   ← 📐 完整架构图 (Mermaid 流程图)
 │
-└── knowledge_doc/              ← 📒 知识库与实践方法论
+└── zzd_memory/ → (已移至 workspace 根 zzd_memory/)
     └── KNOWLEDGE_BASE.md       ← 稳定知识沉淀
 ```
 

@@ -13,6 +13,7 @@ import argparse
 import math
 import sys
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Tuple
 
@@ -488,8 +489,16 @@ def train_command(args: argparse.Namespace) -> None:
             print("[DEBUG] Disabling per-step forward/backward debug after step 2 "
                   "(parameter stats still shown at log intervals)\n")
 
-    save_checkpoint(Path(args.out), model, tokenizer)
-    print(f"saved checkpoint: {args.out}")
+    out_path = Path(args.out)
+    save_checkpoint(out_path, model, tokenizer)
+    print(f"saved checkpoint: {out_path}")
+
+    # Also save a timestamped copy so experiments are never overwritten
+    ts = datetime.now().strftime("%Y%m%d_%H%M")
+    stem, suffix = out_path.stem, out_path.suffix
+    ts_path = out_path.with_name(f"{stem}_{ts}{suffix}")
+    save_checkpoint(ts_path, model, tokenizer)
+    print(f"timestamped copy: {ts_path}")
 
     prompt_ids = tokenizer.encode(args.sample_prompt)
     generated = model.generate(prompt_ids, args.sample_tokens, args.temperature, args.top_k)
