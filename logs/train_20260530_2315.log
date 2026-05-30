@@ -1,0 +1,27 @@
+data chars: 93009 | vocab: 850
+model: block=64, embed=128, hidden=256, steps=3000
+step    1 | loss 6.7453 | grad_norm 0.12
+step  300 | loss 1.9104 | grad_norm 1.00
+step  600 | loss 1.2706 | grad_norm 0.72
+step  900 | loss 1.3293 | grad_norm 0.83
+step 1200 | loss 1.3366 | grad_norm 0.85
+step 1500 | loss 0.8091 | grad_norm 0.78
+step 1800 | loss 0.9145 | grad_norm 0.78
+step 2100 | loss 0.4950 | grad_norm 0.57
+step 2400 | loss 0.9386 | grad_norm 0.94
+step 2700 | loss 0.7607 | grad_norm 0.86
+step 3000 | loss 0.8855 | grad_norm 0.88
+saved checkpoint: checkpoints/mini_transformer.npz
+timestamped copy: checkpoints/mini_transformer_20260530_2320.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=武汉，年龄段=19191
+20
+中文类目：摩托车用品。
+价格带：高价位，价格=499.99美元，评分=4.53，库存=9。
+品牌：Apple。
+属性标签：electronics、perfumes。
+原始描述摘要：The B
+问：用户U1001的唯一近期意图是什么？答：用户U1005近期最可能购买轻松训练、户外徒步、雨天长时间功时间行走。
+推荐理由：商品属性与用户

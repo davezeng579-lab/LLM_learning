@@ -1,164 +1,217 @@
 # LLM_learning 知识库
 
-> 目标：把这个项目的学习过程沉淀成可复用知识。以后遇到新的模型、代码库或学习项目时，可以按同样的方法拆解、实践、记录和验证。
+> 目标：把学习过程沉淀成可复用知识。每个概念 = 直觉 + 公式 + 代码位置 + Demo 验证。
+
+---
 
 ## 一、项目定位
 
-`LLM_learning` 是一个教育用途的 NumPy 手写 GPT 风格语言模型项目。它不追求模型规模，而是把大模型最核心的机制压缩到一个可读、可运行、可实验的小系统里。
+本项目包含两个版本的 NumPy 纯手写 GPT 模型，逐步升级：
 
-核心学习对象：
+| 文件 | 架构 | 行数 |
+|------|------|:--:|
+| `code/src/mini_transformer_lm.py` | 1层·单头·ReLU·无 LN | ~450 |
+| `code/src/mini_transformer_v2.py` | 3层·4头·GELU·Pre-LN | ~660 |
 
-- 字符级 tokenizer：文本如何变成 token id。
-- embedding 与 position embedding：token 与位置如何变成向量。
-- causal self-attention：每个位置如何只看历史、不偷看未来。
-- FFN 与残差连接：每个位置如何被非线性变换，并保持梯度通路。
-- softmax + cross entropy：预测如何变成 loss。
-- 手写 backward：梯度如何从 loss 回传到每个参数。
-- Adam：参数如何被更新。
-- sampling：模型如何一个 token 一个 token 生成文本。
+学习原则：**看懂公式 → 找到代码 → 跑通 Demo → 勾选 tracker → 沉淀知识。**
 
-## 二、文件职责
+## 专题文章
 
-```text
-LLM_learning/
-├── code/src/mini_transformer_lm.py     核心源码：训练、生成、checkpoint、手写 forward/backward
-├── code/test/demo_*.py                 概念 demo：每个文件解释一个概念
-├── code/lib/model_architecture.py      ASCII 架构图
-├── tracker/LEARNING_TRACKER.md         分阶段学习追踪器
-├── tracker/model_architecture.md       Mermaid 架构与反向传播图
-├── knowledge_doc/KNOWLEDGE_BASE.md     本知识库
-├── data/train_data/                    训练语料，目前包含《水滸傳》片段与 QA 格式样本
-├── checkpoints/mini_transformer.npz    当前训练好的小模型参数
-├── run_demo.sh                         一键训练 + 生成
-├── README.md                           项目入口
-└── AGENTS.md                           协作与沉淀规范
+- [系列之一：用大模型 Agent 从 0 到 1 学大模型](agent_llm_practice_series/01_agent_to_llm_practice.md)
+
+---
+
+## 二、已掌握概念速查（按学习阶段）
+
+### 第一阶段：Loss 与梯度
+
+| 概念 | 一句话 | 代码位置 |
+|------|--------|---------|
+| **Cross Entropy Loss** | `-log(p_correct)` — 模型越自信且正确，loss 越小 | [L40-L53](code/src/mini_transformer_lm.py) |
+| **dlogits** | `(softmax - one_hot) / N` — 正确位置梯度<0(增大logit)，错误>0(减小) | — |
+| **Wlm 梯度** | `h2^T @ dlogits` — LM Head 参数的梯度来源于隐藏状态和上游梯度的矩阵乘 | [L250](code/src/mini_transformer_lm.py) |
+
+### 第二阶段：手动反向传播
+
+| 概念 | 一句话 |
+|------|--------|
+| **残差梯度三规则** | ①分叉: `dx=dh, dproj=dh` ②累加: `dx += dq·Wq^T + ...` ③不覆盖 |
+| **ReLU 梯度** | `dff_pre = dff × (ff_pre > 0)` — 负半轴梯度为 0 |
+| **Token 重复累加** | `add.at(tok_emb, idx, dx)` — 同一 token 出现多次，梯度累加 |
+
+### 第三阶段：模型架构
+
+| 概念 | 一句话 |
+|------|--------|
+| **Embedding** | `tok_emb[idx] + pos_emb[:steps]` — 查表 + 切片，加法不增维度 |
+| **Q/K/V 投影** | 同一个 x 扮演三种角色 → 查询者、被查者、内容传递者 |
+| **Scaled Dot-Product Attention** | `QK^T/√c` — 除 √c 防饱和 |
+| **Causal Mask** | 下三角矩阵 — 预测第 N 个词不能偷看第 N+1 个 |
+| **FFN** | `h → W1 → ReLU → W2 → ff_out`，维度 c→h→c，参数占比最大(53%) |
+| **ReLU vs GELU** | ReLU=`max(0,x)` 硬截断(神经元会死)；GELU=`x·Φ(x)` 平滑+概率性(深层标配) |
+
+### 第四阶段：训练与数据流
+
+| 概念 | 一句话 | 代码位置 |
+|------|--------|---------|
+| **batch vs steps** | batch=并行句数，steps=每句 token 数 | — |
+| **自监督** | Y = X 右移一位，标签免费 | [L407-L415](code/src/mini_transformer_lm.py) |
+| **embed_dim = c** | 贯穿全文的"管道宽度"，残差要求维度一致 | — |
+| **Tokenizer** | CharTokenizer: 一字一 token，简单可逆；BPE: 子词合并，语义密度高 | [L57-L79](code/src/mini_transformer_lm.py) |
+| **Adam 优化器** | `w -= lr × m̂ / √v̂` — 惯性(EMA方向) + 自适应(EMA陡峭度) + 偏差校正 | [L378-L396](code/src/mini_transformer_lm.py) |
+| **梯度裁剪** | 总范数超标 → 等比例缩放 → 方向不变，步长受控 | [L399-L405](code/src/mini_transformer_lm.py) |
+
+### 第六阶段：进阶（已学）
+
+| 概念 | 一句话 |
+|------|--------|
+| **Multi-Head Attention** | 把 c 切成 h×d_head，每份独立做 Attention → 拼回来 → Wo 融合；参数不变！ |
+| **LayerNorm** | `y = γ×(x-μ)/σ + β` — 沿特征维归一化，信号"稳压器" |
+| **多层堆叠** | N 个 Block 串联 → 更强；Pre-LN + 残差 → 任意深度都稳定 |
+| **GELU + Dropout** | GELU 给负数区留梯度(不死神经元)，Dropout 随机关神经元(防过拟合) |
+
+---
+
+## 三、关键深入概念
+
+### 3.1 Adam 优化器
+
+```
+公式:  m = β₁·m + (1-β₁)·g           ← 一阶矩（过去 10 步的平均方向）
+      v = β₂·v + (1-β₂)·g²          ← 二阶矩（过去 1000 步的平均陡峭度）
+      m̂ = m/(1-β₁ᵗ), v̂ = v/(1-β₂ᵗ)  ← 偏差校正
+      w -= lr × m̂ / (√v̂ + ε)         ← 方向 ÷ 自适应步长
+
+核心价值: 解决两项困难:
+  ① 各向异性: 不同参数的梯度量级差百倍 → √v̂ 自适应缩放
+  ② 梯度噪声: mini-batch 随机性 → m̂ 平滑方向
+
+对比: SGD(一刀切) < Momentum(有惯性) < RMSprop(自适应) < Adam(惯性+自适应)
 ```
 
-## 三、核心学习路线
+### 3.2 梯度裁剪 & "loss↓但grad↑"悖论
 
-推荐顺序：
+```
+grad_norm ∝ param³ × (1-prob_correct) / N
 
-1. `CharTokenizer`：先理解字符到 token id 的映射。
-2. `sample_batch`：理解自监督训练中 `x` 和 `y` 为什么来自同一段文本。
-3. `_init_params`：看清模型到底有哪些可训练参数。
-4. `forward`：从 `idx` 走到 `logits`。
-5. `cross_entropy_with_grad`：loss 如何给出第一份梯度 `dlogits`。
-6. `loss_and_grads`：手写链式法则如何逐层回传。
-7. `Adam.step`：梯度如何真正改变参数。
-8. `generate`：训练后的模型如何自回归生成。
+loss 下降 → prob_correct 上升 → (1-prob) 缩小 (~20x)
+但同时参数在长大 (σ 从 0.02→0.5, ~25x) → param³ 膨胀 (~15000x)
+→ 15000x 碾压 20x → grad_norm 总体越来越大！
 
-## 四、关键概念速记
-
-### 1. `steps` 有两个含义
-
-- 训练参数里的 `--steps`：训练多少轮小批次，参数更新多少次。
-- `idx.shape` 里的 `steps`：一次输入序列有多少个 token。
-
-不要混淆：
-
-```text
-args.steps = 训练步数
-idx.shape[1] = 当前序列长度
+梯度裁剪在"梯度变大 → 更新变大"这一环上打断正反馈循环。
 ```
 
-### 2. 自监督训练
+### 3.3 Multi-Head Attention
 
-训练数据不需要人工标注。模型输入和目标都来自同一段文本：
+```
+不是魔法，是"分头行动":
+  embed_dim = num_heads × d_head  (128 = 4 × 32)
+  每个头在自己的 32 维子空间做 Attention
+  4 个头 → 4 个注意力矩阵 → 4 种模式(语法/指代/语义/位置)
 
-```text
-x = 文本片段
-y = x 右移一位
+参数量: 单头=4c², 多头=h×3×c×d_head + c² = 完全相同！
+头分化是训练中自然涌现的(初始化不同 + 梯度各自更新)。
 ```
 
-本质任务是：给定前文，预测下一个 token。
+### 3.4 LayerNorm + 深层堆叠
 
-### 3. `embed_dim` 是模型管道宽度
+```
+Pre-LN 结构:  x → LN → Attention → +x → LN → FFN → +x
 
-`embed_dim = c`。从 embedding、QKV、attention output、residual 到 LM head 之前，大多数中间表示都保持 `(batch, steps, c)`。
+LayerNorm: y = γ×(x-μ)/σ + β → 信号稳压器
+  → 不管上一层输出多大/多小，下一层收到的都是 mean=0, std=1 的标准化信号
+  → 没有 LN 时 N 层导致信号指数膨胀(1.3^N)
 
-残差连接要求参与相加的张量维度一致，因此 `c` 是贯穿模型的主干宽度。
-
-### 4. Attention 的直觉
-
-Q/K/V 是同一个输入 `x` 的三种角色：
-
-- Q：当前位置想找什么。
-- K：每个历史位置提供什么标签。
-- V：真正传递出去的内容。
-
-`scores = Q @ K.T / sqrt(c)` 得到关注程度，causal mask 保证不能看未来，softmax 后用权重加权求和 V。
-
-### 5. Cross entropy 的梯度
-
-核心公式：
-
-```text
-dlogits = (softmax(logits) - one_hot(targets)) / N
+多层的威力: 更多 Block = 更强表达能力 = 更低 loss
+多层的代价: 需要 LN + 残差双保险才能稳定训练
 ```
 
-直觉：
+### 3.5 GELU + Dropout
 
-- 正确答案位置梯度为负，梯度下降会增大它的 logit。
-- 错误答案位置梯度为正，梯度下降会减小它们的 logit。
+```
+激活函数对比:
+  ReLU:  max(0, x)    → 负数区梯度=0 → "死神经元"
+  GELU:  x × Φ(x)     → 平滑过渡 + 负数保留微小负值 → 梯度永不为 0
 
-### 6. 残差连接的反向传播
+Dropout: 训练时随机关闭 p% 的神经元 → 每个人都不能依赖别人 → 防过拟合
 
-残差连接的梯度规则：
-
-```text
-h = x + proj
-反向：dx += dh, dproj += dh
+组合: GELU 保证梯度不消失 + Dropout 保证不依赖特定神经元 → 深层网络稳定
 ```
 
-梯度会分叉，也会在多条路径汇总。理解“分叉 + 累加”，就能理解大部分手写 backward。
+---
 
-## 五、当前实验记录
+## 四、配套 Demo 清单（9 个）
 
-当前增强实验：
+| # | Demo | 对应概念 |
+|:--|------|---------|
+| 1 | `demo_cross_entropy.py` | Cross Entropy Loss 三场景对比 |
+| 2 | `demo_dlogits.py` | dlogits 逐步手算 |
+| 3 | `demo_loss_and_grads.py` | 手动反向传播 + 数值梯度校验 |
+| 4 | `demo_embedding.py` | tok_emb + pos_emb |
+| 5 | `demo_qkv_projection.py` | x@Wq 手算验证 |
+| 6 | `demo_adam.py` | SGD/Momentum/RMSprop/Adam 对比 |
+| 7 | `demo_grad_clip.py` | 梯度裁剪 + loss↓&grad↑ 悖论 |
+| 8 | `demo_multihead.py` | 单头 vs 4头 + 注意力可视化 |
+| 9 | `demo_layernorm_deep.py` | LayerNorm + 1/3层训练对比 |
 
-- `steps`: 220 -> 1000
-- `embed_dim`: 48 -> 96
-- 语料：从短小自造文本替换为 Project Gutenberg 公版《水滸傳》片段
-- 训练结果：loss 从约 `7.2785` 降到约 `2.0028`，中间最低到过约 `1.5756`
-- 生成效果：开始模仿《水滸傳》语料风格，能出现“史進”“高俅”等人物与古白话句式
+运行: `python3 code/test/demo_<name>.py`
 
-## 六、实践方法论
+---
 
-这个项目最有价值的不是某一次代码，而是学习闭环：
+## 五、实践方法论
 
-```text
-读源码 -> 建概念地图 -> 写小 demo -> 跑实验 -> 记录现象 -> 更新 tracker/README -> 继续下一个概念
+### 学习闭环
+
+```
+读源码 → 建概念地图 → 写小 Demo → 跑实验对比 → 记录现象 → 更新 tracker → 继续
 ```
 
-每个新概念都尽量沉淀为四层：
+### 四层沉淀
 
-1. 直觉：一句话解释它在干什么。
-2. 公式/机制：最小必要数学或流程。
-3. 代码位置：指向实际实现。
-4. 可运行 demo：用小数字验证理解。
+1. **直觉**: 一句话解释它干什么
+2. **公式/机制**: 最小必要数学
+3. **代码位置**: 指向实际实现
+4. **可运行 Demo**: 小数字验证理解
+
+### Agent 同步规则
+
+任何概念讨论后必须: 更新 tracker ✓ → 沉淀知识 ✓ → 维护 Demo 清单 ✓ → 更新 README 统计 ✓
+
+---
+
+## 六、当前进度
+
+```
+已覆盖: 25/32 话题    待深入: 7 个
+  阶段一: ✅✅✅⬜  (4/4 → 缺 1.4 Softmax 数学推导)
+  阶段二: ✅✅✅✅⬜  (4/5 → 缺 2.5 Softmax 反向传播推导)
+  阶段三: ✅✅✅✅✅✅  (6/6 ✓)
+  阶段四: ✅✅✅✅✅✅✅✅  (7/9 → 缺 4.7/4.9 待实验)
+  阶段五: ⬜⬜⬜  (0/3 → Temperature/Top-K/自回归)
+  阶段六: ✅✅✅⬜⬜⬜  (3/6 → 缺 BPE/PyTorch/大模型)
+
+Demo: 9 个    文档: README + TRACKER + KNOWLEDGE_BASE + ARCHITECTURE
+v2 架构: 3层+4头+Pre-LN+GELU, ~0.83M params, stage2 loss=0.1257, eval 5/8
+```
+
+---
 
 ## 七、迁移到新项目
 
-以后遇到新项目，可以复用这套结构：
+以后遇到新项目可复用这套结构:
 
-- `README.md`：入口、运行方式、文件地图、阅读路线。
-- `AGENTS.md`：协作规则和同步要求。
-- `tracker/PROJECT_TRACKER.md` 或 `tracker/LEARNING_TRACKER.md`：学习/实践进度。
-- `knowledge_doc/KNOWLEDGE_BASE.md`：沉淀稳定结论。
-- `code/test/demo_*.py` 或 `examples/`：每个关键概念一个最小 demo。
-- `docs/` 或 `tracker/`：架构图、决策记录、排错记录。
+- `README.md`: 入口、运行方式、文件地图、阅读路线
+- `AGENTS.md`: 协作规则、同步清单、文件职责表
+- `tracker/LEARNING_TRACKER.md`: 分阶段学习进度 + checkbox
+- `knowledge_doc/KNOWLEDGE_BASE.md`: 沉淀稳定结论 + 概念速查
+- `code/test/demo_*.py`: 每个关键概念一个最小可运行 demo
+- `tracker/model_architecture.md`: Mermaid 架构图
 
-通用原则：
+通用原则:
+- 不只问"怎么跑"，还要问"如何被再次理解和复用"
+- 每次改动后同步: README、tracker、knowledge_doc、架构文档
+- 每次学习后留下: 命令、输出、demo、loss 记录
 
-- 不只问“代码怎么跑”，还要问“这个项目如何被我再次理解和复用”。
-- 每次改动后同步 README、tracker、知识库或架构文档。
-- 每次学习后留下可验证证据：命令、输出、截图、loss、生成样例或测试结果。
+---
 
-## 八、后续可继续沉淀
-
-- Softmax 反向传播推导。
-- Adam 优化器的动量与自适应学习率。
-- Temperature 与 Top-K 采样。
-- 字符级 tokenizer 与 BPE tokenizer 的差异。
-- LayerNorm、多头注意力、多层 Transformer。
-- 用 PyTorch 重写，让自动求导和手写反向传播互相校验。
+> 最后更新：2026-05-30

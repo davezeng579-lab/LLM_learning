@@ -1,0 +1,9 @@
+[time] data_fetch started_at=2026-05-31 00:17:56
+source_zip=/private/tmp/uci_online_retail.zip
+download_size_bytes=23715344
+shared_strings=9231
+raw_rows=541909 usable_customer_rows=406829 unique_customers=4372 unique_products=3866
+top_countries=United Kingdom:361878, Germany:9495, France:8491, EIRE:7485, Spain:2533, Netherlands:2371, Belgium:2069, Switzerland:1877
+top_products=PAPER CRAFT , LITTLE BIRDIE:80995 | MEDIUM CERAMIC TOP STORAGE JAR:77916 | WORLD WAR 2 GLIDERS ASSTD DESIGNS:54415 | JUMBO BAG RED RETROSPOT:46181 | WHITE HANGING HEART T-LIGHT HOLDER:36725 | ASSORTED COLOUR BIRD ORNAMENT:35362 | PACK OF 72 RETROSPOT CAKE CASES:33693 | POPCORN HOLDER:30931
+wrote=data/train_data/ecommerce_real_uci_online_retail_transactions.txt selected_customers=160 output_chars=128623
+[time] data_fetch ended_at=2026-05-31 00:18:35 duration_sec=40

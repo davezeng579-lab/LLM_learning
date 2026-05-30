@@ -91,8 +91,12 @@
   - 扩张比 `h/c = 4`，FFN 参数占总量 53% 🔥
   - 笔记：[model_architecture.md §四](model_architecture.md#四参数总览)
 
-- [ ] **3.6 为什么是 ReLU 而非 GELU / Swish？**
-  - 待研究：真实 GPT 用 GELU，这里用 ReLU 是为了教学简洁
+- [x] **3.6 为什么用 ReLU 而非 GELU / Swish？**
+  - ReLU: `max(0,x)` — 负数全变 0（神经元死亡），梯度不连续
+  - GELU: `x×Φ(x)` — 平滑过渡 + 负数保留微小负值 → 梯度永不为 0 + 自带"软 Dropout"
+  - 你的代码用 ReLU 因为单层足够简单；GPT-3 用 GELU 因为 96 层需要平滑梯度
+  - 组合: GELU + Dropout = 激活平滑 + 随机关闭 → 深层网络稳定训练
+  - 🔥 已实现：[`mini_transformer_v2.py`](../code/src/mini_transformer_v2.py) 使用 GELU (tanh近似) + 解析导数 `gelu_grad`
 
 ---
 
@@ -114,25 +118,37 @@
 
 - [x] **4.7 训练规模实验：steps / embed_dim / 语料**
   - 理解：`steps` 控制参数更新次数，`embed_dim` 控制 token 表示宽度，训练语料决定模型可模仿的文本分布
-  - 本次实验：`steps=1000`、`embed_dim=96`，语料换成 Project Gutenberg 公版《水滸傳》片段
-  - 观察：loss 从 `7.2785` 下降到约 `2.0028`，生成文本开始出现"史進"、"高俅"等语料风格
+  - 历史实验：`steps=1000`、`embed_dim=96`，语料曾换成 Project Gutenberg 公版《水滸傳》片段
+  - 观察：loss 从 `7.2785` 下降到约 `2.0028`，生成文本开始出现对应语料风格
   - 📎 代码：[`run_demo.sh`](../run_demo.sh)；默认参数见 [`mini_transformer_lm.py`](../code/src/mini_transformer_lm.py#L512-L524)
 
 - [x] **4.8 知识库沉淀** — 把项目学习过程整理成可迁移的方法论
   - 理解：稳定结论进入知识库，阶段性任务留在 tracker，入口说明留在 README
   - 笔记：[`KNOWLEDGE_BASE.md`](../knowledge_doc/KNOWLEDGE_BASE.md)
 
-- [ ] **4.4 Tokenizer (`CharTokenizer`)**
-  - 待深入：字符级分词 vs BPE vs SentencePiece
-  - 📎 代码：[L55-L78](../code/src/mini_transformer_lm.py#L55-L78)
+- [x] **4.9 训练语料场景切换：电商用户画像/商品画像/意图/行为**
+  - 理解：小模型会模仿训练语料的文本分布；换语料就是换它最容易生成的场景模式
+  - 本次实验：从水滸傳/泛 QA 切换为合成电商用户画像、商品画像、行为序列和意图问答
+  - 关键规范：源语料可追踪，`all_train.txt` 只作为生成合并文件并保持 Git 忽略
+  - 📎 语料：[`data/train_data/`](../data/train_data/)；脚本：[`run_demo.sh`](../run_demo.sh)
 
-- [ ] **4.5 Adam 优化器**
-  - 待深入：动量 + 自适应学习率，为什么比纯 SGD 好
-  - 📎 代码：[L377-L395](../code/src/mini_transformer_lm.py#L377-L395)
+- [x] **4.4 Tokenizer (`CharTokenizer`)**
+  - CharTokenizer: 一字一 token，`sorted(set(text))` 5 行搞定，完全可逆，OOV 免疫
+  - BPE: 统计高频相邻 token 对 → 合并 → 子词 token，语义密度高但实现复杂
+  - 你的代码用 CharTokenizer 是刻意的教学选择，BPE 在生产中使用
 
-- [ ] **4.6 梯度裁剪 (`clip_grad_norm`)**
-  - 待深入：防止梯度爆炸
-  - 📎 代码：[L398-L404](../code/src/mini_transformer_lm.py#L398-L404)
+- [x] **4.5 Adam 优化器**
+  - 理解：Adam = Momentum(惯性导航) + RMSprop(自适应刹车) + 偏差校正(起步不熄火)
+  - 关键：`m = β₁m + (1-β₁)g`（方向记忆），`v = β₂v + (1-β₂)g²`（陡峭度估计），`w -= lr·m̂/(√v̂+ε)`
+  - 解决两大困难：各向异性（不同参数量级差百倍）+ 梯度噪声（mini-batch 随机性）
+  - 📎 代码：[L378-L396](../code/src/mini_transformer_lm.py#L378-L396)
+  - 🧪 Demo：[`demo_adam.py`](../code/test/demo_adam.py) — SGD/Momentum/RMSprop/Adam 四种优化器在各项异性+噪声曲面上的对比 + Adam 内部状态逐变量追踪
+
+- [x] **4.6 梯度裁剪 (`clip_grad_norm`)**
+  - 理解：所有梯度的总 L2 范数超过阈值 → 等比例缩小（保持方向，只限步长）
+  - 关键："loss 越小 grad_norm 反而越大" — 因为参数在长大（σ 从 0.02→0.5），激活值变大，梯度自然变大；dlogits 的缩小（~20x）远不如参数³的增长（~4000x）
+  - 📎 代码：[L399-L405](../code/src/mini_transformer_lm.py#L399-L405) + 调用点 [L475](../code/src/mini_transformer_lm.py#L475)
+  - 🧪 Demo：[`demo_grad_clip.py`](../code/test/demo_grad_clip.py) — 手算裁剪过程 + 解析 loss↓&grad↑ 悖论 + 模拟有无裁剪的全流程
 
 ---
 
@@ -154,9 +170,22 @@
 
 ## 第六阶段：进阶话题
 
-- [ ] **6.1 Multi-Head Attention** — 多个头分别关注不同模式
-- [ ] **6.2 LayerNorm** — 稳定深层网络训练
-- [ ] **6.3 多层堆叠** — 如何堆 N 层 Transformer Block
+- [x] **6.1 Multi-Head Attention**
+  - 理解：把 embed_dim 切成 num_heads 份（每份 d_head），每份独立做 Attention → 拼接 → Wo 融合
+  - 关键：不是魔法，是"分头行动"；参数量完全不变（单头 4×c² = 多头 h×3×c×d_head + c²）
+  - 效果：不同头自然分化（初始化不同 + 梯度各自更新），语法/指代/语义/位置各有专攻
+  - 🧪 Demo：[`demo_multihead.py`](../code/test/demo_multihead.py)
+  - 🔥 已实现：[`mini_transformer_v2.py`](../code/src/mini_transformer_v2.py) — 4头完整前向+反向传播，54参数梯度校验通过
+- [x] **6.2 LayerNorm**
+  - 理解：沿特征维度归一化 `y = γ×(x-μ)/σ + β`，把每个 token 的激活值拉到 mean=0, std=1 的安全范围
+  - 关键：每层输入处做 LN（Pre-LN），阻断信号在深层网络中的指数膨胀
+  - 🧪 Demo：[`demo_layernorm_deep.py`](../code/test/demo_layernorm_deep.py)
+  - 🔥 已实现：[`mini_transformer_v2.py`](../code/src/mini_transformer_v2.py) — 7个 LayerNorm (每层2+final1), 完整LN反向传播
+- [x] **6.3 多层堆叠**
+  - 理解：N 个 Transformer Block 串联 → 更强的表达能力 → 更低 loss
+  - 关键：没有 LayerNorm 的深层网络，信号/梯度在层间指数膨胀/消失；Pre-LN + 残差让任意深度都稳定
+  - 🧪 Demo：[`demo_layernorm_deep.py`](../code/test/demo_layernorm_deep.py)
+  - 🔥 已实现：[`mini_transformer_v2.py`](../code/src/mini_transformer_v2.py) — 3层Transformer, stage2 loss=0.1257, eval 5/8
 - [ ] **6.4 BPE Tokenizer** — 子词分词，接近真实 LLM
 - [ ] **6.5 PyTorch 重写** — `loss.backward()` 自动求导
 - [ ] **6.6 训练一个稍大的模型** — 增大 embed_dim / 层数 / 数据
@@ -169,7 +198,8 @@
 LLM_learning/
 ├── code/                       ← 💻 所有代码
 │   ├── src/
-│   │   └── mini_transformer_lm.py  ← 🔥 核心源码 (NumPy 纯手写)
+│   │   ├── mini_transformer_lm.py  ← 🔥 v1 核心源码 (单层·单头·ReLU)
+│   │   └── mini_transformer_v2.py  ← 🔥 v2 升级版 (3层·4头·Pre-LN·GELU)
 │   ├── lib/
 │   │   └── model_architecture.py   ← 📐 架构图 ASCII 源码 (可运行)
 │   └── test/
@@ -177,15 +207,37 @@ LLM_learning/
 │       ├── demo_dlogits.py         ← 🧪 dlogits 逐步手算 & 三种场景
 │       ├── demo_loss_and_grads.py  ← 🧪 手动反向传播 + 数值梯度校验
 │       ├── demo_embedding.py       ← 🧪 tok_emb + pos_emb 查表&加法
+│       ├── demo_adam.py             ← 🧪 SGD/Momentum/RMSprop/Adam 对比 + 内部状态追踪
+│       ├── demo_grad_clip.py        ← 🧪 梯度裁剪机制 + loss↓&grad↑ 悖论解析
+│       ├── demo_multihead.py        ← 🧪 单头 vs 多头全流程 + 4种注意力模式可视化
+│       ├── demo_layernorm_deep.py   ← 🧪 LayerNorm手算 + 1/3层训练对比 + 激活值分布
+│       ├── eval_generation_cases.py ← ✅ 批量生成测试用例
 │       └── demo_qkv_projection.py  ← 🧪 x@Wq 手算验证 & QKV 直觉
 ├── README.md                   ← 📖 项目说明 & 运行方式
 ├── AGENTS.md                   ← 🤖 Agent 协作规范 (本文档的守门人)
 ├── run_demo.sh                 ← 🚀 一键训练+生成
+├── logs/                       ← 🧾 训练日志（step/loss/grad_norm/sample）
 ├── requirements.txt
 │
 ├── data/train_data/
-│   ├── tiny_story.txt, qa_*.txt  ← 训练语料源文件
-│   └── all_train.txt             ← 自动合并的训练文件
+│   ├── ecommerce_profiles.txt        ← 合成电商用户画像
+│   ├── ecommerce_behavior_events.txt ← 合成浏览/搜索/加购/下单行为
+│   ├── ecommerce_intent_qa.txt       ← 意图识别与推荐问答
+│   ├── ecommerce_user_intent_bindings.txt ← 用户-意图-商品强绑定修复语料
+│   ├── ecommerce_product_profiles.txt      ← 合成商品画像与属性
+│   ├── ecommerce_product_attribute_qa.txt  ← 商品属性与人货匹配问答
+│   ├── ecommerce_public_dummyjson_products.txt ← DummyJSON 公开假商品改写语料
+│   ├── ecommerce_public_product_catalog_bulk.txt ← DummyJSON + Fake Store 批量公开假商品语料
+│   ├── ecommerce_real_uci_online_shoppers_sessions.txt ← UCI 真实匿名电商会话语料
+│   ├── ecommerce_real_uci_online_retail_transactions.txt ← UCI 真实匿名用户交易序列语料
+│   ├── ecommerce_kaggle_users.txt          ← 🆕 Kaggle eCommerce 500人行为数据→40人用户画像
+│   ├── ecommerce_kaggle_qa.txt             ← 🆕 Kaggle eCommerce Q&A (40组)
+│   ├── ecommerce_ai_consumer_users.txt     ← 🆕 AI-Driven Consumer 5000人→40人画像
+│   ├── ecommerce_ai_consumer_products.txt  ← 🆕 AI-Driven Consumer 商品画像 (40个)
+│   ├── ecommerce_ai_consumer_qa.txt        ← 🆕 AI-Driven Consumer Q&A (40组)
+│   ├── all_train_stage1.txt          ← 自动生成：商品目录预训练语料 + EOS
+│   ├── all_train_stage2.txt          ← 自动生成：本地意图微调语料 + EOS
+│   └── all_train.txt                 ← 自动合并的训练文件（Git 忽略）
 │
 ├── checkpoints/                ← 训练后保存模型参数 (含时间戳副本)
 │
@@ -194,6 +246,11 @@ LLM_learning/
 │   ├── LEARNING_PLAN.md        ← 📖 学习计划文档 (阶段路线图)
 │   ├── EXPERIMENTS.md          ← 🧪 实验记录 (参数 + loss 对比)
 │   └── model_architecture.md   ← 📐 完整架构图 (Mermaid 流程图)
+│
+├── knowledge_doc/              ← 📒 知识库与系列文章
+│   ├── KNOWLEDGE_BASE.md
+│   └── agent_llm_practice_series/
+│       └── 01_agent_to_llm_practice.md
 │
 └── zzd_memory/ → (已移至 workspace 根 zzd_memory/)
     └── KNOWLEDGE_BASE.md       ← 稳定知识沉淀
@@ -205,14 +262,14 @@ LLM_learning/
 
 | 指标 | 数值 |
 |------|:----:|
-| 已覆盖话题 | **17** |
-| 待深入话题 | **14** |
-| 配套 Demo 文件 | **5** |
-| 文档页 | **3** (README + ARCHITECTURE + TRACKER) |
+| 已覆盖话题 | **25** |
+| 待深入话题 | **7** |
+| 配套 Demo 文件 | **9** |
+| 文档页 | **4** (README + ARCHITECTURE + TRACKER + SERIES) |
 | 核心源码行数 | **≈450** |
 
 ---
 
 > 💡 **使用建议**：每理解一个话题，勾选对应的 checkbox。Demo 文件和核心代码对照着看效果最好。
 >
-> 最后更新：2026-05-30
+> 最后更新：2026-05-31

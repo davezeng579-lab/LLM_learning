@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import math
 import sys
+import time
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -447,36 +448,58 @@ def load_checkpoint(path: Path, seed: int) -> Tuple[MiniTransformerLM, CharToken
 def train_command(args: argparse.Namespace) -> None:
     rng = np.random.default_rng(args.seed)
     text = Path(args.data).read_text(encoding="utf-8")
-    tokenizer = CharTokenizer.from_text(text)
-    ids = tokenizer.encode(text)
 
-    model = MiniTransformerLM(
-        vocab_size=tokenizer.vocab_size,
-        block_size=args.block_size,
-        embed_dim=args.embed_dim,
-        hidden_dim=args.hidden_dim,
-        rng=rng,
-        debug=args.debug,
-    )
+    if args.init_from:
+        model, tokenizer = load_checkpoint(Path(args.init_from), seed=args.seed)
+        model.debug = args.debug
+        print(f"loaded checkpoint: {args.init_from}")
+    else:
+        tokenizer = CharTokenizer.from_text(text)
+        model = MiniTransformerLM(
+            vocab_size=tokenizer.vocab_size,
+            block_size=args.block_size,
+            embed_dim=args.embed_dim,
+            hidden_dim=args.hidden_dim,
+            rng=rng,
+            debug=args.debug,
+        )
+
+    ids = tokenizer.encode(text)
     optimizer = Adam(model.params, lr=args.lr)
 
     print(f"data chars: {len(text)} | vocab: {tokenizer.vocab_size}")
     print(
-        f"model: block={args.block_size}, embed={args.embed_dim}, hidden={args.hidden_dim}, "
+        f"model: block={model.block_size}, embed={model.embed_dim}, hidden={model.hidden_dim}, "
         f"steps={args.steps}"
     )
     if args.debug:
         print("DEBUG mode enabled — detailed logs will be printed for the first 2 steps only")
         print()
 
+    train_start_time = time.perf_counter()
+    last_log_time = train_start_time
+    last_log_step = 0
+
     for step in range(1, args.steps + 1):
+        step_start_time = time.perf_counter()
         x, y = sample_batch(ids, args.batch_size, args.block_size, rng)
         loss, grads = model.loss_and_grads(x, y)
         grad_norm = clip_grad_norm(grads, args.grad_clip)
         optimizer.step(model.params, grads)
+        step_sec = time.perf_counter() - step_start_time
 
         if step == 1 or step % args.log_every == 0 or step == args.steps:
-            print(f"step {step:4d} | loss {loss:.4f} | grad_norm {grad_norm:.2f}")
+            now = time.perf_counter()
+            interval_steps = step - last_log_step
+            avg_step_sec = (now - last_log_time) / max(interval_steps, 1)
+            elapsed_sec = now - train_start_time
+            print(
+                f"step {step:4d} | loss {loss:.4f} | grad_norm {grad_norm:.2f} "
+                f"| step_sec {step_sec:.3f} | avg_step_sec {avg_step_sec:.3f} "
+                f"| elapsed_sec {elapsed_sec:.1f}"
+            )
+            last_log_time = now
+            last_log_step = step
             if args.debug:
                 print(f"  [DEBUG] Parameter stats after optimizer step:")
                 for name, param in model.params.items():
@@ -511,7 +534,13 @@ def generate_command(args: argparse.Namespace) -> None:
     model.debug = args.debug
     prompt_ids = tokenizer.encode(args.prompt)
     generated = model.generate(prompt_ids, args.max_new_tokens, args.temperature, args.top_k)
-    print(tokenizer.decode(generated))
+    text = tokenizer.decode(generated)
+    if args.stop_token:
+        prompt_len = len(args.prompt)
+        stop_at = text.find(args.stop_token, prompt_len)
+        if stop_at != -1:
+            text = text[:stop_at]
+    print(text)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -530,20 +559,24 @@ def build_parser() -> argparse.ArgumentParser:
     train.add_argument("--grad-clip", type=float, default=1.0)
     train.add_argument("--log-every", type=int, default=50)
     train.add_argument("--seed", type=int, default=42)
-    train.add_argument("--sample-prompt", default="史進")
+    train.add_argument("--sample-prompt", default="用户画像：U1001")
     train.add_argument("--sample-tokens", type=int, default=120)
     train.add_argument("--temperature", type=float, default=0.8)
     train.add_argument("--top-k", type=int, default=20)
+    train.add_argument("--init-from", default=None,
+                       help="continue training from an existing checkpoint")
     train.add_argument("--debug", action="store_true", default=False,
                        help="print detailed debug logs for forward/backward pass")
     train.set_defaults(func=train_command)
 
     generate = subparsers.add_parser("generate", help="sample text from a saved checkpoint")
     generate.add_argument("--model", default="checkpoints/mini_transformer.npz")
-    generate.add_argument("--prompt", default="小模型")
+    generate.add_argument("--prompt", default="问：用户U1001近期最可能的购买意图是什么？答：")
     generate.add_argument("--max-new-tokens", type=int, default=160)
     generate.add_argument("--temperature", type=float, default=0.8)
     generate.add_argument("--top-k", type=int, default=20)
+    generate.add_argument("--stop-token", default=None,
+                          help="truncate decoded output at this marker after the prompt")
     generate.add_argument("--seed", type=int, default=7)
     generate.add_argument("--debug", action="store_true", default=False,
                           help="print detailed debug logs for generation steps")

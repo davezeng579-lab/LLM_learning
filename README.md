@@ -32,7 +32,8 @@
 LLM_learning/
 ├── code/                        ← 💻 所有代码
 │   ├── src/
-│   │   └── mini_transformer_lm.py  ← 🔥 核心源码 (NumPy 纯手写)
+│   │   ├── mini_transformer_lm.py  ← 🔥 v1 核心源码 (单层·单头·ReLU)
+│   │   └── mini_transformer_v2.py  ← 🔥 v2 升级版 (3层·4头·Pre-LN·GELU)
 │   ├── lib/
 │   │   └── model_architecture.py   ← 架构图 ASCII 源码
 │   └── test/
@@ -40,17 +41,41 @@ LLM_learning/
 │       ├── demo_dlogits.py         ← 🧪
 │       ├── demo_loss_and_grads.py  ← 🧪
 │       ├── demo_embedding.py       ← 🧪
+│       ├── demo_adam.py            ← 🧪
+│       ├── demo_grad_clip.py       ← 🧪
+│       ├── demo_multihead.py        ← 🧪
+│       ├── demo_layernorm_deep.py    ← 🧪
+│       ├── eval_generation_cases.py ← ✅ 批量生成测试用例
 │       └── demo_qkv_projection.py  ← 🧪
 ├── tracker/                    ← 📚 学习追踪 & 架构文档
 │   ├── LEARNING_TRACKER.md     ← 🗺️ 学习进度追踪器
 │   └── model_architecture.md   ← 📐 Mermaid 架构流程图
 ├── knowledge_doc/              ← 📒 知识库与实践方法论
 │   └── KNOWLEDGE_BASE.md
-├── data/train_data/         ← 训练语料 (水滸傳片段)
+├── data/train_data/         ← 训练语料（合成电商用户画像/商品画像/意图/行为 + Kaggle真实行为/订单数据 + DummyJSON假商品 + UCI真实匿名会话/交易 + AI消费者行为）
+│   ├── ecommerce_profiles.txt              ← 8个合成电商用户画像
+│   ├── ecommerce_product_profiles.txt      ← 10个合成商品画像
+│   ├── ecommerce_behavior_events.txt       ← 8个合成浏览/搜索/加购/下单行为
+│   ├── ecommerce_intent_qa.txt             ← 意图识别与推荐问答
+│   ├── ecommerce_user_intent_bindings.txt  ← 用户-意图-商品强绑定修复语料
+│   ├── ecommerce_product_attribute_qa.txt  ← 商品属性与人货匹配问答
+│   ├── ecommerce_public_dummyjson_products.txt    ← DummyJSON 公开假商品语料
+│   ├── ecommerce_public_product_catalog_bulk.txt  ← DummyJSON + Fake Store 批量商品
+│   ├── ecommerce_real_uci_online_shoppers_sessions.txt    ← UCI 真实匿名会话
+│   ├── ecommerce_real_uci_online_retail_transactions.txt  ← UCI 真实匿名交易用户
+│   ├── ecommerce_kaggle_users.txt          ← 🆕 Kaggle eCommerce 真实行为用户画像 (40人)
+│   ├── ecommerce_kaggle_qa.txt             ← 🆕 Kaggle eCommerce 用户Q&A (40组)
+│   ├── ecommerce_ai_consumer_users.txt     ← 🆕 AI消费者行为用户画像 (40人)
+│   ├── ecommerce_ai_consumer_products.txt  ← 🆕 AI消费者行为商品画像 (40个)
+│   ├── ecommerce_ai_consumer_qa.txt        ← 🆕 AI消费者行为Q&A (40组)
+│   ├── all_train_stage1.txt               ← 阶段1：商品目录预训练语料 (自动合并)
+│   └── all_train_stage2.txt               ← 阶段2：本地用户意图微调语料 (自动合并)
 ├── checkpoints/                ← 训练后保存模型参数
+├── logs/                       ← 每次训练的 step/loss/生成样例日志
 ├── README.md                   ← 📖 项目说明
 ├── AGENTS.md                   ← 🤖 Agent 协作规范
-├── run_demo.sh                 ← 🚀 一键训练+生成
+├── run_demo.sh                 ← 🚀 一键训练+生成 (v1)
+├── run_demo_v2.sh              ← 🚀 一键训练+生成 (v2 升级版)
 └── requirements.txt
 ```
 
@@ -63,6 +88,10 @@ LLM_learning/
 ```bash
 ./run_demo.sh
 ```
+
+脚本会实时打印训练过程，并同步保存到 `logs/train_YYYYMMDD_HHMM.log`。日志里包含执行开始/结束时间、各阶段耗时、数据规模、模型参数、每个记录点的 `step/loss/grad_norm/step_sec/avg_step_sec/elapsed_sec`、checkpoint 路径、最终生成样例和批量测试结果。当前脚本采用两阶段训练：先用公开商品目录预训练，再用本地用户意图语料微调；训练样本之间会插入 `<|EOS|>` 分隔符。
+
+> 约定：所有训练、批量评估、长时间实验都必须写入 `logs/`。如果不通过 `run_demo.sh`，手动命令也要用 `tee` 保存输出，例如 `... 2>&1 | tee logs/manual_YYYYMMDD_HHMM.log`。
 
 如果脚本没有执行权限，可以运行：
 
@@ -80,7 +109,7 @@ chmod +x run_demo.sh
 训练完成后生成文本：
 
 ```bash
-/Users/mac/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 code/src/mini_transformer_lm.py generate --prompt "史進"
+/Users/mac/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 code/src/mini_transformer_lm.py generate --prompt "问：用户U1001近期最可能的购买意图是什么？答："
 ```
 
 如果你使用自己的 Python 环境，先安装依赖：
@@ -88,7 +117,7 @@ chmod +x run_demo.sh
 ```bash
 python3 -m pip install -r requirements.txt
 python3 code/src/mini_transformer_lm.py train
-python3 code/src/mini_transformer_lm.py generate --prompt "史進"
+python3 code/src/mini_transformer_lm.py generate --prompt "问：用户U1001近期最可能的购买意图是什么？答："
 ```
 
 ## 代码阅读路线
@@ -103,7 +132,8 @@ python3 code/src/mini_transformer_lm.py generate --prompt "史進"
 6. `Adam.step`：看参数如何更新。
 7. `MiniTransformerLM.generate`：看模型如何一个字一个字生成文本。
 
-> 💡 需要逐概念深入理解？打开 [`tracker/LEARNING_TRACKER.md`](tracker/LEARNING_TRACKER.md)，里面有分阶段学习计划 + 5 个配套 Demo + Mermaid 架构图。
+> 💡 需要逐概念深入理解？打开 [`tracker/LEARNING_TRACKER.md`](tracker/LEARNING_TRACKER.md)，里面有分阶段学习计划 (25/32 话题已覆盖) + 9 个配套 Demo + Mermaid 架构图。
+> 想看完整实践复盘？读 [`knowledge_doc/agent_llm_practice_series/01_agent_to_llm_practice.md`](knowledge_doc/agent_llm_practice_series/01_agent_to_llm_practice.md)。
 
 ## 你会看到什么
 
@@ -121,13 +151,37 @@ python3 code/src/mini_transformer_lm.py generate --prompt "史進"
 | `embed_dim` | 128 | token 向量维度 |
 | `hidden_dim` | 256 | FFN 隐藏层维度（扩张比 2x） |
 | 总参数量 | ≈ 0.8M | 约 80 万参数 |
-| 训练语料 | `data/train_data/` | 水滸傳原文 + QA 格式语料
+| 训练语料 | `data/train_data/` | 合成电商用户画像、商品画像、行为序列、意图问答，DummyJSON/Fake Store 公开假商品数据，以及 UCI 真实匿名电商会话/交易样本 |
+
+### 🔥 v2 升级版 (`mini_transformer_v2.py`)
+
+在 v1 基础上实现了四项架构升级（纯 NumPy 手写反向传播）：
+
+| 升级 | v1 | v2 |
+|:-----|:---|:---|
+| 层数 | 1 | **3** |
+| 注意力头 | 单头 | **4 头 (d_head=32)** |
+| 激活函数 | ReLU | **GELU** |
+| 归一化 | 无 | **Pre-LN LayerNorm** |
+| FFN 宽度 | 256 | **512** |
+| 参数量 | ~0.8M | ~0.83M |
+
+```bash
+# 运行 v2 两阶段训练
+./run_demo_v2.sh
+
+# 手动训练
+python3 code/src/mini_transformer_v2.py train \
+  --embed-dim 128 --hidden-dim 512 --num-heads 4 --num-layers 3 \
+  --steps 3000
+```
+
+最新实验 (v11): stage2 loss=0.1257, 5/8 eval pass, 54 参数梯度校验全部通过。
 
 ## 下一步学习路线
 
-1. 继续把 `steps` 调到 2000 或 5000，观察是否过拟合训练语料。
-2. 把 `hidden_dim` 从 96 改到 192 或 384，让 FFN 层也随 `embed_dim` 扩大。
-3. 把 `data/train_data/` 换成你自己的现代中文文本。
-4. 把字符级 tokenizer 换成 BPE tokenizer，接近真实 LLM。
-5. 用 PyTorch 重写这个模型，学习现代深度学习框架如何自动反向传播。
-6. 加多层 Transformer、多头注意力、LayerNorm，再对齐真实 GPT 架构。
+1. 继续把 `steps` 调到 5000，观察模型是否更稳定地生成“用户画像 → 商品属性 → 意图 → 推荐理由”的结构。
+2. 增加更多电商类目、商品属性和用户生命周期样本，例如新客、复购用户、流失风险用户。
+3. 把字符级 tokenizer 换成 BPE tokenizer，接近真实 LLM。
+4. 用 PyTorch 重写这个模型，学习现代深度学习框架如何自动反向传播。
+5. 加多层 Transformer、多头注意力、LayerNorm，再对齐真实 GPT 架构。

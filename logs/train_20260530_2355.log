@@ -1,0 +1,78 @@
+=== stage 1: product catalog pretraining ===
+data chars: 156371 | vocab: 880
+model: block=64, embed=128, hidden=256, steps=2200
+step    1 | loss 6.7804 | grad_norm 0.13
+step  220 | loss 1.2399 | grad_norm 0.82
+step  440 | loss 1.2083 | grad_norm 0.70
+step  660 | loss 1.0192 | grad_norm 0.67
+step  880 | loss 0.8490 | grad_norm 0.74
+step 1100 | loss 1.0766 | grad_norm 0.61
+step 1320 | loss 0.9443 | grad_norm 0.64
+step 1540 | loss 0.7236 | grad_norm 0.73
+step 1760 | loss 0.6170 | grad_norm 0.54
+step 1980 | loss 0.6692 | grad_norm 0.61
+step 2200 | loss 0.8288 | grad_norm 0.80
+saved checkpoint: checkpoints/mini_transformer_stage1.npz
+timestamped copy: checkpoints/mini_transformer_stage1_20260530_2359.npz
+
+--- sample ---
+用户画像：U1001
+商品标题：Prchasing Intention。
+访问月份：Nov；访客类型：回访用户；访问时间：工作日；是否成交：否。
+页面行为：商品页数量=10（中等），商品页停留=59.5555秒（中等）。
+辅助行为：管理页数量=0，信息页数量=
+
+=== stage 2: local user-intent fine-tuning ===
+loaded checkpoint: checkpoints/mini_transformer_stage1.npz
+data chars: 91100 | vocab: 880
+model: block=64, embed=128, hidden=256, steps=1600
+step    1 | loss 1.1060 | grad_norm 0.96
+step  160 | loss 0.3877 | grad_norm 0.70
+step  320 | loss 0.2884 | grad_norm 0.52
+step  480 | loss 0.2097 | grad_norm 0.50
+step  640 | loss 0.1802 | grad_norm 0.48
+step  800 | loss 0.2202 | grad_norm 0.68
+step  960 | loss 0.1661 | grad_norm 0.51
+step 1120 | loss 0.1937 | grad_norm 0.50
+step 1280 | loss 0.1439 | grad_norm 0.54
+step 1440 | loss 0.1418 | grad_norm 0.40
+step 1600 | loss 0.1443 | grad_norm 0.37
+saved checkpoint: checkpoints/mini_transformer.npz
+timestamped copy: checkpoints/mini_transformer_20260531_0001.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=深圳，年龄段=20-25，会员等级=普通，价格敏感度=高。
+兴趣标签：平价彩妆、国潮服饰、零食饮料、学习文具。
+长期偏好：喜欢直播间优惠、学生
+
+=== final generation ===
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+问：用户U1001应该匹配哪个
+
+=== batch evaluation ===
+[FAIL] U1001 intent
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+
+[FAIL] U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1003应该优先匹配商品P2003三模机械键盘，因为它符合游戏外设、桌面升级和新品参数比较行为。
+
+[FAIL] U1002 product
+问：用户U1002应该匹配哪个商品？答：用户U1003应该优先匹配商品P2003三模机械键盘，因为它符合游戏外设、桌面升级和新品参数比较行为。
+
+[PASS] U1003 product
+问：用户U1003应该匹配哪个商品？答：用户U1003应该优先匹配商品P2003三模机械键盘，因为它符合游戏外设、桌面升级和新品参数比较行为。
+
+[FAIL] U1007 intent
+问：用户U1007的唯一近期意图是什么？答：用户U1007的唯一近期意图是宠物用品周期补货，不是春夏通勤鞋、母婴湿巾、机械键盘或空气炸锅。
+
+[PASS] U1008 product
+问：用户U1008应该匹配哪个商品？答：用户U10008应该匹配商品P2008半马训练缓震跑鞋。
+
+[PASS] Real session revenue
+问：真实会话R5001是否成交？答：用户U1005近期最可能购买文具、双肩包、平价彩妆小样和零食饮料。
+
+[PASS] Real session action
+问：真实会话R5001适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+summary: 4/8 passed

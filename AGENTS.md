@@ -62,6 +62,7 @@
 | `data/train_data/*.txt` | 📝 **训练语料**，多个源文件 | 新增语料放此目录；训练前合并为 `all_train.txt`；文件名描述内容来源 |
 | `run_demo.sh` | 🚀 一键训练+生成脚本 | 路径指向 `code/src/mini_transformer_lm.py` 和 `data/train_data/` |
 | `checkpoints/` | 💾 训练后的模型参数 | 通过训练脚本生成 |
+| `logs/` | 🧾 **执行日志**，记录训练/评估过程 | 任何训练、批量评估、长时间实验都必须写入带时间戳的日志文件 |
 
 ---
 
@@ -90,9 +91,18 @@
 ### 4.4 训练语料规范
 
 - 所有语料放在 `data/train_data/`
-- 文件名描述内容来源（如 `tiny_story.txt`、`qa_format.txt`）
-- 新增语料后运行：`cat data/train_data/*.txt > data/train_data/all_train.txt`
-- 训练命令始终指向合并后的文件
+- 文件名描述内容来源（如 `ecommerce_profiles.txt`、`ecommerce_product_profiles.txt`、`ecommerce_intent_qa.txt`）
+- 新增语料后通过 `run_demo.sh` 自动生成 `all_train_stage1.txt`、`all_train_stage2.txt` 和 `all_train.txt`
+- 训练命令始终指向脚本生成的合并文件
+
+### 4.5 执行日志规范
+
+- 所有训练、批量评估、长时间实验必须写入 `logs/`。
+- 日志文件名使用时间戳：`logs/train_YYYYMMDD_HHMM.log`。
+- 日志至少包含：执行开始/结束时间、各阶段耗时、数据规模、模型参数、每个记录点的 `step/loss/grad_norm/step_sec/avg_step_sec/elapsed_sec`、checkpoint 路径、最终生成样例、批量测试结果。
+- 优先通过 `./run_demo.sh` 执行训练，因为脚本会同时实时打印并用 `tee` 保存日志。
+- 如果手动运行训练或评估命令，也必须使用同等日志方式保存输出，例如 `... 2>&1 | tee logs/manual_YYYYMMDD_HHMM.log`。
+- 训练或评估结束后，需要在回复用户时说明日志路径；如结果会进入实验记录，还要同步更新 `tracker/EXPERIMENTS.md`。
 
 ---
 
@@ -160,7 +170,10 @@
     → 是：同步更新 tracker（新增话题 + 文件地图）+ README（项目文件列表）
 
 □  我新增/修改了训练语料吗？
-    → 是：放 data/train_data/，运行合并命令，更新 README + tracker 文件地图
+    → 是：放 data/train_data/，运行合并命令，更新 README + tracker 文件地图；合成/真实数据边界必须写清楚
+
+□  我执行了训练、批量评估或长时间实验吗？
+    → 是：确认输出已写入 logs/，并在回复中给出日志路径；必要时更新 tracker/EXPERIMENTS.md
 
 □  我沉淀了稳定知识或方法论吗？
     → 是：写入 knowledge_doc/，并在 tracker/README 中保留入口

@@ -1,0 +1,8 @@
+data chars: 11794 | vocab: 815
+model: block=16, embed=16, hidden=32, steps=1
+step    1 | loss 6.7027 | grad_norm 0.19
+saved checkpoint: checkpoints/smoke_test.npz
+timestamped copy: checkpoints/smoke_test_20260530_2309.npz
+
+--- sample ---
+用户画像：U1001用。索运喂索的的

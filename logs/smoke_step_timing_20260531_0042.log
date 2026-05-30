@@ -1,0 +1,9 @@
+data chars: 1382 | vocab: 391
+model: L=1, heads=2, embed=16, hidden=32, steps=1
+params: 15,367
+step     1 | loss 5.9627 | grad_norm 1.16 | step_sec 0.003 | avg_step_sec 0.003 | elapsed_sec 0.0
+saved: checkpoints/smoke_step_timing_v2.npz
+timestamp copy: checkpoints/smoke_step_timing_v2_20260531_0042.npz
+
+--- sample ---
+用户画像：U1001视感、耗

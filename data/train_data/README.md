@@ -1,5 +1,26 @@
 # Training Data
 
-This directory is for local training corpora. Data files here are ignored by Git because they can grow large.
+This directory stores small, tracked source corpora for the teaching demo.
 
-Keep small examples or provenance notes in this README when needed.
+Current corpus theme: synthetic ecommerce user profile, product profile, intent, interest, and behavior data.
+
+Tracked source files:
+
+- `ecommerce_profiles.txt`: synthetic user profiles, interest tags, and recent intent.
+- `ecommerce_behavior_events.txt`: synthetic browsing/search/cart/order behavior sequences.
+- `ecommerce_intent_qa.txt`: unified Q&A samples for intent and recommendation text.
+- `ecommerce_user_intent_bindings.txt`: compact user-intent-product binding samples to reduce ID mixups.
+- `ecommerce_product_profiles.txt`: synthetic product profiles, attributes, selling points, and fit scenarios.
+- `ecommerce_product_attribute_qa.txt`: unified Q&A samples for product attributes and user-product matching.
+- `ecommerce_public_dummyjson_products.txt`: internet-sourced fake product samples rewritten from DummyJSON Products API.
+- `ecommerce_public_product_catalog_bulk.txt`: larger public fake product catalog converted from DummyJSON Products and Fake Store API.
+- `ecommerce_real_uci_online_shoppers_sessions.txt`: anonymized real ecommerce session samples converted from the UCI Online Shoppers Purchasing Intention Dataset.
+- `ecommerce_real_uci_online_retail_transactions.txt`: anonymized real customer transaction sequences converted from the UCI Online Retail Dataset.
+
+Generated file:
+
+- `all_train_stage1.txt`: generated corpus for product catalog pretraining; every source file is separated with `<|EOS|>`.
+- `all_train_stage2.txt`: generated fine-tuning corpus that repeats local user/profile/intent/product-match examples, also separated with `<|EOS|>`.
+- `all_train.txt`: concatenation of stage 1 and stage 2 files for inspection; ignored by Git because it can grow large.
+
+Privacy note: all user IDs, product IDs, behavior records, and local products here are fictional teaching samples. Internet-sourced product samples use fake product APIs intended for teaching, testing, and prototyping. UCI session samples are anonymous aggregate browsing-session features. UCI retail transaction samples use anonymous `CustomerID` values and contain no names, addresses, or contact details.

@@ -8,5 +8,5 @@ venv/
 # Checkpoints are large binary files
 checkpoints/*.npz
 
-# Generated/merged training file — source corpora in train_data/ are tracked
-data/train_data/all_train.txt
+# Generated/merged training files — source corpora in train_data/ are tracked
+data/train_data/all_train*.txt

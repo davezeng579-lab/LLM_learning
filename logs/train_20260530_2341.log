@@ -1,0 +1,51 @@
+=== stage 1: product catalog pretraining ===
+data chars: 94633 | vocab: 856
+model: block=64, embed=128, hidden=256, steps=2200
+step    1 | loss 6.7515 | grad_norm 0.14
+step  220 | loss 1.4608 | grad_norm 0.78
+step  440 | loss 1.7325 | grad_norm 0.63
+step  660 | loss 1.1193 | grad_norm 0.69
+step  880 | loss 1.3685 | grad_norm 0.72
+step 1100 | loss 1.1819 | grad_norm 0.84
+step 1320 | loss 1.2888 | grad_norm 1.02
+step 1540 | loss 1.1060 | grad_norm 0.78
+step 1760 | loss 0.9079 | grad_norm 0.77
+step 1980 | loss 0.7836 | grad_norm 0.72
+step 2200 | loss 0.8024 | grad_norm 0.89
+saved checkpoint: checkpoints/mini_transformer_stage1.npz
+timestamped copy: checkpoints/mini_transformer_stage1_20260530_2344.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=西安，年龄段=328-32，会员等级=金卡，价格敏感度=中等。
+兴趣标签：家用电器、健康食品、健康食品牌和家庭需求。
+属于运动配件把原始描述摘要百搭香水t息：人货匹配人应该匹配哪个商品？
+答：用户画像应该包含商品P2002
+
+=== stage 2: local user-intent fine-tuning ===
+loaded checkpoint: checkpoints/mini_transformer_stage1.npz
+data chars: 91100 | vocab: 856
+model: block=64, embed=128, hidden=256, steps=1600
+step    1 | loss 0.7786 | grad_norm 0.89
+step  160 | loss 0.2781 | grad_norm 0.56
+step  320 | loss 0.2710 | grad_norm 0.57
+step  480 | loss 0.2165 | grad_norm 0.62
+step  640 | loss 0.1637 | grad_norm 0.60
+step  800 | loss 0.2100 | grad_norm 0.66
+step  960 | loss 0.1561 | grad_norm 0.49
+step 1120 | loss 0.1688 | grad_norm 0.42
+step 1280 | loss 0.1252 | grad_norm 0.37
+step 1440 | loss 0.1629 | grad_norm 0.39
+step 1600 | loss 0.1549 | grad_norm 0.45
+saved checkpoint: checkpoints/mini_transformer.npz
+timestamped copy: checkpoints/mini_transformer_20260530_2347.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=上海，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：家用电器、健康食品、户外运动、茶具。
+长期偏好：关注质量、保修、能耗和
+
+=== final generation ===
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+问：用户U1008应该匹配哪个

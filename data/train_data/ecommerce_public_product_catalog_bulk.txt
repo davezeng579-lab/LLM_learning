@@ -1,0 +1,2829 @@
+# 公开网络商品扩展语料：DummyJSON 全量商品 + Fake Store 补充样本
+# 来源1：https://dummyjson.com/products?limit=0&select=title,description,category,price,rating,brand,stock,tags
+# 来源2：https://fakestoreapi.com/products
+# 抓取时间：2026-05-30 23:15 左右
+# 说明：用于教学/原型测试的公开商品样例；本文件把原始字段改写为统一中文训练模板。
+
+公开商品画像：D3001
+商品标题：Essence Mascara Lash Princess
+中文类目：美妆护理。
+价格带：低价位，价格=9.99美元，评分=2.56，库存=99。
+品牌：Essence。
+属性标签：beauty、mascara。
+原始描述摘要：The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achie。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3001属于什么类目？
+答：D3001属于美妆护理，价格带是低价位。
+问：什么用户适合推荐D3001？
+答：D3001适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3002
+商品标题：Eyeshadow Palette with Mirror
+中文类目：美妆护理。
+价格带：低价位，价格=19.99美元，评分=2.86，库存=34。
+品牌：Glamour Beauty。
+属性标签：beauty、eyeshadow。
+原始描述摘要：The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3002属于什么类目？
+答：D3002属于美妆护理，价格带是低价位。
+问：什么用户适合推荐D3002？
+答：D3002适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3003
+商品标题：Powder Canister
+中文类目：美妆护理。
+价格带：低价位，价格=14.99美元，评分=4.64，库存=89。
+品牌：Velvet Touch。
+属性标签：beauty、face powder。
+原始描述摘要：The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightwe。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3003属于什么类目？
+答：D3003属于美妆护理，价格带是低价位。
+问：什么用户适合推荐D3003？
+答：D3003适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3004
+商品标题：Red Lipstick
+中文类目：美妆护理。
+价格带：低价位，价格=12.99美元，评分=4.36，库存=91。
+品牌：Chic Cosmetics。
+属性标签：beauty、lipstick。
+原始描述摘要：The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmen。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3004属于什么类目？
+答：D3004属于美妆护理，价格带是低价位。
+问：什么用户适合推荐D3004？
+答：D3004适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3005
+商品标题：Red Nail Polish
+中文类目：美妆护理。
+价格带：低价位，价格=8.99美元，评分=4.32，库存=79。
+品牌：Nail Couture。
+属性标签：beauty、nail polish。
+原始描述摘要：The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formu。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3005属于什么类目？
+答：D3005属于美妆护理，价格带是低价位。
+问：什么用户适合推荐D3005？
+答：D3005适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3006
+商品标题：Calvin Klein CK One
+中文类目：香氛。
+价格带：中低价位，价格=49.99美元，评分=4.37，库存=29。
+品牌：Calvin Klein。
+属性标签：fragrances、perfumes。
+原始描述摘要：CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fr。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3006属于什么类目？
+答：D3006属于香氛，价格带是中低价位。
+问：什么用户适合推荐D3006？
+答：D3006适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3007
+商品标题：Chanel Coco Noir Eau De
+中文类目：香氛。
+价格带：中高价位，价格=129.99美元，评分=4.26，库存=58。
+品牌：Chanel。
+属性标签：fragrances、perfumes。
+原始描述摘要：Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwoo。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3007属于什么类目？
+答：D3007属于香氛，价格带是中高价位。
+问：什么用户适合推荐D3007？
+答：D3007适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3008
+商品标题：Dior J'adore
+中文类目：香氛。
+价格带：中低价位，价格=89.99美元，评分=3.8，库存=98。
+品牌：Dior。
+属性标签：fragrances、perfumes。
+原始描述摘要：J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3008属于什么类目？
+答：D3008属于香氛，价格带是中低价位。
+问：什么用户适合推荐D3008？
+答：D3008适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3009
+商品标题：Dolce Shine Eau de
+中文类目：香氛。
+价格带：中低价位，价格=69.99美元，评分=3.96，库存=4。
+品牌：Dolce & Gabbana。
+属性标签：fragrances、perfumes。
+原始描述摘要：Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blond。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3009属于什么类目？
+答：D3009属于香氛，价格带是中低价位。
+问：什么用户适合推荐D3009？
+答：D3009适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3010
+商品标题：Gucci Bloom Eau de
+中文类目：香氛。
+价格带：中低价位，价格=79.99美元，评分=2.74，库存=91。
+品牌：Gucci。
+属性标签：fragrances、perfumes。
+原始描述摘要：Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creep。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：关注妆容、香味、送礼和日常护理的用户。
+问：D3010属于什么类目？
+答：D3010属于香氛，价格带是中低价位。
+问：什么用户适合推荐D3010？
+答：D3010适合关注妆容、香味、送礼和日常护理的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3011
+商品标题：Annibale Colombo Bed
+中文类目：家具家居。
+价格带：高价位，价格=1899.99美元，评分=4.77，库存=88。
+品牌：Annibale Colombo。
+属性标签：furniture、beds。
+原始描述摘要：The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfo。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3011属于什么类目？
+答：D3011属于家具家居，价格带是高价位。
+问：什么用户适合推荐D3011？
+答：D3011适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3012
+商品标题：Annibale Colombo Sofa
+中文类目：家具家居。
+价格带：高价位，价格=2499.99美元，评分=3.92，库存=60。
+品牌：Annibale Colombo。
+属性标签：furniture、sofas。
+原始描述摘要：The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and pr。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3012属于什么类目？
+答：D3012属于家具家居，价格带是高价位。
+问：什么用户适合推荐D3012？
+答：D3012适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3013
+商品标题：Bedside Table African Cherry
+中文类目：家具家居。
+价格带：中高价位，价格=299.99美元，评分=2.87，库存=64。
+品牌：Furniture Co.。
+属性标签：furniture、bedside tables。
+原始描述摘要：The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3013属于什么类目？
+答：D3013属于家具家居，价格带是中高价位。
+问：什么用户适合推荐D3013？
+答：D3013适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3014
+商品标题：Knoll Saarinen Executive Conference Chair
+中文类目：家具家居。
+价格带：中高价位，价格=499.99美元，评分=4.88，库存=26。
+品牌：Knoll。
+属性标签：furniture、office chairs。
+原始描述摘要：The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conf。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3014属于什么类目？
+答：D3014属于家具家居，价格带是中高价位。
+问：什么用户适合推荐D3014？
+答：D3014适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3015
+商品标题：Wooden Bathroom Sink With Mirror
+中文类目：家具家居。
+价格带：高价位，价格=799.99美元，评分=3.59，库存=7。
+品牌：Bath Trends。
+属性标签：furniture、bathroom。
+原始描述摘要：The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sin。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3015属于什么类目？
+答：D3015属于家具家居，价格带是高价位。
+问：什么用户适合推荐D3015？
+答：D3015适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3016
+商品标题：Apple
+中文类目：食品杂货。
+价格带：低价位，价格=1.99美元，评分=4.19，库存=8。
+属性标签：fruits。
+原始描述摘要：Fresh and crisp apples, perfect for snacking or incorporating into various recipes.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3016属于什么类目？
+答：D3016属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3016？
+答：D3016适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3017
+商品标题：Beef Steak
+中文类目：食品杂货。
+价格带：低价位，价格=12.99美元，评分=4.47，库存=86。
+属性标签：meat。
+原始描述摘要：High-quality beef steak, great for grilling or cooking to your preferred level of doneness.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3017属于什么类目？
+答：D3017属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3017？
+答：D3017适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3018
+商品标题：Cat Food
+中文类目：食品杂货。
+价格带：低价位，价格=8.99美元，评分=3.13，库存=46。
+属性标签：pet supplies、cat food。
+原始描述摘要：Nutritious cat food formulated to meet the dietary needs of your feline friend.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3018属于什么类目？
+答：D3018属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3018？
+答：D3018适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3019
+商品标题：Chicken Meat
+中文类目：食品杂货。
+价格带：低价位，价格=9.99美元，评分=3.19，库存=97。
+属性标签：meat。
+原始描述摘要：Fresh and tender chicken meat, suitable for various culinary preparations.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3019属于什么类目？
+答：D3019属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3019？
+答：D3019适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3020
+商品标题：Cooking Oil
+中文类目：食品杂货。
+价格带：低价位，价格=4.99美元，评分=4.8，库存=10。
+属性标签：cooking essentials。
+原始描述摘要：Versatile cooking oil suitable for frying, sautéing, and various culinary applications.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3020属于什么类目？
+答：D3020属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3020？
+答：D3020适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3021
+商品标题：Cucumber
+中文类目：食品杂货。
+价格带：低价位，价格=1.49美元，评分=4.07，库存=84。
+属性标签：vegetables。
+原始描述摘要：Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3021属于什么类目？
+答：D3021属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3021？
+答：D3021适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3022
+商品标题：Dog Food
+中文类目：食品杂货。
+价格带：低价位，价格=10.99美元，评分=4.55，库存=71。
+属性标签：pet supplies、dog food。
+原始描述摘要：Specially formulated dog food designed to provide essential nutrients for your canine companion.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3022属于什么类目？
+答：D3022属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3022？
+答：D3022适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3023
+商品标题：Eggs
+中文类目：食品杂货。
+价格带：低价位，价格=2.99美元，评分=2.53，库存=9。
+属性标签：dairy。
+原始描述摘要：Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3023属于什么类目？
+答：D3023属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3023？
+答：D3023适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3024
+商品标题：Fish Steak
+中文类目：食品杂货。
+价格带：低价位，价格=14.99美元，评分=3.78，库存=74。
+属性标签：seafood。
+原始描述摘要：Quality fish steak, suitable for grilling, baking, or pan-searing.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3024属于什么类目？
+答：D3024属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3024？
+答：D3024适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3025
+商品标题：Green Bell Pepper
+中文类目：食品杂货。
+价格带：低价位，价格=1.29美元，评分=3.25，库存=33。
+属性标签：vegetables。
+原始描述摘要：Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3025属于什么类目？
+答：D3025属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3025？
+答：D3025适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3026
+商品标题：Green Chili Pepper
+中文类目：食品杂货。
+价格带：低价位，价格=0.99美元，评分=3.66，库存=3。
+属性标签：vegetables。
+原始描述摘要：Spicy green chili pepper, ideal for adding heat to your favorite recipes.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3026属于什么类目？
+答：D3026属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3026？
+答：D3026适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3027
+商品标题：Honey Jar
+中文类目：食品杂货。
+价格带：低价位，价格=6.99美元，评分=3.97，库存=34。
+属性标签：condiments。
+原始描述摘要：Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3027属于什么类目？
+答：D3027属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3027？
+答：D3027适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3028
+商品标题：Ice Cream
+中文类目：食品杂货。
+价格带：低价位，价格=5.49美元，评分=3.39，库存=27。
+属性标签：desserts。
+原始描述摘要：Creamy and delicious ice cream, available in various flavors for a delightful treat.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3028属于什么类目？
+答：D3028属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3028？
+答：D3028适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3029
+商品标题：Juice
+中文类目：食品杂货。
+价格带：低价位，价格=3.99美元，评分=3.94，库存=50。
+属性标签：beverages。
+原始描述摘要：Refreshing fruit juice, packed with vitamins and great for staying hydrated.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3029属于什么类目？
+答：D3029属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3029？
+答：D3029适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3030
+商品标题：Kiwi
+中文类目：食品杂货。
+价格带：低价位，价格=2.49美元，评分=4.93，库存=99。
+属性标签：fruits。
+原始描述摘要：Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3030属于什么类目？
+答：D3030属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3030？
+答：D3030适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3031
+商品标题：Lemon
+中文类目：食品杂货。
+价格带：低价位，价格=0.79美元，评分=3.53，库存=31。
+属性标签：fruits。
+原始描述摘要：Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3031属于什么类目？
+答：D3031属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3031？
+答：D3031适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3032
+商品标题：Milk
+中文类目：食品杂货。
+价格带：低价位，价格=3.49美元，评分=2.61，库存=27。
+属性标签：dairy。
+原始描述摘要：Fresh and nutritious milk, a staple for various recipes and daily consumption.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3032属于什么类目？
+答：D3032属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3032？
+答：D3032适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3033
+商品标题：Mulberry
+中文类目：食品杂货。
+价格带：低价位，价格=4.99美元，评分=4.95，库存=99。
+属性标签：fruits。
+原始描述摘要：Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3033属于什么类目？
+答：D3033属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3033？
+答：D3033适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3034
+商品标题：Nescafe Coffee
+中文类目：食品杂货。
+价格带：低价位，价格=7.99美元，评分=4.82，库存=57。
+属性标签：beverages、coffee。
+原始描述摘要：Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3034属于什么类目？
+答：D3034属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3034？
+答：D3034适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3035
+商品标题：Potatoes
+中文类目：食品杂货。
+价格带：低价位，价格=2.29美元，评分=4.81，库存=13。
+属性标签：vegetables。
+原始描述摘要：Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3035属于什么类目？
+答：D3035属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3035？
+答：D3035适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3036
+商品标题：Protein Powder
+中文类目：食品杂货。
+价格带：低价位，价格=19.99美元，评分=4.18，库存=80。
+属性标签：health supplements。
+原始描述摘要：Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3036属于什么类目？
+答：D3036属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3036？
+答：D3036适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3037
+商品标题：Red Onions
+中文类目：食品杂货。
+价格带：低价位，价格=1.99美元，评分=4.2，库存=82。
+属性标签：vegetables。
+原始描述摘要：Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3037属于什么类目？
+答：D3037属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3037？
+答：D3037适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3038
+商品标题：Rice
+中文类目：食品杂货。
+价格带：低价位，价格=5.99美元，评分=3.18，库存=59。
+属性标签：grains。
+原始描述摘要：High-quality rice, a staple for various cuisines and a versatile base for many dishes.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3038属于什么类目？
+答：D3038属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3038？
+答：D3038适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3039
+商品标题：Soft Drinks
+中文类目：食品杂货。
+价格带：低价位，价格=1.99美元，评分=4.75，库存=53。
+属性标签：beverages。
+原始描述摘要：Assorted soft drinks in various flavors, perfect for refreshing beverages.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3039属于什么类目？
+答：D3039属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3039？
+答：D3039适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3040
+商品标题：Strawberry
+中文类目：食品杂货。
+价格带：低价位，价格=3.99美元，评分=3.08，库存=46。
+属性标签：fruits。
+原始描述摘要：Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3040属于什么类目？
+答：D3040属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3040？
+答：D3040适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3041
+商品标题：Tissue Paper Box
+中文类目：食品杂货。
+价格带：低价位，价格=2.49美元，评分=2.69，库存=86。
+属性标签：household essentials。
+原始描述摘要：Convenient tissue paper box for everyday use, providing soft and absorbent tissues.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3041属于什么类目？
+答：D3041属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3041？
+答：D3041适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3042
+商品标题：Water
+中文类目：食品杂货。
+价格带：低价位，价格=0.99美元，评分=4.96，库存=53。
+属性标签：beverages。
+原始描述摘要：Pure and refreshing bottled water, essential for staying hydrated throughout the day.。
+适配意图：家庭囤货、日常烹饪或高频复购。
+适配人群：家庭囤货、日常做饭和高频复购用户。
+问：D3042属于什么类目？
+答：D3042属于食品杂货，价格带是低价位。
+问：什么用户适合推荐D3042？
+答：D3042适合家庭囤货、日常做饭和高频复购用户，推荐理由是家庭囤货、日常烹饪或高频复购。
+
+公开商品画像：D3043
+商品标题：Decoration Swing
+中文类目：家居装饰。
+价格带：中低价位，价格=59.99美元，评分=3.16，库存=47。
+属性标签：home decor、swing。
+原始描述摘要：The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touc。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3043属于什么类目？
+答：D3043属于家居装饰，价格带是中低价位。
+问：什么用户适合推荐D3043？
+答：D3043适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3044
+商品标题：Family Tree Photo Frame
+中文类目：家居装饰。
+价格带：中低价位，价格=29.99美元，评分=4.53，库存=77。
+属性标签：home decor、photo frame。
+原始描述摘要：The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With m。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3044属于什么类目？
+答：D3044属于家居装饰，价格带是中低价位。
+问：什么用户适合推荐D3044？
+答：D3044适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3045
+商品标题：House Showpiece Plant
+中文类目：家居装饰。
+价格带：中低价位，价格=39.99美元，评分=4.67，库存=28。
+属性标签：home decor、artificial plants。
+原始描述摘要：The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need f。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3045属于什么类目？
+答：D3045属于家居装饰，价格带是中低价位。
+问：什么用户适合推荐D3045？
+答：D3045适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3046
+商品标题：Plant Pot
+中文类目：家居装饰。
+价格带：低价位，价格=14.99美元，评分=3.01，库存=59。
+属性标签：home decor、plant accessories。
+原始描述摘要：The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3046属于什么类目？
+答：D3046属于家居装饰，价格带是低价位。
+问：什么用户适合推荐D3046？
+答：D3046适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3047
+商品标题：Table Lamp
+中文类目：家居装饰。
+价格带：中低价位，价格=49.99美元，评分=3.55，库存=9。
+属性标签：home decor、lighting。
+原始描述摘要：The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, i。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3047属于什么类目？
+答：D3047属于家居装饰，价格带是中低价位。
+问：什么用户适合推荐D3047？
+答：D3047适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3048
+商品标题：Bamboo Spatula
+中文类目：厨房用品。
+价格带：低价位，价格=7.99美元，评分=3.27，库存=37。
+属性标签：kitchen tools、utensils。
+原始描述摘要：The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, an。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3048属于什么类目？
+答：D3048属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3048？
+答：D3048适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3049
+商品标题：Black Aluminium Cup
+中文类目：厨房用品。
+价格带：低价位，价格=5.99美元，评分=4.46，库存=75。
+属性标签：drinkware、cups。
+原始描述摘要：The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3049属于什么类目？
+答：D3049属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3049？
+答：D3049适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3050
+商品标题：Black Whisk
+中文类目：厨房用品。
+价格带：低价位，价格=9.99美元，评分=3.9，库存=73。
+属性标签：kitchen tools、utensils。
+原始描述摘要：The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek de。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3050属于什么类目？
+答：D3050属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3050？
+答：D3050适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3051
+商品标题：Boxed Blender
+中文类目：厨房用品。
+价格带：中低价位，价格=39.99美元，评分=4.56，库存=9。
+属性标签：kitchen appliances、blenders。
+原始描述摘要：The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient de。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3051属于什么类目？
+答：D3051属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3051？
+答：D3051适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3052
+商品标题：Carbon Steel Wok
+中文类目：厨房用品。
+价格带：中低价位，价格=29.99美元，评分=4.05，库存=40。
+属性标签：cookware、woks。
+原始描述摘要：The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturd。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3052属于什么类目？
+答：D3052属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3052？
+答：D3052适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3053
+商品标题：Chopping Board
+中文类目：厨房用品。
+价格带：低价位，价格=12.99美元，评分=3.7，库存=14。
+属性标签：kitchen tools、cutting boards。
+原始描述摘要：The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it prov。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3053属于什么类目？
+答：D3053属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3053？
+答：D3053适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3054
+商品标题：Citrus Squeezer Yellow
+中文类目：厨房用品。
+价格带：低价位，价格=8.99美元，评分=4.63，库存=22。
+属性标签：kitchen tools、juicers。
+原始描述摘要：The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3054属于什么类目？
+答：D3054属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3054？
+答：D3054适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3055
+商品标题：Egg Slicer
+中文类目：厨房用品。
+价格带：低价位，价格=6.99美元，评分=3.09，库存=40。
+属性标签：kitchen tools、slicers。
+原始描述摘要：The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and o。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3055属于什么类目？
+答：D3055属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3055？
+答：D3055适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3056
+商品标题：Electric Stove
+中文类目：厨房用品。
+价格带：中低价位，价格=49.99美元，评分=4.11，库存=21。
+属性标签：kitchen appliances、cooktops。
+原始描述摘要：The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an addit。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3056属于什么类目？
+答：D3056属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3056？
+答：D3056适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3057
+商品标题：Fine Mesh Strainer
+中文类目：厨房用品。
+价格带：低价位，价格=9.99美元，评分=3.04，库存=85。
+属性标签：kitchen tools、strainers。
+原始描述摘要：The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh en。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3057属于什么类目？
+答：D3057属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3057？
+答：D3057适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3058
+商品标题：Fork
+中文类目：厨房用品。
+价格带：低价位，价格=3.99美元，评分=3.11，库存=7。
+属性标签：kitchen tools、utensils。
+原始描述摘要：The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3058属于什么类目？
+答：D3058属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3058？
+答：D3058适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3059
+商品标题：Glass
+中文类目：厨房用品。
+价格带：低价位，价格=4.99美元，评分=4.02，库存=46。
+属性标签：drinkware、glasses。
+原始描述摘要：The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design all。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3059属于什么类目？
+答：D3059属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3059？
+答：D3059适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3060
+商品标题：Grater Black
+中文类目：厨房用品。
+价格带：低价位，价格=10.99美元，评分=3.21，库存=84。
+属性标签：kitchen tools、graters。
+原始描述摘要：The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sha。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3060属于什么类目？
+答：D3060属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3060？
+答：D3060适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3061
+商品标题：Hand Blender
+中文类目：厨房用品。
+价格带：中低价位，价格=34.99美元，评分=3.86，库存=84。
+属性标签：kitchen appliances、blenders。
+原始描述摘要：The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and p。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3061属于什么类目？
+答：D3061属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3061？
+答：D3061适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3062
+商品标题：Ice Cube Tray
+中文类目：厨房用品。
+价格带：低价位，价格=5.99美元，评分=4.71，库存=13。
+属性标签：kitchen tools、ice cube trays。
+原始描述摘要：The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your dr。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3062属于什么类目？
+答：D3062属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3062？
+答：D3062适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3063
+商品标题：Kitchen Sieve
+中文类目：厨房用品。
+价格带：低价位，价格=7.99美元，评分=3.09，库存=68。
+属性标签：kitchen tools、strainers。
+原始描述摘要：The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3063属于什么类目？
+答：D3063属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3063？
+答：D3063适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3064
+商品标题：Knife
+中文类目：厨房用品。
+价格带：低价位，价格=14.99美元，评分=3.26，库存=7。
+属性标签：kitchen tools、cutlery。
+原始描述摘要：The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3064属于什么类目？
+答：D3064属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3064？
+答：D3064适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3065
+商品标题：Lunch Box
+中文类目：厨房用品。
+价格带：低价位，价格=12.99美元，评分=4.93，库存=94。
+属性标签：kitchen tools、storage。
+原始描述摘要：The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments fo。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3065属于什么类目？
+答：D3065属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3065？
+答：D3065适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3066
+商品标题：Microwave Oven
+中文类目：厨房用品。
+价格带：中低价位，价格=89.99美元，评分=4.82，库存=59。
+属性标签：kitchen appliances、microwaves。
+原始描述摘要：The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3066属于什么类目？
+答：D3066属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3066？
+答：D3066适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3067
+商品标题：Mug Tree Stand
+中文类目：厨房用品。
+价格带：低价位，价格=15.99美元，评分=2.64，库存=88。
+属性标签：kitchen tools、organization。
+原始描述摘要：The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs ea。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3067属于什么类目？
+答：D3067属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3067？
+答：D3067适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3068
+商品标题：Pan
+中文类目：厨房用品。
+价格带：中低价位，价格=24.99美元，评分=2.79，库存=90。
+属性标签：cookware、pans。
+原始描述摘要：The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-s。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3068属于什么类目？
+答：D3068属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3068？
+答：D3068适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3069
+商品标题：Plate
+中文类目：厨房用品。
+价格带：低价位，价格=3.99美元，评分=3.65，库存=66。
+属性标签：dinnerware、plates。
+原始描述摘要：The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3069属于什么类目？
+答：D3069属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3069？
+答：D3069适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3070
+商品标题：Red Tongs
+中文类目：厨房用品。
+价格带：低价位，价格=6.99美元，评分=4.42，库存=82。
+属性标签：kitchen tools、tongs。
+原始描述摘要：The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3070属于什么类目？
+答：D3070属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3070？
+答：D3070适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3071
+商品标题：Silver Pot With Glass Cap
+中文类目：厨房用品。
+价格带：中低价位，价格=39.99美元，评分=3.22，库存=40。
+属性标签：cookware、pots。
+原始描述摘要：The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3071属于什么类目？
+答：D3071属于厨房用品，价格带是中低价位。
+问：什么用户适合推荐D3071？
+答：D3071适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3072
+商品标题：Slotted Turner
+中文类目：厨房用品。
+价格带：低价位，价格=8.99美元，评分=3.4，库存=88。
+属性标签：kitchen tools、turners。
+原始描述摘要：The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allow。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3072属于什么类目？
+答：D3072属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3072？
+答：D3072适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3073
+商品标题：Spice Rack
+中文类目：厨房用品。
+价格带：低价位，价格=19.99美元，评分=4.87，库存=79。
+属性标签：kitchen tools、organization。
+原始描述摘要：The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within r。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3073属于什么类目？
+答：D3073属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3073？
+答：D3073适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3074
+商品标题：Spoon
+中文类目：厨房用品。
+价格带：低价位，价格=4.99美元，评分=4.03，库存=59。
+属性标签：kitchen tools、utensils。
+原始描述摘要：The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3074属于什么类目？
+答：D3074属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3074？
+答：D3074适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3075
+商品标题：Tray
+中文类目：厨房用品。
+价格带：低价位，价格=16.99美元，评分=4.62，库存=71。
+属性标签：serveware、trays。
+原始描述摘要：The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design mak。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3075属于什么类目？
+答：D3075属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3075？
+答：D3075适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3076
+商品标题：Wooden Rolling Pin
+中文类目：厨房用品。
+价格带：低价位，价格=11.99美元，评分=2.92，库存=80。
+属性标签：kitchen tools、baking。
+原始描述摘要：The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and stur。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3076属于什么类目？
+答：D3076属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3076？
+答：D3076适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3077
+商品标题：Yellow Peeler
+中文类目：厨房用品。
+价格带：低价位，价格=5.99美元，评分=4.24，库存=35。
+属性标签：kitchen tools、peelers。
+原始描述摘要：The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a 。
+适配意图：家居升级、厨房补充或新房装修。
+适配人群：正在装修、改善居家体验或补充厨房用品的用户。
+问：D3077属于什么类目？
+答：D3077属于厨房用品，价格带是低价位。
+问：什么用户适合推荐D3077？
+答：D3077适合正在装修、改善居家体验或补充厨房用品的用户，推荐理由是家居升级、厨房补充或新房装修。
+
+公开商品画像：D3078
+商品标题：Apple MacBook Pro 14 Inch Space Grey
+中文类目：笔记本电脑。
+价格带：高价位，价格=1999.99美元，评分=3.65，库存=24。
+品牌：Apple。
+属性标签：laptops、apple。
+原始描述摘要：The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for except。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3078属于什么类目？
+答：D3078属于笔记本电脑，价格带是高价位。
+问：什么用户适合推荐D3078？
+答：D3078适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3079
+商品标题：Asus Zenbook Pro Dual Screen Laptop
+中文类目：笔记本电脑。
+价格带：高价位，价格=1799.99美元，评分=3.95，库存=45。
+品牌：Asus。
+属性标签：laptops。
+原始描述摘要：The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3079属于什么类目？
+答：D3079属于笔记本电脑，价格带是高价位。
+问：什么用户适合推荐D3079？
+答：D3079适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3080
+商品标题：Huawei Matebook X Pro
+中文类目：笔记本电脑。
+价格带：高价位，价格=1399.99美元，评分=4.98，库存=75。
+品牌：Huawei。
+属性标签：laptops。
+原始描述摘要：The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3080属于什么类目？
+答：D3080属于笔记本电脑，价格带是高价位。
+问：什么用户适合推荐D3080？
+答：D3080适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3081
+商品标题：Lenovo Yoga 920
+中文类目：笔记本电脑。
+价格带：高价位，价格=1099.99美元，评分=2.86，库存=40。
+品牌：Lenovo。
+属性标签：laptops。
+原始描述摘要：The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop o。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3081属于什么类目？
+答：D3081属于笔记本电脑，价格带是高价位。
+问：什么用户适合推荐D3081？
+答：D3081适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3082
+商品标题：New DELL XPS 13 9300 Laptop
+中文类目：笔记本电脑。
+价格带：高价位，价格=1499.99美元，评分=2.67，库存=74。
+品牌：Dell。
+属性标签：laptops。
+原始描述摘要：The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdg。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3082属于什么类目？
+答：D3082属于笔记本电脑，价格带是高价位。
+问：什么用户适合推荐D3082？
+答：D3082适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3083
+商品标题：Blue & Black Check Shirt
+中文类目：男装衬衫。
+价格带：中低价位，价格=29.99美元，评分=3.64，库存=38。
+品牌：Fashion Trends。
+属性标签：clothing、men's shirts。
+原始描述摘要：The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3083属于什么类目？
+答：D3083属于男装衬衫，价格带是中低价位。
+问：什么用户适合推荐D3083？
+答：D3083适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3084
+商品标题：Gigabyte Aorus Men Tshirt
+中文类目：男装衬衫。
+价格带：中低价位，价格=24.99美元，评分=3.18，库存=90。
+品牌：Gigabyte。
+属性标签：clothing、men's t-shirts。
+原始描述摘要：The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3084属于什么类目？
+答：D3084属于男装衬衫，价格带是中低价位。
+问：什么用户适合推荐D3084？
+答：D3084适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3085
+商品标题：Man Plaid Shirt
+中文类目：男装衬衫。
+价格带：中低价位，价格=34.99美元，评分=3.46，库存=82。
+品牌：Classic Wear。
+属性标签：clothing、men's shirts。
+原始描述摘要：The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3085属于什么类目？
+答：D3085属于男装衬衫，价格带是中低价位。
+问：什么用户适合推荐D3085？
+答：D3085适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3086
+商品标题：Man Short Sleeve Shirt
+中文类目：男装衬衫。
+价格带：低价位，价格=19.99美元，评分=2.9，库存=2。
+品牌：Casual Comfort。
+属性标签：clothing、men's shirts。
+原始描述摘要：The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short slee。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3086属于什么类目？
+答：D3086属于男装衬衫，价格带是低价位。
+问：什么用户适合推荐D3086？
+答：D3086适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3087
+商品标题：Men Check Shirt
+中文类目：男装衬衫。
+价格带：中低价位，价格=27.99美元，评分=2.72，库存=95。
+品牌：Urban Chic。
+属性标签：clothing、men's shirts。
+原始描述摘要：The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various o。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3087属于什么类目？
+答：D3087属于男装衬衫，价格带是中低价位。
+问：什么用户适合推荐D3087？
+答：D3087适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3088
+商品标题：Nike Air Jordan 1 Red And Black
+中文类目：男鞋。
+价格带：中高价位，价格=149.99美元，评分=4.77，库存=7。
+品牌：Nike。
+属性标签：footwear、athletic shoes。
+原始描述摘要：The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-p。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3088属于什么类目？
+答：D3088属于男鞋，价格带是中高价位。
+问：什么用户适合推荐D3088？
+答：D3088适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3089
+商品标题：Nike Baseball Cleats
+中文类目：男鞋。
+价格带：中低价位，价格=79.99美元，评分=3.88，库存=12。
+品牌：Nike。
+属性标签：footwear、sports cleats。
+原始描述摘要：Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide sta。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3089属于什么类目？
+答：D3089属于男鞋，价格带是中低价位。
+问：什么用户适合推荐D3089？
+答：D3089适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3090
+商品标题：Puma Future Rider Trainers
+中文类目：男鞋。
+价格带：中低价位，价格=89.99美元，评分=4.9，库存=90。
+品牌：Puma。
+属性标签：footwear、casual shoes。
+原始描述摘要：The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3090属于什么类目？
+答：D3090属于男鞋，价格带是中低价位。
+问：什么用户适合推荐D3090？
+答：D3090适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3091
+商品标题：Sports Sneakers Off White & Red
+中文类目：男鞋。
+价格带：中高价位，价格=119.99美元，评分=4.77，库存=17。
+品牌：Off White。
+属性标签：footwear、athletic shoes。
+原始描述摘要：The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3091属于什么类目？
+答：D3091属于男鞋，价格带是中高价位。
+问：什么用户适合推荐D3091？
+答：D3091适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3092
+商品标题：Sports Sneakers Off White Red
+中文类目：男鞋。
+价格带：中高价位，价格=109.99美元，评分=4.69，库存=62。
+品牌：Off White。
+属性标签：footwear、casual shoes。
+原始描述摘要：Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3092属于什么类目？
+答：D3092属于男鞋，价格带是中高价位。
+问：什么用户适合推荐D3092？
+答：D3092适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3093
+商品标题：Brown Leather Belt Watch
+中文类目：男表。
+价格带：中低价位，价格=89.99美元，评分=4.19，库存=32。
+品牌：Fashion Timepieces。
+属性标签：watches、leather watches。
+原始描述摘要：The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap a。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3093属于什么类目？
+答：D3093属于男表，价格带是中低价位。
+问：什么用户适合推荐D3093？
+答：D3093适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3094
+商品标题：Longines Master Collection
+中文类目：男表。
+价格带：高价位，价格=1499.99美元，评分=3.87，库存=100。
+品牌：Longines。
+属性标签：watches、luxury watches。
+原始描述摘要：The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3094属于什么类目？
+答：D3094属于男表，价格带是高价位。
+问：什么用户适合推荐D3094？
+答：D3094适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3095
+商品标题：Rolex Cellini Date Black Dial
+中文类目：男表。
+价格带：高价位，价格=8999.99美元，评分=4.97，库存=40。
+品牌：Rolex。
+属性标签：watches、luxury watches。
+原始描述摘要：The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complica。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3095属于什么类目？
+答：D3095属于男表，价格带是高价位。
+问：什么用户适合推荐D3095？
+答：D3095适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3096
+商品标题：Rolex Cellini Moonphase
+中文类目：男表。
+价格带：高价位，价格=12999.99美元，评分=2.58，库存=36。
+品牌：Rolex。
+属性标签：watches、luxury watches。
+原始描述摘要：The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite de。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3096属于什么类目？
+答：D3096属于男表，价格带是高价位。
+问：什么用户适合推荐D3096？
+答：D3096适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3097
+商品标题：Rolex Datejust
+中文类目：男表。
+价格带：高价位，价格=10999.99美元，评分=3.66，库存=86。
+品牌：Rolex。
+属性标签：watches、luxury watches。
+原始描述摘要：The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3097属于什么类目？
+答：D3097属于男表，价格带是高价位。
+问：什么用户适合推荐D3097？
+答：D3097适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3098
+商品标题：Rolex Submariner Watch
+中文类目：男表。
+价格带：高价位，价格=13999.99美元，评分=2.69，库存=55。
+品牌：Rolex。
+属性标签：watches、luxury watches。
+原始描述摘要：The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resista。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3098属于什么类目？
+答：D3098属于男表，价格带是高价位。
+问：什么用户适合推荐D3098？
+答：D3098适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3099
+商品标题：Amazon Echo Plus
+中文类目：手机配件。
+价格带：中低价位，价格=99.99美元，评分=4.99，库存=61。
+品牌：Amazon。
+属性标签：electronics、smart speakers。
+原始描述摘要：The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality a。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3099属于什么类目？
+答：D3099属于手机配件，价格带是中低价位。
+问：什么用户适合推荐D3099？
+答：D3099适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3100
+商品标题：Apple Airpods
+中文类目：手机配件。
+价格带：中高价位，价格=129.99美元，评分=4.15，库存=67。
+品牌：Apple。
+属性标签：electronics、wireless earphones。
+原始描述摘要：The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3100属于什么类目？
+答：D3100属于手机配件，价格带是中高价位。
+问：什么用户适合推荐D3100？
+答：D3100适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3101
+商品标题：Apple AirPods Max Silver
+中文类目：手机配件。
+价格带：高价位，价格=549.99美元，评分=3.47，库存=59。
+品牌：Apple。
+属性标签：electronics、over-ear headphones。
+原始描述摘要：The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and act。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3101属于什么类目？
+答：D3101属于手机配件，价格带是高价位。
+问：什么用户适合推荐D3101？
+答：D3101适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3102
+商品标题：Apple Airpower Wireless Charger
+中文类目：手机配件。
+价格带：中低价位，价格=79.99美元，评分=3.68，库存=1。
+品牌：Apple。
+属性标签：electronics、wireless chargers。
+原始描述摘要：The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wireless。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3102属于什么类目？
+答：D3102属于手机配件，价格带是中低价位。
+问：什么用户适合推荐D3102？
+答：D3102适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3103
+商品标题：Apple HomePod Mini Cosmic Grey
+中文类目：手机配件。
+价格带：中低价位，价格=99.99美元，评分=4.62，库存=27。
+品牌：Apple。
+属性标签：electronics、smart speakers。
+原始描述摘要：The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3103属于什么类目？
+答：D3103属于手机配件，价格带是中低价位。
+问：什么用户适合推荐D3103？
+答：D3103适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3104
+商品标题：Apple iPhone Charger
+中文类目：手机配件。
+价格带：低价位，价格=19.99美元，评分=4.15，库存=31。
+品牌：Apple。
+属性标签：electronics、chargers。
+原始描述摘要：The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. En。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3104属于什么类目？
+答：D3104属于手机配件，价格带是低价位。
+问：什么用户适合推荐D3104？
+答：D3104适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3105
+商品标题：Apple MagSafe Battery Pack
+中文类目：手机配件。
+价格带：中低价位，价格=99.99美元，评分=3.62，库存=1。
+品牌：Apple。
+属性标签：electronics、power banks。
+原始描述摘要：The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-comp。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3105属于什么类目？
+答：D3105属于手机配件，价格带是中低价位。
+问：什么用户适合推荐D3105？
+答：D3105适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3106
+商品标题：Apple Watch Series 4 Gold
+中文类目：手机配件。
+价格带：中高价位，价格=349.99美元，评分=2.74，库存=33。
+品牌：Apple。
+属性标签：electronics、smartwatches。
+原始描述摘要：The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3106属于什么类目？
+答：D3106属于手机配件，价格带是中高价位。
+问：什么用户适合推荐D3106？
+答：D3106适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3107
+商品标题：Beats Flex Wireless Earphones
+中文类目：手机配件。
+价格带：中低价位，价格=49.99美元，评分=4.24，库存=50。
+品牌：Beats。
+属性标签：electronics、wireless earphones。
+原始描述摘要：The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds an。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3107属于什么类目？
+答：D3107属于手机配件，价格带是中低价位。
+问：什么用户适合推荐D3107？
+答：D3107适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3108
+商品标题：iPhone 12 Silicone Case with MagSafe Plum
+中文类目：手机配件。
+价格带：中低价位，价格=29.99美元，评分=3.62，库存=69。
+品牌：Apple。
+属性标签：electronics、phone accessories。
+原始描述摘要：The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3108属于什么类目？
+答：D3108属于手机配件，价格带是中低价位。
+问：什么用户适合推荐D3108？
+答：D3108适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3109
+商品标题：Monopod
+中文类目：手机配件。
+价格带：低价位，价格=19.99美元，评分=4.43，库存=48。
+品牌：TechGear。
+属性标签：electronics、camera accessories。
+原始描述摘要：The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies,。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3109属于什么类目？
+答：D3109属于手机配件，价格带是低价位。
+问：什么用户适合推荐D3109？
+答：D3109适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3110
+商品标题：Selfie Lamp with iPhone
+中文类目：手机配件。
+价格带：低价位，价格=14.99美元，评分=3.55，库存=58。
+品牌：GadgetMaster。
+属性标签：electronics、selfie accessories。
+原始描述摘要：The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3110属于什么类目？
+答：D3110属于手机配件，价格带是低价位。
+问：什么用户适合推荐D3110？
+答：D3110适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3111
+商品标题：Selfie Stick Monopod
+中文类目：手机配件。
+价格带：低价位，价格=12.99美元，评分=3.88，库存=11。
+品牌：SnapTech。
+属性标签：electronics、selfie accessories。
+原始描述摘要：The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3111属于什么类目？
+答：D3111属于手机配件，价格带是低价位。
+问：什么用户适合推荐D3111？
+答：D3111适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3112
+商品标题：TV Studio Camera Pedestal
+中文类目：手机配件。
+价格带：中高价位，价格=499.99美元，评分=2.78，库存=15。
+品牌：ProVision。
+属性标签：electronics、camera accessories。
+原始描述摘要：The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera move。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3112属于什么类目？
+答：D3112属于手机配件，价格带是中高价位。
+问：什么用户适合推荐D3112？
+答：D3112适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3113
+商品标题：Generic Motorcycle
+中文类目：摩托车用品。
+价格带：高价位，价格=3999.99美元，评分=4.91，库存=34。
+品牌：Generic Motors。
+属性标签：motorcycles。
+原始描述摘要：The Generic Motorcycle is a versatile and reliable bike suitable for various riding preferences. With a balanc。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3113属于什么类目？
+答：D3113属于摩托车用品，价格带是高价位。
+问：什么用户适合推荐D3113？
+答：D3113适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3114
+商品标题：Kawasaki Z800
+中文类目：摩托车用品。
+价格带：高价位，价格=8999.99美元，评分=3.98，库存=52。
+品牌：Kawasaki。
+属性标签：motorcycles、sportbikes。
+原始描述摘要：The Kawasaki Z800 is a powerful and agile sportbike known for its striking design and performance. It's equipp。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3114属于什么类目？
+答：D3114属于摩托车用品，价格带是高价位。
+问：什么用户适合推荐D3114？
+答：D3114适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3115
+商品标题：MotoGP CI.H1
+中文类目：摩托车用品。
+价格带：高价位，价格=14999.99美元，评分=2.97，库存=10。
+品牌：MotoGP。
+属性标签：motorcycles、sportbikes。
+原始描述摘要：The MotoGP CI.H1 is a high-performance motorcycle inspired by MotoGP racing technology. It offers cutting-edge。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3115属于什么类目？
+答：D3115属于摩托车用品，价格带是高价位。
+问：什么用户适合推荐D3115？
+答：D3115适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3116
+商品标题：Scooter Motorcycle
+中文类目：摩托车用品。
+价格带：高价位，价格=2999.99美元，评分=2.53，库存=84。
+品牌：ScootMaster。
+属性标签：motorcycles、scooters。
+原始描述摘要：The Scooter Motorcycle is a practical and fuel-efficient bike ideal for urban commuting. It features a step-th。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3116属于什么类目？
+答：D3116属于摩托车用品，价格带是高价位。
+问：什么用户适合推荐D3116？
+答：D3116适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3117
+商品标题：Sportbike Motorcycle
+中文类目：摩托车用品。
+价格带：高价位，价格=7499.99美元，评分=3.94，库存=0。
+品牌：SpeedMaster。
+属性标签：motorcycles、sportbikes。
+原始描述摘要：The Sportbike Motorcycle is designed for speed and agility, with a sleek and aerodynamic profile. It's suitabl。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3117属于什么类目？
+答：D3117属于摩托车用品，价格带是高价位。
+问：什么用户适合推荐D3117？
+答：D3117适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3118
+商品标题：Attitude Super Leaves Hand Soap
+中文类目：护肤。
+价格带：低价位，价格=8.99美元，评分=3.19，库存=94。
+品牌：Attitude。
+属性标签：personal care、hand soap。
+原始描述摘要：Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leav。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3118属于什么类目？
+答：D3118属于护肤，价格带是低价位。
+问：什么用户适合推荐D3118？
+答：D3118适合有明确商品比较和购买场景的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3119
+商品标题：Olay Ultra Moisture Shea Butter Body Wash
+中文类目：护肤。
+价格带：低价位，价格=12.99美元，评分=4.51，库存=34。
+品牌：Olay。
+属性标签：personal care、body wash。
+原始描述摘要：Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with 。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3119属于什么类目？
+答：D3119属于护肤，价格带是低价位。
+问：什么用户适合推荐D3119？
+答：D3119适合有明确商品比较和购买场景的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3120
+商品标题：Vaseline Men Body and Face Lotion
+中文类目：护肤。
+价格带：低价位，价格=9.99美元，评分=3.16，库存=95。
+品牌：Vaseline。
+属性标签：personal care、body lotion。
+原始描述摘要：Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture t。
+适配意图：美妆香氛补充、送礼或日常护理。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3120属于什么类目？
+答：D3120属于护肤，价格带是低价位。
+问：什么用户适合推荐D3120？
+答：D3120适合有明确商品比较和购买场景的用户，推荐理由是美妆香氛补充、送礼或日常护理。
+
+公开商品画像：D3121
+商品标题：iPhone 5s
+中文类目：智能手机。
+价格带：中高价位，价格=199.99美元，评分=2.83，库存=25。
+品牌：Apple。
+属性标签：smartphones、apple。
+原始描述摘要：The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. W。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3121属于什么类目？
+答：D3121属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3121？
+答：D3121适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3122
+商品标题：iPhone 6
+中文类目：智能手机。
+价格带：中高价位，价格=299.99美元，评分=3.41，库存=60。
+品牌：Apple。
+属性标签：smartphones、apple。
+原始描述摘要：The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3122属于什么类目？
+答：D3122属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3122？
+答：D3122适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3123
+商品标题：iPhone 13 Pro
+中文类目：智能手机。
+价格带：高价位，价格=1099.99美元，评分=4.12，库存=56。
+品牌：Apple。
+属性标签：smartphones、apple。
+原始描述摘要：The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunn。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3123属于什么类目？
+答：D3123属于智能手机，价格带是高价位。
+问：什么用户适合推荐D3123？
+答：D3123适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3124
+商品标题：iPhone X
+中文类目：智能手机。
+价格带：高价位，价格=899.99美元，评分=2.51，库存=37。
+品牌：Apple。
+属性标签：smartphones、apple。
+原始描述摘要：The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3124属于什么类目？
+答：D3124属于智能手机，价格带是高价位。
+问：什么用户适合推荐D3124？
+答：D3124适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3125
+商品标题：Oppo A57
+中文类目：智能手机。
+价格带：中高价位，价格=249.99美元，评分=3.94，库存=19。
+品牌：Oppo。
+属性标签：smartphones、oppo。
+原始描述摘要：The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3125属于什么类目？
+答：D3125属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3125？
+答：D3125适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3126
+商品标题：Oppo F19 Pro Plus
+中文类目：智能手机。
+价格带：中高价位，价格=399.99美元，评分=3.51，库存=78。
+品牌：Oppo。
+属性标签：smartphones、oppo。
+原始描述摘要：The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced pho。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3126属于什么类目？
+答：D3126属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3126？
+答：D3126适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3127
+商品标题：Oppo K1
+中文类目：智能手机。
+价格带：中高价位，价格=299.99美元，评分=4.25，库存=55。
+品牌：Oppo。
+属性标签：smartphones、oppo。
+原始描述摘要：The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their sty。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3127属于什么类目？
+答：D3127属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3127？
+答：D3127适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3128
+商品标题：Realme C35
+中文类目：智能手机。
+价格带：中高价位，价格=149.99美元，评分=4.2，库存=48。
+品牌：Realme。
+属性标签：smartphones、realme。
+原始描述摘要：The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3128属于什么类目？
+答：D3128属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3128？
+答：D3128适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3129
+商品标题：Realme X
+中文类目：智能手机。
+价格带：中高价位，价格=299.99美元，评分=3.7，库存=12。
+品牌：Realme。
+属性标签：smartphones、realme。
+原始描述摘要：The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good bal。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3129属于什么类目？
+答：D3129属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3129？
+答：D3129适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3130
+商品标题：Realme XT
+中文类目：智能手机。
+价格带：中高价位，价格=349.99美元，评分=4.58，库存=80。
+品牌：Realme。
+属性标签：smartphones、realme。
+原始描述摘要：The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3130属于什么类目？
+答：D3130属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3130？
+答：D3130适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3131
+商品标题：Samsung Galaxy S7
+中文类目：智能手机。
+价格带：中高价位，价格=299.99美元，评分=3.3，库存=67。
+品牌：Samsung。
+属性标签：smartphones、samsung galaxy。
+原始描述摘要：The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3131属于什么类目？
+答：D3131属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3131？
+答：D3131适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3132
+商品标题：Samsung Galaxy S8
+中文类目：智能手机。
+价格带：中高价位，价格=499.99美元，评分=4.4，库存=0。
+品牌：Samsung。
+属性标签：smartphones、samsung galaxy。
+原始描述摘要：The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience.。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3132属于什么类目？
+答：D3132属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3132？
+答：D3132适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3133
+商品标题：Samsung Galaxy S10
+中文类目：智能手机。
+价格带：高价位，价格=699.99美元，评分=3.06，库存=19。
+品牌：Samsung。
+属性标签：smartphones、samsung galaxy。
+原始描述摘要：The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and p。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3133属于什么类目？
+答：D3133属于智能手机，价格带是高价位。
+问：什么用户适合推荐D3133？
+答：D3133适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3134
+商品标题：Vivo S1
+中文类目：智能手机。
+价格带：中高价位，价格=249.99美元，评分=3.5，库存=50。
+品牌：Vivo。
+属性标签：smartphones、vivo。
+原始描述摘要：The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vi。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3134属于什么类目？
+答：D3134属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3134？
+答：D3134适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3135
+商品标题：Vivo V9
+中文类目：智能手机。
+价格带：中高价位，价格=299.99美元，评分=3.6，库存=82。
+品牌：Vivo。
+属性标签：smartphones、vivo。
+原始描述摘要：The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It feat。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3135属于什么类目？
+答：D3135属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3135？
+答：D3135适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3136
+商品标题：Vivo X21
+中文类目：智能手机。
+价格带：中高价位，价格=499.99美元，评分=4.26，库存=7。
+品牌：Vivo。
+属性标签：smartphones、vivo。
+原始描述摘要：The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display finger。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3136属于什么类目？
+答：D3136属于智能手机，价格带是中高价位。
+问：什么用户适合推荐D3136？
+答：D3136适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3137
+商品标题：American Football
+中文类目：运动配件。
+价格带：低价位，价格=19.99美元，评分=4.91，库存=53。
+属性标签：sports equipment、american football。
+原始描述摘要：The American Football is a classic ball used in American football games. It is designed for throwing and catch。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3137属于什么类目？
+答：D3137属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3137？
+答：D3137适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3138
+商品标题：Baseball Ball
+中文类目：运动配件。
+价格带：低价位，价格=8.99美元，评分=2.57，库存=100。
+属性标签：sports equipment、baseball。
+原始描述摘要：The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is de。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3138属于什么类目？
+答：D3138属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3138？
+答：D3138适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3139
+商品标题：Baseball Glove
+中文类目：运动配件。
+价格带：中低价位，价格=24.99美元，评分=3.96，库存=22。
+属性标签：sports equipment、baseball。
+原始描述摘要：The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseb。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3139属于什么类目？
+答：D3139属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3139？
+答：D3139适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3140
+商品标题：Basketball
+中文类目：运动配件。
+价格带：低价位，价格=14.99美元，评分=4.66，库存=75。
+属性标签：sports equipment、basketball。
+原始描述摘要：The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passin。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3140属于什么类目？
+答：D3140属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3140？
+答：D3140适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3141
+商品标题：Basketball Rim
+中文类目：运动配件。
+价格带：中低价位，价格=39.99美元，评分=4.6，库存=43。
+属性标签：sports equipment、basketball。
+原始描述摘要：The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target f。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3141属于什么类目？
+答：D3141属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3141？
+答：D3141适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3142
+商品标题：Cricket Ball
+中文类目：运动配件。
+价格带：低价位，价格=12.99美元，评分=3.53，库存=30。
+属性标签：sports equipment、cricket。
+原始描述摘要：The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3142属于什么类目？
+答：D3142属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3142？
+答：D3142适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3143
+商品标题：Cricket Bat
+中文类目：运动配件。
+价格带：中低价位，价格=29.99美元，评分=3.17，库存=98。
+属性标签：sports equipment、cricket。
+原始描述摘要：The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3143属于什么类目？
+答：D3143属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3143？
+答：D3143适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3144
+商品标题：Cricket Helmet
+中文类目：运动配件。
+价格带：中低价位，价格=44.99美元，评分=4.69，库存=10。
+属性标签：sports equipment、cricket。
+原始描述摘要：The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It 。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3144属于什么类目？
+答：D3144属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3144？
+答：D3144适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3145
+商品标题：Cricket Wicket
+中文类目：运动配件。
+价格带：中低价位，价格=29.99美元，评分=4.73，库存=25。
+属性标签：sports equipment、cricket。
+原始描述摘要：The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Bats。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3145属于什么类目？
+答：D3145属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3145？
+答：D3145适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3146
+商品标题：Feather Shuttlecock
+中文类目：运动配件。
+价格带：低价位，价格=5.99美元，评分=2.85，库存=95。
+属性标签：sports equipment、badminton。
+原始描述摘要：The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for hi。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3146属于什么类目？
+答：D3146属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3146？
+答：D3146适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3147
+商品标题：Football
+中文类目：运动配件。
+价格带：低价位，价格=17.99美元，评分=3.28，库存=96。
+属性标签：sports equipment、football。
+原始描述摘要：The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is 。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3147属于什么类目？
+答：D3147属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3147？
+答：D3147适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3148
+商品标题：Golf Ball
+中文类目：运动配件。
+价格带：低价位，价格=9.99美元，评分=4.3，库存=84。
+属性标签：sports equipment、golf。
+原始描述摘要：The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodyn。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3148属于什么类目？
+答：D3148属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3148？
+答：D3148适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3149
+商品标题：Iron Golf
+中文类目：运动配件。
+价格带：中低价位，价格=49.99美元，评分=4.41，库存=90。
+属性标签：sports equipment、golf。
+原始描述摘要：The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is us。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3149属于什么类目？
+答：D3149属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3149？
+答：D3149适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3150
+商品标题：Metal Baseball Bat
+中文类目：运动配件。
+价格带：中低价位，价格=29.99美元，评分=4.66，库存=16。
+属性标签：sports equipment、baseball。
+原始描述摘要：The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used i。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3150属于什么类目？
+答：D3150属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3150？
+答：D3150适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3151
+商品标题：Tennis Ball
+中文类目：运动配件。
+价格带：低价位，价格=6.99美元，评分=4.06，库存=28。
+属性标签：sports equipment、tennis。
+原始描述摘要：The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with t。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3151属于什么类目？
+答：D3151属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3151？
+答：D3151适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3152
+商品标题：Tennis Racket
+中文类目：运动配件。
+价格带：中低价位，价格=49.99美元，评分=4.03，库存=6。
+属性标签：sports equipment、tennis。
+原始描述摘要：The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with str。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3152属于什么类目？
+答：D3152属于运动配件，价格带是中低价位。
+问：什么用户适合推荐D3152？
+答：D3152适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3153
+商品标题：Volleyball
+中文类目：运动配件。
+价格带：低价位，价格=11.99美元，评分=3.84，库存=0。
+属性标签：sports equipment、volleyball。
+原始描述摘要：The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and sp。
+适配意图：运动训练、户外装备或健身补充。
+适配人群：关注训练、户外活动和装备耐用性的运动用户。
+问：D3153属于什么类目？
+答：D3153属于运动配件，价格带是低价位。
+问：什么用户适合推荐D3153？
+答：D3153适合关注训练、户外活动和装备耐用性的运动用户，推荐理由是运动训练、户外装备或健身补充。
+
+公开商品画像：D3154
+商品标题：Black Sun Glasses
+中文类目：太阳镜。
+价格带：中低价位，价格=29.99美元，评分=4.41，库存=60。
+品牌：Fashion Shades。
+属性标签：eyewear、sunglasses。
+原始描述摘要：The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They 。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3154属于什么类目？
+答：D3154属于太阳镜，价格带是中低价位。
+问：什么用户适合推荐D3154？
+答：D3154适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3155
+商品标题：Classic Sun Glasses
+中文类目：太阳镜。
+价格带：中低价位，价格=24.99美元，评分=3.86，库存=1。
+品牌：Fashion Shades。
+属性标签：eyewear、sunglasses。
+原始描述摘要：The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3155属于什么类目？
+答：D3155属于太阳镜，价格带是中低价位。
+问：什么用户适合推荐D3155？
+答：D3155适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3156
+商品标题：Green and Black Glasses
+中文类目：太阳镜。
+价格带：中低价位，价格=34.99美元，评分=4.55，库存=24。
+品牌：Fashion Shades。
+属性标签：eyewear、sunglasses。
+原始描述摘要：The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy t。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3156属于什么类目？
+答：D3156属于太阳镜，价格带是中低价位。
+问：什么用户适合推荐D3156？
+答：D3156适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3157
+商品标题：Party Glasses
+中文类目：太阳镜。
+价格带：低价位，价格=19.99美元，评分=2.79，库存=86。
+品牌：Fashion Fun。
+属性标签：eyewear、party glasses。
+原始描述摘要：The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they'。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3157属于什么类目？
+答：D3157属于太阳镜，价格带是低价位。
+问：什么用户适合推荐D3157？
+答：D3157适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3158
+商品标题：Sunglasses
+中文类目：太阳镜。
+价格带：中低价位，价格=22.99美元，评分=3.02，库存=27。
+品牌：Fashion Shades。
+属性标签：eyewear、sunglasses。
+原始描述摘要：The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essen。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3158属于什么类目？
+答：D3158属于太阳镜，价格带是中低价位。
+问：什么用户适合推荐D3158？
+答：D3158适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3159
+商品标题：iPad Mini 2021 Starlight
+中文类目：平板电脑。
+价格带：中高价位，价格=499.99美元，评分=3.18，库存=47。
+品牌：Apple。
+属性标签：electronics、tablets。
+原始描述摘要：The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina displ。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3159属于什么类目？
+答：D3159属于平板电脑，价格带是中高价位。
+问：什么用户适合推荐D3159？
+答：D3159适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3160
+商品标题：Samsung Galaxy Tab S8 Plus Grey
+中文类目：平板电脑。
+价格带：高价位，价格=599.99美元，评分=4.68，库存=62。
+品牌：Samsung。
+属性标签：electronics、tablets。
+原始描述摘要：The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED di。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3160属于什么类目？
+答：D3160属于平板电脑，价格带是高价位。
+问：什么用户适合推荐D3160？
+答：D3160适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3161
+商品标题：Samsung Galaxy Tab White
+中文类目：平板电脑。
+价格带：中高价位，价格=349.99美元，评分=3.72，库存=92。
+品牌：Samsung。
+属性标签：electronics、tablets。
+原始描述摘要：The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：D3161属于什么类目？
+答：D3161属于平板电脑，价格带是中高价位。
+问：什么用户适合推荐D3161？
+答：D3161适合关注参数、性能、品牌和新品的数码用户，推荐理由是数码设备升级、配件补充或性能比较。
+
+公开商品画像：D3162
+商品标题：Blue Frock
+中文类目：上装。
+价格带：中低价位，价格=29.99美元，评分=4.17，库存=52。
+属性标签：clothing、dresses。
+原始描述摘要：The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comforta。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3162属于什么类目？
+答：D3162属于上装，价格带是中低价位。
+问：什么用户适合推荐D3162？
+答：D3162适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3163
+商品标题：Girl Summer Dress
+中文类目：上装。
+价格带：低价位，价格=19.99美元，评分=4.77，库存=43。
+属性标签：clothing、girls' dresses。
+原始描述摘要：The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightwei。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3163属于什么类目？
+答：D3163属于上装，价格带是低价位。
+问：什么用户适合推荐D3163？
+答：D3163适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3164
+商品标题：Gray Dress
+中文类目：上装。
+价格带：中低价位，价格=34.99美元，评分=2.72，库存=55。
+属性标签：clothing、dresses。
+原始描述摘要：The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dres。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3164属于什么类目？
+答：D3164属于上装，价格带是中低价位。
+问：什么用户适合推荐D3164？
+答：D3164适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3165
+商品标题：Short Frock
+中文类目：上装。
+价格带：中低价位，价格=24.99美元，评分=3.23，库存=22。
+属性标签：clothing、dresses。
+原始描述摘要：The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occas。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3165属于什么类目？
+答：D3165属于上装，价格带是中低价位。
+问：什么用户适合推荐D3165？
+答：D3165适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3166
+商品标题：Tartan Dress
+中文类目：上装。
+价格带：中低价位，价格=39.99美元，评分=4.05，库存=73。
+属性标签：clothing、dresses。
+原始描述摘要：The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardro。
+适配意图：商品比较、价格筛选和场景化购买。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3166属于什么类目？
+答：D3166属于上装，价格带是中低价位。
+问：什么用户适合推荐D3166？
+答：D3166适合有明确商品比较和购买场景的用户，推荐理由是商品比较、价格筛选和场景化购买。
+
+公开商品画像：D3167
+商品标题：300 Touring
+中文类目：汽车用品。
+价格带：高价位，价格=28999.99美元，评分=4.05，库存=54。
+品牌：Chrysler。
+属性标签：sedans、vehicles。
+原始描述摘要：The 300 Touring is a stylish and comfortable sedan, known for its luxurious features and smooth performance.。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3167属于什么类目？
+答：D3167属于汽车用品，价格带是高价位。
+问：什么用户适合推荐D3167？
+答：D3167适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3168
+商品标题：Charger SXT RWD
+中文类目：汽车用品。
+价格带：高价位，价格=32999.99美元，评分=2.58，库存=57。
+品牌：Dodge。
+属性标签：sedans、sports cars、vehicles。
+原始描述摘要：The Charger SXT RWD is a powerful and sporty rear-wheel-drive sedan, offering a blend of performance and pract。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3168属于什么类目？
+答：D3168属于汽车用品，价格带是高价位。
+问：什么用户适合推荐D3168？
+答：D3168适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3169
+商品标题：Dodge Hornet GT Plus
+中文类目：汽车用品。
+价格带：高价位，价格=24999.99美元，评分=2.65，库存=82。
+品牌：Dodge。
+属性标签：hatchbacks、compact cars、vehicles。
+原始描述摘要：The Dodge Hornet GT Plus is a compact and agile hatchback, perfect for urban driving with a touch of sportines。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3169属于什么类目？
+答：D3169属于汽车用品，价格带是高价位。
+问：什么用户适合推荐D3169？
+答：D3169适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3170
+商品标题：Durango SXT RWD
+中文类目：汽车用品。
+价格带：高价位，价格=36999.99美元，评分=4.07，库存=95。
+品牌：Dodge。
+属性标签：suvs、vehicles。
+原始描述摘要：The Durango SXT RWD is a spacious and versatile SUV, known for its strong performance and family-friendly feat。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3170属于什么类目？
+答：D3170属于汽车用品，价格带是高价位。
+问：什么用户适合推荐D3170？
+答：D3170适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3171
+商品标题：Pacifica Touring
+中文类目：汽车用品。
+价格带：高价位，价格=31999.99美元，评分=3.62，库存=53。
+品牌：Chrysler。
+属性标签：minivans、vehicles。
+原始描述摘要：The Pacifica Touring is a stylish and well-equipped minivan, offering comfort and convenience for family journ。
+适配意图：车辆维护、出行装备或配件更换。
+适配人群：有明确商品比较和购买场景的用户。
+问：D3171属于什么类目？
+答：D3171属于汽车用品，价格带是高价位。
+问：什么用户适合推荐D3171？
+答：D3171适合有明确商品比较和购买场景的用户，推荐理由是车辆维护、出行装备或配件更换。
+
+公开商品画像：D3172
+商品标题：Blue Women's Handbag
+中文类目：女包。
+价格带：中低价位，价格=49.99美元，评分=2.92，库存=76。
+品牌：Fashionista。
+属性标签：fashion accessories、handbags。
+原始描述摘要：The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and m。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3172属于什么类目？
+答：D3172属于女包，价格带是中低价位。
+问：什么用户适合推荐D3172？
+答：D3172适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3173
+商品标题：Heshe Women's Leather Bag
+中文类目：女包。
+价格带：中高价位，价格=129.99美元，评分=4.92，库存=99。
+品牌：Heshe。
+属性标签：fashion accessories、leather bags。
+原始描述摘要：The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3173属于什么类目？
+答：D3173属于女包，价格带是中高价位。
+问：什么用户适合推荐D3173？
+答：D3173适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3174
+商品标题：Prada Women Bag
+中文类目：女包。
+价格带：高价位，价格=599.99美元，评分=2.71，库存=75。
+品牌：Prada。
+属性标签：fashion accessories、designer bags。
+原始描述摘要：The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and feat。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3174属于什么类目？
+答：D3174属于女包，价格带是高价位。
+问：什么用户适合推荐D3174？
+答：D3174适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3175
+商品标题：White Faux Leather Backpack
+中文类目：女包。
+价格带：中低价位，价格=39.99美元，评分=3.36，库存=39。
+品牌：Urban Chic。
+属性标签：fashion accessories、backpacks。
+原始描述摘要：The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white de。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3175属于什么类目？
+答：D3175属于女包，价格带是中低价位。
+问：什么用户适合推荐D3175？
+答：D3175适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3176
+商品标题：Women Handbag Black
+中文类目：女包。
+价格带：中低价位，价格=59.99美元，评分=2.89，库存=11。
+品牌：Elegance Collection。
+属性标签：fashion accessories、handbags。
+原始描述摘要：The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timel。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3176属于什么类目？
+答：D3176属于女包，价格带是中低价位。
+问：什么用户适合推荐D3176？
+答：D3176适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3177
+商品标题：Black Women's Gown
+中文类目：女装连衣裙。
+价格带：中高价位，价格=129.99美元，评分=3.64，库存=25。
+属性标签：clothing、gowns。
+原始描述摘要：The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for fo。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3177属于什么类目？
+答：D3177属于女装连衣裙，价格带是中高价位。
+问：什么用户适合推荐D3177？
+答：D3177适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3178
+商品标题：Corset Leather With Skirt
+中文类目：女装连衣裙。
+价格带：中低价位，价格=89.99美元，评分=3.05，库存=30。
+属性标签：clothing、corsets、skirts。
+原始描述摘要：The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3178属于什么类目？
+答：D3178属于女装连衣裙，价格带是中低价位。
+问：什么用户适合推荐D3178？
+答：D3178适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3179
+商品标题：Corset With Black Skirt
+中文类目：女装连衣裙。
+价格带：中低价位，价格=79.99美元，评分=4.52，库存=33。
+属性标签：clothing、corsets、skirts。
+原始描述摘要：The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic blac。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3179属于什么类目？
+答：D3179属于女装连衣裙，价格带是中低价位。
+问：什么用户适合推荐D3179？
+答：D3179适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3180
+商品标题：Dress Pea
+中文类目：女装连衣裙。
+价格带：中低价位，价格=49.99美元，评分=4.88，库存=6。
+属性标签：clothing、dresses。
+原始描述摘要：The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a pla。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3180属于什么类目？
+答：D3180属于女装连衣裙，价格带是中低价位。
+问：什么用户适合推荐D3180？
+答：D3180适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3181
+商品标题：Marni Red & Black Suit
+中文类目：女装连衣裙。
+价格带：中高价位，价格=179.99美元，评分=4.48，库存=62。
+属性标签：clothing、suits。
+原始描述摘要：The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3181属于什么类目？
+答：D3181属于女装连衣裙，价格带是中高价位。
+问：什么用户适合推荐D3181？
+答：D3181适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3182
+商品标题：Green Crystal Earring
+中文类目：女装配饰。
+价格带：中低价位，价格=29.99美元，评分=3.96，库存=54。
+属性标签：fashion accessories、earrings。
+原始描述摘要：The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3182属于什么类目？
+答：D3182属于女装配饰，价格带是中低价位。
+问：什么用户适合推荐D3182？
+答：D3182适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3183
+商品标题：Green Oval Earring
+中文类目：女装配饰。
+价格带：中低价位，价格=24.99美元，评分=3.57，库存=73。
+属性标签：fashion accessories、earrings。
+原始描述摘要：The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dr。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3183属于什么类目？
+答：D3183属于女装配饰，价格带是中低价位。
+问：什么用户适合推荐D3183？
+答：D3183适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3184
+商品标题：Tropical Earring
+中文类目：女装配饰。
+价格带：低价位，价格=19.99美元，评分=4.4，库存=1。
+属性标签：fashion accessories、earrings。
+原始描述摘要：The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors an。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3184属于什么类目？
+答：D3184属于女装配饰，价格带是低价位。
+问：什么用户适合推荐D3184？
+答：D3184适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3185
+商品标题：Black & Brown Slipper
+中文类目：女鞋。
+价格带：低价位，价格=19.99美元，评分=2.53，库存=3。
+品牌：Comfort Trends。
+属性标签：footwear、slippers。
+原始描述摘要：The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3185属于什么类目？
+答：D3185属于女鞋，价格带是低价位。
+问：什么用户适合推荐D3185？
+答：D3185适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3186
+商品标题：Calvin Klein Heel Shoes
+中文类目：女鞋。
+价格带：中低价位，价格=79.99美元，评分=4.92，库存=93。
+品牌：Calvin Klein。
+属性标签：footwear、heel shoes。
+原始描述摘要：Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design an。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3186属于什么类目？
+答：D3186属于女鞋，价格带是中低价位。
+问：什么用户适合推荐D3186？
+答：D3186适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3187
+商品标题：Golden Shoes Woman
+中文类目：女鞋。
+价格带：中低价位，价格=49.99美元，评分=3.26，库存=88。
+品牌：Fashion Diva。
+属性标签：footwear、women's shoes。
+原始描述摘要：The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish de。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3187属于什么类目？
+答：D3187属于女鞋，价格带是中低价位。
+问：什么用户适合推荐D3187？
+答：D3187适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3188
+商品标题：Pampi Shoes
+中文类目：女鞋。
+价格带：中低价位，价格=29.99美元，评分=3.05，库存=49。
+品牌：Pampi。
+属性标签：footwear、casual shoes。
+原始描述摘要：Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable fo。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3188属于什么类目？
+答：D3188属于女鞋，价格带是中低价位。
+问：什么用户适合推荐D3188？
+答：D3188适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3189
+商品标题：Red Shoes
+中文类目：女鞋。
+价格带：中低价位，价格=34.99美元，评分=3.25，库存=7。
+品牌：Fashion Express。
+属性标签：footwear、women's shoes。
+原始描述摘要：The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, thes。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3189属于什么类目？
+答：D3189属于女鞋，价格带是中低价位。
+问：什么用户适合推荐D3189？
+答：D3189适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3190
+商品标题：IWC Ingenieur Automatic Steel
+中文类目：女表。
+价格带：高价位，价格=4999.99美元，评分=2.93，库存=90。
+品牌：IWC。
+属性标签：watches、luxury watches。
+原始描述摘要：The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3190属于什么类目？
+答：D3190属于女表，价格带是高价位。
+问：什么用户适合推荐D3190？
+答：D3190适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3191
+商品标题：Rolex Cellini Moonphase
+中文类目：女表。
+价格带：高价位，价格=15999.99美元，评分=3.83，库存=52。
+品牌：Rolex。
+属性标签：watches、luxury watches。
+原始描述摘要：The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showca。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3191属于什么类目？
+答：D3191属于女表，价格带是高价位。
+问：什么用户适合推荐D3191？
+答：D3191适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3192
+商品标题：Rolex Datejust Women
+中文类目：女表。
+价格带：高价位，价格=10999.99美元，评分=2.86，库存=4。
+品牌：Rolex。
+属性标签：watches、luxury watches、women's watches。
+原始描述摘要：The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3192属于什么类目？
+答：D3192属于女表，价格带是高价位。
+问：什么用户适合推荐D3192？
+答：D3192适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3193
+商品标题：Watch Gold for Women
+中文类目：女表。
+价格带：高价位，价格=799.99美元，评分=4.24，库存=0。
+品牌：Fashion Gold。
+属性标签：watches、women's watches。
+原始描述摘要：The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case an。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3193属于什么类目？
+答：D3193属于女表，价格带是高价位。
+问：什么用户适合推荐D3193？
+答：D3193适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：D3194
+商品标题：Women's Wrist Watch
+中文类目：女表。
+价格带：中高价位，价格=129.99美元，评分=3.52，库存=12。
+品牌：Fashion Co.。
+属性标签：watches、women's watches。
+原始描述摘要：The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap a。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：D3194属于什么类目？
+答：D3194属于女表，价格带是中高价位。
+问：什么用户适合推荐D3194？
+答：D3194适合关注穿搭、通勤、风格和礼物属性的用户，推荐理由是穿搭搭配、通勤出行或礼物购买。
+
+公开商品画像：F4001
+商品标题：Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops
+中文类目：男装。
+价格带：中高价位，价格=109.95美元，评分=3.9，评价数=120。
+原始描述摘要：Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4001适合什么场景？
+答：F4001适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4002
+商品标题：Mens Casual Premium Slim Fit T-Shirts 
+中文类目：男装。
+价格带：中低价位，价格=22.3美元，评分=4.1，评价数=259。
+原始描述摘要：Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for b。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4002适合什么场景？
+答：F4002适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4003
+商品标题：Mens Cotton Jacket
+中文类目：男装。
+价格带：中低价位，价格=55.99美元，评分=4.7，评价数=500。
+原始描述摘要：great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, campin。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4003适合什么场景？
+答：F4003适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4004
+商品标题：Mens Casual Slim Fit
+中文类目：男装。
+价格带：低价位，价格=15.99美元，评分=2.1，评价数=430。
+原始描述摘要：The color could be slightly different between on the screen and in practice. / Please note that body builds va。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4004适合什么场景？
+答：F4004适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4005
+商品标题：John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet
+中文类目：珠宝配饰。
+价格带：高价位，价格=695美元，评分=4.6，评价数=400。
+原始描述摘要：From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pear。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4005适合什么场景？
+答：F4005适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4006
+商品标题：Solid Gold Petite Micropave 
+中文类目：珠宝配饰。
+价格带：中高价位，价格=168美元，评分=3.9，评价数=70。
+原始描述摘要：Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4006适合什么场景？
+答：F4006适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4007
+商品标题：White Gold Plated Princess
+中文类目：珠宝配饰。
+价格带：低价位，价格=9.99美元，评分=3，评价数=400。
+原始描述摘要：Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for E。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4007适合什么场景？
+答：F4007适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4008
+商品标题：Pierced Owl Rose Gold Plated Stainless Steel Double
+中文类目：珠宝配饰。
+价格带：低价位，价格=10.99美元，评分=1.9，评价数=100。
+原始描述摘要：Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4008适合什么场景？
+答：F4008适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4009
+商品标题：WD 2TB Elements Portable External Hard Drive - USB 3.0 
+中文类目：电子产品。
+价格带：中低价位，价格=64美元，评分=3.3，评价数=203。
+原始描述摘要：USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Form。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：F4009适合什么场景？
+答：F4009适合数码设备升级、配件补充或性能比较，目标人群是关注参数、性能、品牌和新品的数码用户。
+
+公开商品画像：F4010
+商品标题：SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s
+中文类目：电子产品。
+价格带：中高价位，价格=109美元，评分=2.9，评价数=470。
+原始描述摘要：Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” ha。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：F4010适合什么场景？
+答：F4010适合数码设备升级、配件补充或性能比较，目标人群是关注参数、性能、品牌和新品的数码用户。
+
+公开商品画像：F4011
+商品标题：Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5
+中文类目：电子产品。
+价格带：中高价位，价格=109美元，评分=4.8，评价数=319。
+原始描述摘要：3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：F4011适合什么场景？
+答：F4011适合数码设备升级、配件补充或性能比较，目标人群是关注参数、性能、品牌和新品的数码用户。
+
+公开商品画像：F4012
+商品标题：WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive
+中文类目：电子产品。
+价格带：中高价位，价格=114美元，评分=4.8，评价数=400。
+原始描述摘要：Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year 。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：F4012适合什么场景？
+答：F4012适合数码设备升级、配件补充或性能比较，目标人群是关注参数、性能、品牌和新品的数码用户。
+
+公开商品画像：F4013
+商品标题：Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin
+中文类目：电子产品。
+价格带：高价位，价格=599美元，评分=2.9，评价数=250。
+原始描述摘要：21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility fo。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：F4013适合什么场景？
+答：F4013适合数码设备升级、配件补充或性能比较，目标人群是关注参数、性能、品牌和新品的数码用户。
+
+公开商品画像：F4014
+商品标题：Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED 
+中文类目：电子产品。
+价格带：高价位，价格=999.99美元，评分=2.2，评价数=140。
+原始描述摘要：49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TE。
+适配意图：数码设备升级、配件补充或性能比较。
+适配人群：关注参数、性能、品牌和新品的数码用户。
+问：F4014适合什么场景？
+答：F4014适合数码设备升级、配件补充或性能比较，目标人群是关注参数、性能、品牌和新品的数码用户。
+
+公开商品画像：F4015
+商品标题：BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats
+中文类目：女装。
+价格带：中低价位，价格=56.99美元，评分=2.6，评价数=235。
+原始描述摘要：Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachab。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4015适合什么场景？
+答：F4015适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4016
+商品标题：Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket
+中文类目：女装。
+价格带：中低价位，价格=29.95美元，评分=2.9，评价数=340。
+原始描述摘要：100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4016适合什么场景？
+答：F4016适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4017
+商品标题：Rain Jacket Women Windbreaker Striped Climbing Raincoats
+中文类目：女装。
+价格带：中低价位，价格=39.99美元，评分=3.8，评价数=679。
+原始描述摘要：Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Butt。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4017适合什么场景？
+答：F4017适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4018
+商品标题：MBJ Women's Solid Short Sleeve Boat Neck V 
+中文类目：女装。
+价格带：低价位，价格=9.85美元，评分=4.7，评价数=130。
+原始描述摘要：95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfor。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4018适合什么场景？
+答：F4018适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4019
+商品标题：Opna Women's Short Sleeve Moisture
+中文类目：女装。
+价格带：低价位，价格=7.95美元，评分=4.5，评价数=146。
+原始描述摘要：100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Li。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4019适合什么场景？
+答：F4019适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。
+
+公开商品画像：F4020
+商品标题：DANVOUY Womens T Shirt Casual Cotton Short
+中文类目：女装。
+价格带：低价位，价格=12.99美元，评分=3.6，评价数=145。
+原始描述摘要：95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and 。
+适配意图：穿搭搭配、通勤出行或礼物购买。
+适配人群：关注穿搭、通勤、风格和礼物属性的用户。
+问：F4020适合什么场景？
+答：F4020适合穿搭搭配、通勤出行或礼物购买，目标人群是关注穿搭、通勤、风格和礼物属性的用户。

@@ -1,0 +1,26 @@
+data chars: 123061 | vocab: 850
+model: block=64, embed=128, hidden=256, steps=3000
+step    1 | loss 6.7453 | grad_norm 0.11
+step  300 | loss 1.8621 | grad_norm 0.80
+step  600 | loss 1.1446 | grad_norm 0.87
+step  900 | loss 1.2062 | grad_norm 0.78
+step 1200 | loss 0.9658 | grad_norm 0.90
+step 1500 | loss 0.8153 | grad_norm 0.78
+step 1800 | loss 0.7618 | grad_norm 0.87
+step 2100 | loss 0.6869 | grad_norm 0.58
+step 2400 | loss 0.7646 | grad_norm 0.79
+step 2700 | loss 0.6589 | grad_norm 0.68
+step 3000 | loss 0.6788 | grad_norm 0.69
+saved checkpoint: checkpoints/mini_transformer.npz
+timestamped copy: checkpoints/mini_transformer_20260530_2326.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=杭州，年龄段=35-40，会员等级=黑卡，价格敏感度=低。
+兴趣标签：轻奢箱包、香氛、智能家居、健康体检。
+长期偏好：重视品牌、售后、正品保障和高端服务体验。
+近期意图：为商务出行购买轻便登机箱和降噪耳机。
+推荐理由：近期
+问：用户U1001的唯一近期意图是什么？答：用户U1007的唯一近期意图是春夏通勤鞋，不是宠物用品、母婴囤货、机械键盘或空气炸锅。
+
+问：用

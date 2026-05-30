@@ -1,0 +1,93 @@
+[time] full_run_v2 started_at=2026-05-31 00:24:14 epoch=1780158254
+=== stage 1: product catalog pretraining (v2) ===
+[time] stage1_pretraining started_at=2026-05-31 00:24:14 epoch=1780158254
+data chars: 285212 | vocab: 902
+model: L=3, heads=4, embed=128, hidden=512, steps=2200
+params: 833,926
+step     1 | loss 6.8595 | grad_norm 1.21
+step   220 | loss 1.2147 | grad_norm 0.67
+step   440 | loss 1.1727 | grad_norm 0.74
+step   660 | loss 0.9374 | grad_norm 0.64
+step   880 | loss 1.1174 | grad_norm 0.74
+step  1100 | loss 0.9330 | grad_norm 0.66
+step  1320 | loss 0.8240 | grad_norm 0.65
+step  1540 | loss 0.5957 | grad_norm 0.50
+step  1760 | loss 0.6881 | grad_norm 0.59
+step  1980 | loss 0.7998 | grad_norm 0.79
+step  2200 | loss 0.8849 | grad_norm 0.67
+saved: checkpoints/mini_transformer_v2_stage1.npz
+timestamp copy: checkpoints/mini_transformer_v2_stage1_20260531_0042.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=南京，年龄段=30-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：运动、营养配件、作：整箱装，整箱装，整箱装，关注满减。
+
+公开商品画像：D30005
+英文标题：Catus Gal Short Shirt Pa Ch
+[time] stage1_pretraining ended_at=2026-05-31 00:42:01 epoch=1780159321 duration_sec=1067
+
+=== stage 2: local user-intent fine-tuning (v2) ===
+[time] stage2_finetuning started_at=2026-05-31 00:42:01 epoch=1780159321
+data chars: 91100 | vocab: 693
+model: L=3, heads=4, embed=128, hidden=512, steps=1600
+params: 833,926
+step     1 | loss 12.6548 | grad_norm 4.16 | step_sec 0.467 | avg_step_sec 0.467 | elapsed_sec 0.5
+step   160 | loss 0.4199 | grad_norm 0.68 | step_sec 0.498 | avg_step_sec 0.500 | elapsed_sec 79.9
+step   320 | loss 0.1954 | grad_norm 0.57 | step_sec 0.473 | avg_step_sec 0.499 | elapsed_sec 159.7
+step   480 | loss 0.1432 | grad_norm 0.40 | step_sec 0.535 | avg_step_sec 0.472 | elapsed_sec 235.2
+step   640 | loss 0.1343 | grad_norm 0.34 | step_sec 0.464 | avg_step_sec 0.449 | elapsed_sec 307.0
+step   800 | loss 0.1698 | grad_norm 0.43 | step_sec 0.516 | avg_step_sec 0.458 | elapsed_sec 380.2
+step   960 | loss 0.1312 | grad_norm 0.34 | step_sec 0.420 | avg_step_sec 0.455 | elapsed_sec 453.0
+step  1120 | loss 0.1059 | grad_norm 0.28 | step_sec 0.412 | avg_step_sec 0.421 | elapsed_sec 520.4
+step  1280 | loss 0.0923 | grad_norm 0.27 | step_sec 0.472 | avg_step_sec 0.467 | elapsed_sec 595.1
+step  1440 | loss 0.1332 | grad_norm 0.37 | step_sec 0.493 | avg_step_sec 0.475 | elapsed_sec 671.2
+step  1600 | loss 0.1257 | grad_norm 0.34 | step_sec 0.478 | avg_step_sec 0.473 | elapsed_sec 746.9
+saved: checkpoints/mini_transformer_v2.npz
+timestamp copy: checkpoints/mini_transformer_v2_20260531_0054.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=上海，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：通勤穿搭、轻运动、咖啡器具、护肤补水。
+长期偏好：喜欢简洁设计，关注评
+[time] stage2_finetuning ended_at=2026-05-31 00:54:29 epoch=1780160069 duration_sec=748
+
+=== final generation (v2) ===
+[time] final_generation started_at=2026-05-31 00:54:29 epoch=1780160069
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+问：用户U1001应该匹配哪个
+[time] final_generation ended_at=2026-05-31 00:54:30 epoch=1780160070 duration_sec=1
+
+=== batch evaluation (v2) ===
+[time] batch_evaluation started_at=2026-05-31 00:54:30 epoch=1780160070
+[PASS] U1001 intent
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+
+[FAIL] U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1005应该优先匹配商品P2005学生双肩包，因为它符合开学采购、学生价和高颜值需求。
+
+[PASS] U1002 product
+问：用户U1002应该匹配哪个商品？答：用户U1002应该匹配商品P2002婴儿湿巾整箱装。
+
+[PASS] U1003 product
+问：用户U1003应该匹配哪个商品？答：用户U1003应该优先匹配商品P2003三模机械键盘，因为它符合游戏外设、桌面升级和新品参数比较行为。
+
+[PASS] U1007 intent
+问：用户U1007的唯一近期意图是什么？答：用户U1007的唯一近期意图是宠物用品周期补货，不是春夏通勤鞋、母婴湿巾、机械键盘或空气炸锅。
+
+[PASS] U1008 product
+问：用户U1008应该匹配哪个商品？答：用户U1008应该优先匹配商品P2008半马训练缓震跑鞋，因为它符合半马训练、缓震跑鞋搜索和运动装备收藏。
+
+[FAIL] Real session revenue
+问：真实会话R5001是 成交？答：可以综合搜索关键词、浏览类目、收藏、加购、下单、停留时间和价格筛选，判断用户当前最可能解决的购物任务。
+
+问：什么是电商用户画像？
+答：电商用户
+
+[FAIL] Real session action
+问：真实会话R5001适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+summary: 5/8 passed
+[time] batch_evaluation ended_at=2026-05-31 00:54:38 epoch=1780160078 duration_sec=8
+[time] full_run_v2 ended_at=2026-05-31 00:54:38 epoch=1780160078 duration_sec=1824
