@@ -1,7 +1,7 @@
 # 🎯 LLM 从 0 到 1 学习计划
 
-> 基于 [`mini_transformer_lm.py`](../code/src/mini_transformer_lm.py)（≈450 行 NumPy 纯手写 GPT）的系统学习路线。
-> 配套追踪器：[`LEARNING_TRACKER.md`](LEARNING_TRACKER.md)（34 个话题 + checkbox）
+> 基于 [`mini_transformer_lm.py`](../code/src/mini_transformer_lm.py)（≈595 行 NumPy 纯手写 GPT）的系统学习路线。
+> 配套追踪器：[`LEARNING_TRACKER.md`](LEARNING_TRACKER.md)（32 个话题 + checkbox）
 
 ---
 
@@ -232,10 +232,10 @@ ids.append(next_id)                                     # 拼回输入
 ```
 LLM_learning/
 ├── code/src/mini_transformer_lm.py  ← 🔥 核心源码
-├── code/test/demo_*.py (5个)        ← 🧪 配套验证 Demo
+├── code/test/demo_*.py (11个)       ← 🧪 配套验证 Demo
 ├── code/lib/model_architecture.py   ← ASCII 架构图
 ├── tracker/
-│   ├── LEARNING_TRACKER.md          ← 🗺️ 34 个话题 + checkbox
+│   ├── LEARNING_TRACKER.md          ← 🗺️ 32 个话题 + checkbox
 │   ├── LEARNING_PLAN.md             ← 📖 本文件
 │   ├── EXPERIMENTS.md               ← 🧪 实验记录
 │   └── model_architecture.md        ← 📐 Mermaid 架构图

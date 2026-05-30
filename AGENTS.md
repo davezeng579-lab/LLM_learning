@@ -27,7 +27,7 @@
 | 新增 Demo / 文档 | `tracker/LEARNING_TRACKER.md`（话题 + 文件地图） + `README.md`（项目文件列表） |
 | 新增学习话题理解 | `tracker/LEARNING_TRACKER.md`（勾选 checkbox + 补充笔记） |
 | 新增稳定知识或方法论 | `knowledge_doc/`（知识正文）+ `tracker/LEARNING_TRACKER.md`（索引）+ `README.md`（入口） |
-| 新增跨项目经验 | `zzd_memory/` 备份 + Codex memory（如可写）+ 相关 skill（如可复用） |
+| 新增跨项目经验 | workspace 根 `zzd_memory/` 备份 + Codex memory（如可写）+ 相关 skill（如可复用） |
 | 新增/修改训练语料 | `README.md`（文件列表） + `tracker/LEARNING_TRACKER.md`（文件地图） |
 | 目录结构调整 | `tracker/LEARNING_TRACKER.md`（文件地图） + `README.md`（项目文件列表） + `AGENTS.md`（文件职责表） |
 | 修改 `tracker/model_architecture.md` | `code/lib/model_architecture.py`（如有对应 ASCII 图也需同步） |
@@ -38,7 +38,7 @@
 变更完成后，Agent 必须自问：
   ✅ tracker/LEARNING_TRACKER.md — 需要新增/勾选/更新话题吗？文件地图还准确吗？
   ✅ knowledge_doc/              — 稳定知识是否已沉淀？和 tracker/README 是否互链？
-  ✅ zzd_memory/                 — 跨项目经验是否需要备份？Codex memory 是否需要同步？
+  ✅ workspace 根 zzd_memory/     — 跨项目经验是否需要备份？Codex memory 是否需要同步？
   ✅ README.md                   — 项目文件列表还准确吗？代码阅读路线需要调整吗？
   ✅ AGENTS.md                   — 文件职责表还准确吗？
   ✅ model_architecture.md       — 架构有变化吗？
@@ -55,12 +55,18 @@
 | `README.md` | 📖 **项目入口**，给人类看 | 保持简洁；包含项目说明、运行方式、文件列表、代码阅读路线 |
 | `AGENTS.md` | 🤖 **本文件**，Agent 协作规范 | 项目规范或目录结构变更时更新 |
 | `tracker/LEARNING_TRACKER.md` | 🗺️ **学习进度追踪器**，分 6 个阶段 | 每次讨论新概念必须新增或勾选话题；保持 checkbox 准确；文件地图保持最新 |
+| `tracker/LEARNING_PLAN.md` | 📋 **学习计划** | 分阶段路线图，与 TRACKER 保持同步 |
+| `tracker/EXPERIMENTS.md` | 🧪 **实验记录** | 每次训练后新增一行；包含参数、loss、checkpoint 路径 |
 | `tracker/model_architecture.md` | 📐 **架构流程图**，Mermaid 图表 | 核心架构有变时更新；注解保持与讨论结论一致 |
 | `knowledge_doc/` | 📒 **稳定知识库** | 放长期有效结论、项目方法论、可迁移经验；不要放临时任务 |
 | `code/lib/model_architecture.py` | 📐 架构图 ASCII 源码 | 与 model_architecture.md 内容保持一致 |
+| `code/lib/convert_kaggle_data.py` | 🔧 Kaggle 数据转换脚本 | 将 Kaggle CSV 转为项目中文模板格式；新增外部数据源时复用 |
 | `code/test/demo_*.py` | 🧪 **配套 Demo**，独立可运行的 Python 脚本 | 每个 Demo 聚焦一个概念；保持简洁（<150 行）；需有中文注释 + print 输出 |
+| `code/test/eval_generation_cases.py` | ✅ **批量评估脚本** | 用固定测试用例批量评估模型生成质量 |
 | `data/train_data/*.txt` | 📝 **训练语料**，多个源文件 | 新增语料放此目录；训练前合并为 `all_train.txt`；文件名描述内容来源 |
-| `run_demo.sh` | 🚀 一键训练+生成脚本 | 路径指向 `code/src/mini_transformer_lm.py` 和 `data/train_data/` |
+| `run_demo.sh` | 🚀 一键训练+生成脚本 (v1) | 路径指向 `code/src/mini_transformer_lm.py` 和 `data/train_data/` |
+| `run_demo_v2.sh` | 🚀 一键训练+生成脚本 (v2) | 三阶段：数据准备 + 商品目录预训练 + 用户意图微调 |
+| `run_demo_v3.sh` | 🚀 一键训练+生成脚本 (v3) | v2 架构 + warmup/cosine 学习率 + 更长微调 |
 | `checkpoints/` | 💾 训练后的模型参数 | 通过训练脚本生成 |
 | `logs/` | 🧾 **执行日志**，记录训练/评估过程 | 任何训练、批量评估、长时间实验都必须写入带时间戳的日志文件 |
 
@@ -120,7 +126,7 @@
   - 进行中任务/待学概念：`tracker/LEARNING_TRACKER.md`
   - 架构关系/流程图：`tracker/model_architecture.md`
   - 稳定结论/方法论/可迁移经验：`knowledge_doc/`
-- 跨项目实践经验必须进入 `zzd_memory/` 备份；如果权限允许，也同步到 Codex memory。
+- 跨项目实践经验必须备份到 workspace 根 `zzd_memory/`；如果权限允许，也同步到 Codex memory。
 - 如果经验能服务未来项目，应同步更新 `$project-practice-capture` skill。
 - Demo 如果帮助了理解，立即创建并归档到 `code/test/`
 
@@ -130,7 +136,7 @@
 - ❌ 创建 Demo 后不更新 Tracker 和 README
 - ❌ 讨论完概念后不沉淀到 tracker
 - ❌ 稳定结论只留在聊天里，不进入 `knowledge_doc/`
-- ❌ 跨项目记忆只写一处，不备份到 `zzd_memory/`
+- ❌ 跨项目记忆只写一处，不备份到 workspace 根 `zzd_memory/`
 - ❌ 移动文件后不修复所有交叉引用链接
 - ❌ 使用非 NumPy 的深度学习框架（保持项目纯 NumPy 定位）
 
@@ -179,7 +185,7 @@
     → 是：写入 knowledge_doc/，并在 tracker/README 中保留入口
 
 □  我形成了跨项目经验吗？
-    → 是：写入 zzd_memory/；尝试同步 Codex memory；如可复用则更新 project-practice-capture skill
+    → 是：写入 workspace 根 zzd_memory/；尝试同步 Codex memory；如可复用则更新 project-practice-capture skill
 
 □  我新增/修改了文档吗？
     → 是：同步更新 tracker 中的交叉引用 + README（如涉及）
@@ -195,4 +201,4 @@
 
 > **核心原则**：代码、文档、Demo、Tracker、README、Knowledge Base、Memory、Skill 是一条链。任何一项变更，都要主动检查其余几项是否需要同步。
 >
-> 最后更新：2026-05-30
+> 最后更新：2026-05-31

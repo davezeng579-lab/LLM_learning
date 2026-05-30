@@ -16,6 +16,11 @@ Tracked source files:
 - `ecommerce_public_product_catalog_bulk.txt`: larger public fake product catalog converted from DummyJSON Products and Fake Store API.
 - `ecommerce_real_uci_online_shoppers_sessions.txt`: anonymized real ecommerce session samples converted from the UCI Online Shoppers Purchasing Intention Dataset.
 - `ecommerce_real_uci_online_retail_transactions.txt`: anonymized real customer transaction sequences converted from the UCI Online Retail Dataset.
+- `ecommerce_kaggle_users.txt`: 40 user profiles converted from Kaggle eCommerce 500-user behavior+order dataset.
+- `ecommerce_kaggle_qa.txt`: 40 Q&A pairs for Kaggle eCommerce users.
+- `ecommerce_ai_consumer_users.txt`: 40 user profiles converted from Kaggle AI-Driven Consumer Behavior 5000-user dataset.
+- `ecommerce_ai_consumer_products.txt`: 40 product profiles for AI consumer behavior dataset.
+- `ecommerce_ai_consumer_qa.txt`: 40 Q&A pairs for AI consumer behavior users.
 
 Generated file:
 

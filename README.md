@@ -35,23 +35,30 @@ LLM_learning/
 │   │   ├── mini_transformer_lm.py  ← 🔥 v1 核心源码 (单层·单头·ReLU)
 │   │   └── mini_transformer_v2.py  ← 🔥 v2 升级版 (3层·4头·Pre-LN·GELU)
 │   ├── lib/
-│   │   └── model_architecture.py   ← 架构图 ASCII 源码
+│   │   ├── model_architecture.py   ← 架构图 ASCII 源码
+│   │   └── convert_kaggle_data.py  ← 🔧 Kaggle→训练语料转换脚本
 │   └── test/
 │       ├── demo_cross_entropy.py   ← 🧪
 │       ├── demo_dlogits.py         ← 🧪
 │       ├── demo_loss_and_grads.py  ← 🧪
 │       ├── demo_embedding.py       ← 🧪
+│       ├── demo_qkv_projection.py  ← 🧪
 │       ├── demo_adam.py            ← 🧪
 │       ├── demo_grad_clip.py       ← 🧪
 │       ├── demo_multihead.py        ← 🧪
 │       ├── demo_layernorm_deep.py    ← 🧪
-│       ├── eval_generation_cases.py ← ✅ 批量生成测试用例
-│       └── demo_qkv_projection.py  ← 🧪
+│       ├── demo_activation_functions.py ← 🧪
+│       ├── demo_softmax_backward.py ← 🧪
+│       └── eval_generation_cases.py ← ✅ 批量生成测试用例
 ├── tracker/                    ← 📚 学习追踪 & 架构文档
 │   ├── LEARNING_TRACKER.md     ← 🗺️ 学习进度追踪器
+│   ├── LEARNING_PLAN.md        ← 📋 学习计划
+│   ├── EXPERIMENTS.md          ← 🧪 实验记录 (v1-v11)
 │   └── model_architecture.md   ← 📐 Mermaid 架构流程图
 ├── knowledge_doc/              ← 📒 知识库与实践方法论
-│   └── KNOWLEDGE_BASE.md
+│   ├── KNOWLEDGE_BASE.md
+│   └── agent_llm_practice_series/
+│       └── 01_agent_to_llm_practice.md  ← 完整实践复盘
 ├── data/train_data/         ← 训练语料（合成电商用户画像/商品画像/意图/行为 + Kaggle真实行为/订单数据 + DummyJSON假商品 + UCI真实匿名会话/交易 + AI消费者行为）
 │   ├── ecommerce_profiles.txt              ← 8个合成电商用户画像
 │   ├── ecommerce_product_profiles.txt      ← 10个合成商品画像
@@ -76,7 +83,8 @@ LLM_learning/
 ├── AGENTS.md                   ← 🤖 Agent 协作规范
 ├── run_demo.sh                 ← 🚀 一键训练+生成 (v1)
 ├── run_demo_v2.sh              ← 🚀 一键训练+生成 (v2 升级版)
-└── requirements.txt
+├── run_demo_v3.sh              ← 🚀 一键训练+生成 (v3 warmup+cosine)
+├── requirements.txt
 ```
 
 > 💡 Demo 移到了 [`code/test/`](code/test/)，核心源码在 [`code/src/mini_transformer_lm.py`](code/src/mini_transformer_lm.py)。
@@ -132,7 +140,7 @@ python3 code/src/mini_transformer_lm.py generate --prompt "问：用户U1001近�
 6. `Adam.step`：看参数如何更新。
 7. `MiniTransformerLM.generate`：看模型如何一个字一个字生成文本。
 
-> 💡 需要逐概念深入理解？打开 [`tracker/LEARNING_TRACKER.md`](tracker/LEARNING_TRACKER.md)，里面有分阶段学习计划 (25/32 话题已覆盖) + 9 个配套 Demo + Mermaid 架构图。
+> 💡 需要逐概念深入理解？打开 [`tracker/LEARNING_TRACKER.md`](tracker/LEARNING_TRACKER.md)，里面有分阶段学习计划 (25/32 话题已覆盖) + 11 个配套 Demo + Mermaid 架构图。
 > 想看完整实践复盘？读 [`knowledge_doc/agent_llm_practice_series/01_agent_to_llm_practice.md`](knowledge_doc/agent_llm_practice_series/01_agent_to_llm_practice.md)。
 
 ## 你会看到什么
@@ -151,7 +159,7 @@ python3 code/src/mini_transformer_lm.py generate --prompt "问：用户U1001近�
 | `embed_dim` | 128 | token 向量维度 |
 | `hidden_dim` | 256 | FFN 隐藏层维度（扩张比 2x） |
 | 总参数量 | ≈ 0.8M | 约 80 万参数 |
-| 训练语料 | `data/train_data/` | 合成电商用户画像、商品画像、行为序列、意图问答，DummyJSON/Fake Store 公开假商品数据，以及 UCI 真实匿名电商会话/交易样本 |
+| 训练语料 | `data/train_data/` | 合成电商用户画像/商品/行为/意图QA + Kaggle真实行为订单(500人) + AI消费者行为(5000人) + DummyJSON/Fake Store公开假商品 + UCI真实匿名会话/交易 |
 
 ### 🔥 v2 升级版 (`mini_transformer_v2.py`)
 
@@ -176,12 +184,12 @@ python3 code/src/mini_transformer_v2.py train \
   --steps 3000
 ```
 
-最新实验 (v11): stage2 loss=0.1257, 5/8 eval pass, 54 参数梯度校验全部通过。
+最新实验详见 [`tracker/EXPERIMENTS.md`](tracker/EXPERIMENTS.md)（当前 v11: stage2 loss=0.1257, 5/8 eval pass, 54 参数梯度校验全部通过）。
 
 ## 下一步学习路线
 
-1. 继续把 `steps` 调到 5000，观察模型是否更稳定地生成“用户画像 → 商品属性 → 意图 → 推荐理由”的结构。
-2. 增加更多电商类目、商品属性和用户生命周期样本，例如新客、复购用户、流失风险用户。
+1. 继续调大 `steps` 到 5000+，观察生成质量变化。
+2. 增加更多电商类目、用户生命周期样本（新客/复购/流失风险）。
 3. 把字符级 tokenizer 换成 BPE tokenizer，接近真实 LLM。
-4. 用 PyTorch 重写这个模型，学习现代深度学习框架如何自动反向传播。
-5. 加多层 Transformer、多头注意力、LayerNorm，再对齐真实 GPT 架构。
+4. 用 PyTorch 重写 v1 模型，学习框架自动反向传播。
+5. ~~加多层 Transformer、多头注意力、LayerNorm~~ ✅ 已在 v2 实现。

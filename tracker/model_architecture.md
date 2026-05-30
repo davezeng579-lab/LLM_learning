@@ -1,8 +1,8 @@
 # MiniTransformerLM 模型结构详解
 
-> 对照源码 [`mini_transformer_lm.py`](mini_transformer_lm.py) `forward()` 方法 (L144-L229)
+> 对照源码 [`mini_transformer_lm.py`](../code/src/mini_transformer_lm.py) `forward()` 方法 + [`mini_transformer_v2.py`](../code/src/mini_transformer_v2.py) v2 升级版
 >
-> 💡 配套 demo 文件：[`demo_cross_entropy.py`](demo_cross_entropy.py) · [`demo_loss_and_grads.py`](demo_loss_and_grads.py) · [`demo_embedding.py`](demo_embedding.py) · [`demo_qkv_projection.py`](demo_qkv_projection.py) · [`demo_dlogits.py`](demo_dlogits.py)
+> 💡 配套 demo 文件 (11个)：[`demo_cross_entropy.py`](../code/test/demo_cross_entropy.py) · [`demo_dlogits.py`](../code/test/demo_dlogits.py) · [`demo_loss_and_grads.py`](../code/test/demo_loss_and_grads.py) · [`demo_embedding.py`](../code/test/demo_embedding.py) · [`demo_qkv_projection.py`](../code/test/demo_qkv_projection.py) · [`demo_adam.py`](../code/test/demo_adam.py) · [`demo_grad_clip.py`](../code/test/demo_grad_clip.py) · [`demo_multihead.py`](../code/test/demo_multihead.py) · [`demo_layernorm_deep.py`](../code/test/demo_layernorm_deep.py) · [`demo_activation_functions.py`](../code/test/demo_activation_functions.py) · [`demo_softmax_backward.py`](../code/test/demo_softmax_backward.py)
 
 ---
 

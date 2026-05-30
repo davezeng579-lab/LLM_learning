@@ -14,3 +14,27 @@ step  1300 | loss 0.9268 | grad_norm 0.82 | lr 0.001884 | step_sec 0.428 | avg_s
 step  1560 | loss 0.6200 | grad_norm 0.62 | lr 0.001416 | step_sec 0.451 | avg_step_sec 0.481 | elapsed_sec 763.7
 step  1820 | loss 0.9265 | grad_norm 0.95 | lr 0.000975 | step_sec 0.418 | avg_step_sec 0.450 | elapsed_sec 880.8
 step  2080 | loss 0.7389 | grad_norm 0.94 | lr 0.000616 | step_sec 0.393 | avg_step_sec 0.510 | elapsed_sec 1013.2
+step  2340 | loss 0.5115 | grad_norm 0.72 | lr 0.000381 | step_sec 0.452 | avg_step_sec 0.494 | elapsed_sec 1141.7
+step  2600 | loss 0.4827 | grad_norm 0.68 | lr 0.000300 | step_sec 0.488 | avg_step_sec 0.477 | elapsed_sec 1265.8
+saved: checkpoints/mini_transformer_v3_stage1.npz
+timestamp copy: checkpoints/mini_transformer_v3_stage1_20260531_0745.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=Chengdu，城市等级=新一线城市，会员等级=普通用户，消费力=消费力中上。
+行为统计：总浏览=2次，收藏=1次，加购=1次，广告点击=1次。
+购物偏好：最常购买类目=服装鞋包，累计消费≈1385元，常用支付方式=银行卡
+[time] stage1_pretraining ended_at=2026-05-31 07:45:51 epoch=1780184751 duration_sec=1268
+
+=== stage 2: local user-intent fine-tuning (v3) ===
+[time] stage2_finetuning started_at=2026-05-31 07:45:51 epoch=1780184751
+data chars: 109320 | vocab: 693
+model: L=3, heads=4, embed=128, hidden=512, steps=2400
+lr: schedule=warmup_cosine, base=0.003, min=0.0003, warmup_steps=240
+params: 838,038
+step     1 | loss 11.9135 | grad_norm 5.50 | lr 0.000013 | step_sec 0.492 | avg_step_sec 0.492 | elapsed_sec 0.5
+step   240 | loss 0.3810 | grad_norm 1.07 | lr 0.003000 | step_sec 0.441 | avg_step_sec 0.474 | elapsed_sec 113.7
+step   480 | loss 0.1572 | grad_norm 0.48 | lr 0.002919 | step_sec 0.474 | avg_step_sec 0.572 | elapsed_sec 250.9
+step   720 | loss 0.1472 | grad_norm 0.41 | lr 0.002684 | step_sec 0.522 | avg_step_sec 0.534 | elapsed_sec 379.1
+step   960 | loss 0.1358 | grad_norm 0.42 | lr 0.002325 | step_sec 0.443 | avg_step_sec 0.581 | elapsed_sec 518.5
+step  1200 | loss 0.1028 | grad_norm 0.30 | lr 0.001884 | step_sec 0.527 | avg_step_sec 0.488 | elapsed_sec 635.5

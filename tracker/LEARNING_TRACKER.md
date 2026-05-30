@@ -1,7 +1,7 @@
 # 🗺️ Transformer LM 学习追踪器
 
 > 从 0 开始，逐层拆解一个 NumPy 手写 GPT 风格语言模型。
-> 核心源码：[`../code/src/mini_transformer_lm.py`](../code/src/mini_transformer_lm.py) (≈450 行)
+> 核心源码：[`../code/src/mini_transformer_lm.py`](../code/src/mini_transformer_lm.py) (≈595 行)
 
 ---
 
@@ -201,7 +201,8 @@ LLM_learning/
 │   │   ├── mini_transformer_lm.py  ← 🔥 v1 核心源码 (单层·单头·ReLU)
 │   │   └── mini_transformer_v2.py  ← 🔥 v2 升级版 (3层·4头·Pre-LN·GELU)
 │   ├── lib/
-│   │   └── model_architecture.py   ← 📐 架构图 ASCII 源码 (可运行)
+│   │   ├── model_architecture.py   ← 📐 架构图 ASCII 源码 (可运行)
+│   │   └── convert_kaggle_data.py  ← 🔧 Kaggle→训练语料转换脚本
 │   └── test/
 │       ├── demo_cross_entropy.py   ← 🧪 Loss & dlogits 三场景对比
 │       ├── demo_dlogits.py         ← 🧪 dlogits 逐步手算 & 三种场景
@@ -211,11 +212,15 @@ LLM_learning/
 │       ├── demo_grad_clip.py        ← 🧪 梯度裁剪机制 + loss↓&grad↑ 悖论解析
 │       ├── demo_multihead.py        ← 🧪 单头 vs 多头全流程 + 4种注意力模式可视化
 │       ├── demo_layernorm_deep.py   ← 🧪 LayerNorm手算 + 1/3层训练对比 + 激活值分布
+│       ├── demo_activation_functions.py ← 🧪 ReLU/GELU/SiLU 对比 + 梯度特性
+│       ├── demo_softmax_backward.py ← 🧪 Softmax 反向传播手算验证
 │       ├── eval_generation_cases.py ← ✅ 批量生成测试用例
 │       └── demo_qkv_projection.py  ← 🧪 x@Wq 手算验证 & QKV 直觉
 ├── README.md                   ← 📖 项目说明 & 运行方式
 ├── AGENTS.md                   ← 🤖 Agent 协作规范 (本文档的守门人)
-├── run_demo.sh                 ← 🚀 一键训练+生成
+├── run_demo.sh                 ← 🚀 一键训练+生成 (v1)
+├── run_demo_v2.sh              ← 🚀 一键训练+生成 (v2 升级版)
+├── run_demo_v3.sh              ← 🚀 一键训练+生成 (v3 warmup+cosine)
 ├── logs/                       ← 🧾 训练日志（step/loss/grad_norm/sample）
 ├── requirements.txt
 │
@@ -242,7 +247,7 @@ LLM_learning/
 ├── checkpoints/                ← 训练后保存模型参数 (含时间戳副本)
 │
 ├── tracker/                    ← 📚 学习追踪 & 架构文档
-│   ├── LEARNING_TRACKER.md     ← 🗺️ 学习追踪器 (34个话题 + checkbox)
+│   ├── LEARNING_TRACKER.md     ← 🗺️ 学习追踪器 (32个话题 + checkbox)
 │   ├── LEARNING_PLAN.md        ← 📖 学习计划文档 (阶段路线图)
 │   ├── EXPERIMENTS.md          ← 🧪 实验记录 (参数 + loss 对比)
 │   └── model_architecture.md   ← 📐 完整架构图 (Mermaid 流程图)
@@ -252,8 +257,7 @@ LLM_learning/
 │   └── agent_llm_practice_series/
 │       └── 01_agent_to_llm_practice.md
 │
-└── zzd_memory/ → (已移至 workspace 根 zzd_memory/)
-    └── KNOWLEDGE_BASE.md       ← 稳定知识沉淀
+└── zzd_memory/ → (已移至 workspace 根 zzd_memory/llm_learning/)
 ```
 
 ---
@@ -264,9 +268,9 @@ LLM_learning/
 |------|:----:|
 | 已覆盖话题 | **25** |
 | 待深入话题 | **7** |
-| 配套 Demo 文件 | **9** |
-| 文档页 | **4** (README + ARCHITECTURE + TRACKER + SERIES) |
-| 核心源码行数 | **≈450** |
+| 配套 Demo 文件 | **11** |
+| 文档页 | **8** (README + AGENTS + TRACKER + PLAN + EXPERIMENTS + ARCHITECTURE + KB + SERIES) |
+| 核心源码行数 | **≈595** |
 
 ---
 

@@ -186,11 +186,12 @@ Dropout: 训练时随机关闭 p% 的神经元 → 每个人都不能依赖别�
   阶段一: ✅✅✅⬜  (4/4 → 缺 1.4 Softmax 数学推导)
   阶段二: ✅✅✅✅⬜  (4/5 → 缺 2.5 Softmax 反向传播推导)
   阶段三: ✅✅✅✅✅✅  (6/6 ✓)
-  阶段四: ✅✅✅✅✅✅✅✅  (7/9 → 缺 4.7/4.9 待实验)
+  阶段四: ✅✅✅✅✅✅✅✅✅  (9/9 ✓)
   阶段五: ⬜⬜⬜  (0/3 → Temperature/Top-K/自回归)
   阶段六: ✅✅✅⬜⬜⬜  (3/6 → 缺 BPE/PyTorch/大模型)
 
-Demo: 9 个    文档: README + TRACKER + KNOWLEDGE_BASE + ARCHITECTURE
+Demo: 11 个   文档: README + TRACKER + KNOWLEDGE_BASE + ARCHITECTURE
+v2 架构: 3层+4头+Pre-LN+GELU, ~0.83M params, stage2 loss=0.1257, eval 5/8
 v2 架构: 3层+4头+Pre-LN+GELU, ~0.83M params, stage2 loss=0.1257, eval 5/8
 ```
 
