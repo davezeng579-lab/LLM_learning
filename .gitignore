@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Training corpora can grow large; keep them local unless explicitly whitelisted.
+data/train_data/*
+!data/train_data/.gitkeep
+!data/train_data/README.md

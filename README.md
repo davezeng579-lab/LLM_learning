@@ -28,11 +28,33 @@
 
 ## 项目文件
 
-- `mini_transformer_lm.py`：核心代码，包含模型、训练、生成和保存/加载 checkpoint。
-- `data/tiny_story.txt`：一个很小的中文训练语料。
-- `checkpoints/`：训练后保存模型参数。
-- `run_demo.sh`：一键训练并生成文本。
-- `requirements.txt`：普通 Python 环境需要安装的依赖。
+```
+LLM_learning/
+├── code/                        ← 💻 所有代码
+│   ├── src/
+│   │   └── mini_transformer_lm.py  ← 🔥 核心源码 (NumPy 纯手写)
+│   ├── lib/
+│   │   └── model_architecture.py   ← 架构图 ASCII 源码
+│   └── test/
+│       ├── demo_cross_entropy.py   ← 🧪
+│       ├── demo_dlogits.py         ← 🧪
+│       ├── demo_loss_and_grads.py  ← 🧪
+│       ├── demo_embedding.py       ← 🧪
+│       └── demo_qkv_projection.py  ← 🧪
+├── tracker/                    ← 📚 学习追踪 & 架构文档
+│   ├── LEARNING_TRACKER.md     ← 🗺️ 学习进度追踪器
+│   └── model_architecture.md   ← 📐 Mermaid 架构流程图
+├── knowledge_doc/              ← 📒 知识库与实践方法论
+│   └── KNOWLEDGE_BASE.md
+├── data/train_data/         ← 训练语料 (水滸傳片段)
+├── checkpoints/                ← 训练后保存模型参数
+├── README.md                   ← 📖 项目说明
+├── AGENTS.md                   ← 🤖 Agent 协作规范
+├── run_demo.sh                 ← 🚀 一键训练+生成
+└── requirements.txt
+```
+
+> 💡 Demo 移到了 [`code/test/`](code/test/)，核心源码在 [`code/src/mini_transformer_lm.py`](code/src/mini_transformer_lm.py)。
 
 ## 运行方式
 
@@ -52,26 +74,26 @@ chmod +x run_demo.sh
 也可以手动运行：
 
 ```bash
-/Users/mac/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 mini_transformer_lm.py train
+/Users/mac/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 code/src/mini_transformer_lm.py train
 ```
 
 训练完成后生成文本：
 
 ```bash
-/Users/mac/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 mini_transformer_lm.py generate --prompt "小模型"
+/Users/mac/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 code/src/mini_transformer_lm.py generate --prompt "史進"
 ```
 
 如果你使用自己的 Python 环境，先安装依赖：
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 mini_transformer_lm.py train
-python3 mini_transformer_lm.py generate --prompt "小模型"
+python3 code/src/mini_transformer_lm.py train
+python3 code/src/mini_transformer_lm.py generate --prompt "史進"
 ```
 
 ## 代码阅读路线
 
-建议按这个顺序读 `mini_transformer_lm.py`：
+建议按这个顺序读 `code/src/mini_transformer_lm.py`：
 
 1. `CharTokenizer`：看文本如何变成 token id。
 2. `MiniTransformerLM._init_params`：看模型有哪些参数。
@@ -81,17 +103,27 @@ python3 mini_transformer_lm.py generate --prompt "小模型"
 6. `Adam.step`：看参数如何更新。
 7. `MiniTransformerLM.generate`：看模型如何一个字一个字生成文本。
 
+> 💡 需要逐概念深入理解？打开 [`tracker/LEARNING_TRACKER.md`](tracker/LEARNING_TRACKER.md)，里面有分阶段学习计划 + 5 个配套 Demo + Mermaid 架构图。
+
 ## 你会看到什么
 
 刚开始生成的文本会很乱。训练几十到几百步后，它会逐渐学到训练语料里的局部模式。因为数据和模型都非常小，它更像“会模仿训练文本的小玩具”，不是能聊天的通用 AI。
 
 这正是学习时应该看的东西：真正的大模型不是另一个物种，而是同一套机制在数据、参数、算力和工程系统上被大规模放大。
 
+## 当前实验设置
+
+已完成一轮增强实验：
+
+1. `steps` 从 220 改到 1000，让模型多更新参数。
+2. `embed_dim` 从 48 改到 96，让每个 token 的向量表示更宽。
+3. `data/train_data/` 换成 Project Gutenberg 公版《水滸傳》正文片段，训练文本从几百字增加到一万多字。
+
 ## 下一步学习路线
 
-1. 把 `steps` 从 220 改到 1000，观察 loss 和生成文本的变化。
-2. 把 `embed_dim` 从 48 改到 96，观察模型容量增加后的效果。
-3. 把 `data/tiny_story.txt` 换成你自己的文本。
+1. 继续把 `steps` 调到 2000 或 5000，观察是否过拟合训练语料。
+2. 把 `hidden_dim` 从 96 改到 192 或 384，让 FFN 层也随 `embed_dim` 扩大。
+3. 把 `data/train_data/` 换成你自己的现代中文文本。
 4. 把字符级 tokenizer 换成 BPE tokenizer，接近真实 LLM。
 5. 用 PyTorch 重写这个模型，学习现代深度学习框架如何自动反向传播。
 6. 加多层 Transformer、多头注意力、LayerNorm，再对齐真实 GPT 架构。
