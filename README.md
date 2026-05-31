@@ -4,18 +4,6 @@
 >
 > **当前状态**：32/33 话题已覆盖，14 个概念 Demo，17 轮实验。主力引擎 PyTorch，0.9M 参数，两阶段训练 11 分钟，核心评估 8/8。
 
-## 快速开始
-
-```bash
-# NumPy 手写版（理解原理）
-./run_demo.sh
-
-# PyTorch 版（快速实验，5× 速度）
-./run_demo_torch.sh
-```
-
-两阶段训练：Stage1 预训练（学电商文本结构）→ Stage2 微调（学精确 Q&A）。11 分钟完成，日志写入 `logs/YYYY-MM-DD/`。
-
 ## 这个项目是什么
 
 一个**教育用途**的微型 GPT，包含大模型最关键的骨架：
@@ -65,6 +53,105 @@ LLM_learning/
 └── AGENTS.md                        ← Agent 协作规范
 ```
 
+## 怎么执行代码
+
+### 环境准备
+
+```bash
+python3 -m pip install numpy     # NumPy 版模型
+python3 -m pip install torch     # PyTorch 版模型（推荐）
+```
+
+### 一键运行
+
+```bash
+./run_demo.sh          # NumPy 手写版 — 理解原理用
+./run_demo_torch.sh    # PyTorch 版 — 快速实验用（推荐，5× 速度）
+```
+
+脚本自动完成：合并语料 → Stage1 预训练(2600步) → Stage2 微调(2400步) → 生成样例 → 批量评估 → 写入日志。PyTorch 版约 11 分钟。
+
+### 手动训练
+
+```bash
+# PyTorch 版（推荐）
+# Stage1: 预训练
+python3 code/src/mini_transformer_torch.py train \
+  --data data/train_data/all_train_stage1.txt \
+  --out checkpoints/mini_transformer_torch_stage1.pt \
+  --tokenizer char --steps 2600 --batch-size 32 --block-size 64 \
+  --embed-dim 128 --hidden-dim 512 --num-heads 4 --num-layers 3 \
+  --lr 0.003 --lr-schedule warmup_cosine --warmup-steps 260
+
+# Stage2: 微调
+python3 code/src/mini_transformer_torch.py train \
+  --data data/train_data/all_train_stage2.txt \
+  --out checkpoints/mini_transformer_torch.pt \
+  --init-from checkpoints/mini_transformer_torch_stage1.pt \
+  --steps 2400 --batch-size 32 --block-size 64 \
+  --embed-dim 128 --hidden-dim 512 --num-heads 4 --num-layers 3 \
+  --lr 0.003 --lr-schedule warmup_cosine --warmup-steps 240
+
+# NumPy 手写版
+python3 code/src/mini_transformer_v2.py train \
+  --data data/train_data/all_train.txt \
+  --out checkpoints/mini_transformer.npz \
+  --steps 3000 --embed-dim 128 --hidden-dim 512
+```
+
+### 生成文本
+
+```bash
+# PyTorch checkpoint
+python3 code/src/mini_transformer_torch.py generate \
+  --model checkpoints/mini_transformer_torch.pt \
+  --prompt "问：用户U1001应该匹配哪个商品？答："
+
+# NumPy checkpoint
+python3 code/src/mini_transformer_v2.py generate \
+  --model checkpoints/mini_transformer.npz \
+  --prompt "问：用户U1001应该匹配哪个商品？答："
+```
+
+### 跑 Demo
+
+```bash
+# 14 个概念 Demo，每个独立可运行，≤150 行
+python3 code/test/demo_cross_entropy.py    # Loss 三场景
+python3 code/test/demo_loss_and_grads.py   # 手写反向传播 + 梯度校验
+python3 code/test/demo_adam.py             # 四种优化器对比
+python3 code/test/demo_multihead.py        # 单头 vs 多头
+python3 code/test/demo_lr_schedule.py      # 学习率调度对比
+python3 code/test/demo_dpo_ppo.py          # DPO vs PPO
+python3 code/test/demo_chain_of_thought.py # 思维链
+# ... 完整列表见 code/test/
+```
+
+### 评估模型
+
+```bash
+# 核心 8 条评估
+python3 code/test/eval_generation_cases.py \
+  --model checkpoints/mini_transformer_torch.pt \
+  --source code/src/mini_transformer_torch.py
+
+# 加载外部测试文件
+python3 code/test/eval_generation_cases.py \
+  --model checkpoints/mini_transformer_torch.pt \
+  --source code/src/mini_transformer_torch.py \
+  --test-file data/test_data/test_curated_18.txt
+```
+
+### 本机硬件上限
+
+| 参数量 | 训练内存 | 2600 步耗时 | 状态 |
+|:--|:--|:--|:--|
+| 0.9M (当前) | ~200MB | 6min | ✅ |
+| ~4M | ~600MB | 15min | 🔥 推荐下一步 |
+| ~15M | ~2GB | 45min | ✅ 可行 |
+| ~50M | ~5GB | 2h | ⚠️ 可跑但慢 |
+| >100M | >12GB | — | ❌ 需要换机器 |
+
 ## 核心实验
 
 | 版本 | 关键变化 | Stage2 Loss | Eval | 训练耗时 |
@@ -73,7 +160,7 @@ LLM_learning/
 | v12 | warmup+cosine 调度 | **0.08** | **6/8** | ~55min |
 | v14 | PyTorch 重写 + CharTokenizer | 0.07 | 6/8 | **~11min** |
 | v15 | R500x 数据补强 | 0.08 | **8/8** | ~11min |
-| v16 | 1.65M 参数规模实验 | 0.06 | 8/8；public holdout 仍弱 | ~30min |
+| v16 | 1.65M 参数规模实验 | 0.06 | 8/8 | ~30min |
 | v17 | DPO 偏好微调 | margin 3.55→13.39 | 8/8 | ~5s |
 
 [完整实验记录 →](tracker/EXPERIMENTS.md)
@@ -93,7 +180,7 @@ python3 code/test/train_dpo_torch.py \
   --out checkpoints/mini_transformer_torch_v16_scale_dpo.pt
 ```
 
-## 知识库
+## 知识库与深入学习
 
 ### 基础知识（`knowledge_doc/fundamentals/`，8 篇）
 
@@ -117,39 +204,21 @@ python3 code/test/train_dpo_torch.py \
 | [01](knowledge_doc/agent_llm_practice_series/01_agent_to_llm_practice.md) | **用大模型 Agent 从 0 到 1 学大模型** | 搭建学习闭环：NumPy 手写 Transformer → 9 个 Demo → 两阶段训练 → 日志分析 → 诚实对待失败 | ~4,500 |
 | [02](knowledge_doc/agent_llm_practice_series/02_from_learning_to_engineering.md) | **从"学懂原理"到"工程实践"** | 6 个关键迭代：架构升级 → 训练策略 → PyTorch 切换 → 数据管线 → 知识体系 → 认知边界 | ~5,000 |
 
-### 完整知识库入口
-
-[`knowledge_doc/KNOWLEDGE_BASE.md`](knowledge_doc/KNOWLEDGE_BASE.md) — 概念速查表 + 进度追踪 + 方法论，所有知识的统一索引。
-
-## 怎么深入学习
+### 深入学习路径
 
 ```
 1. 跑通模型     ./run_demo_torch.sh
 2. 跑概念 Demo  从 demo_cross_entropy.py 开始，每个 ≤150 行
 3. 看实验表     tracker/EXPERIMENTS.md — 知道什么改动带来什么效果
-4. 读系列文章   knowledge_doc/agent_llm_practice_series/
-5. 建立基础知识  knowledge_doc/fundamentals/ — 8 个核心概念
+4. 读系列文章   上面两篇，了解完整迭代过程
+5. 建立基础知识  fundamentals/ — 8 个核心概念
 ```
 
-| 入门想了解 | 直达链接 |
+| 其他入口 | 直达链接 |
 |:--|:--|
 | 所有概念和进度 | [`tracker/LEARNING_TRACKER.md`](tracker/LEARNING_TRACKER.md) |
 | 完整实验对比 | [`tracker/EXPERIMENTS.md`](tracker/EXPERIMENTS.md) |
-| forward 怎么工作 | [`fundamentals/forward_vs_generate.md`](knowledge_doc/fundamentals/forward_vs_generate.md) |
-| 预训练 vs 微调 | [`fundamentals/training_three_stages.md`](knowledge_doc/fundamentals/training_three_stages.md) |
-| NumPy vs PyTorch | [`fundamentals/numpy_vs_pytorch.md`](knowledge_doc/fundamentals/numpy_vs_pytorch.md) |
-| 实践复盘 (上) | [`01_agent_to_llm_practice.md`](knowledge_doc/agent_llm_practice_series/01_agent_to_llm_practice.md) |
-| 实践复盘 (下) | [`02_from_learning_to_engineering.md`](knowledge_doc/agent_llm_practice_series/02_from_learning_to_engineering.md) |
-
-## 本机的硬件上限
-
-| 参数量 | 训练内存 | 2600 步耗时 | 状态 |
-|:--|:--|:--|:--|
-| 0.9M (当前) | ~200MB | 6min | ✅ |
-| ~4M | ~600MB | 15min | 🔥 推荐下一步 |
-| ~15M | ~2GB | 45min | ✅ 可行 |
-| ~50M | ~5GB | 2h | ⚠️ 可跑但慢 |
-| >100M | >12GB | — | ❌ 需要换机器 |
+| 知识库总索引 | [`knowledge_doc/KNOWLEDGE_BASE.md`](knowledge_doc/KNOWLEDGE_BASE.md) |
 
 ---
 
