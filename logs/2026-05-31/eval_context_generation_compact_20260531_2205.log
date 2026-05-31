@@ -1,0 +1,33 @@
+=== log metadata ===
+agent: Codex
+task_summary: plain generate vs retrieval-context generate on public ecommerce holdout
+model: checkpoints/mini_transformer_torch_v16_scale.pt
+test_file: data/test_data/public_ecommerce_api_curated_qa.txt
+cases: 20
+
+[#01] plain=FAIL context=PASS extractive=PASS | 公开商品DP2001来自 DummyJSON，它属于什么类目？
+[#02] plain=PASS context=PASS extractive=PASS | 公开商品DP2001的价格和评分是多少？
+[#03] plain=FAIL context=PASS extractive=PASS | 公开商品DP2002来自 DummyJSON，它属于什么类目？
+[#04] plain=PASS context=PASS extractive=PASS | 公开商品DP2002的价格和评分是多少？
+[#05] plain=FAIL context=PASS extractive=PASS | 公开商品DP2003来自 DummyJSON，它属于什么类目？
+[#06] plain=PASS context=PASS extractive=PASS | 公开商品DP2003的价格和评分是多少？
+[#07] plain=FAIL context=PASS extractive=PASS | 公开商品DP2004来自 DummyJSON，它属于什么类目？
+[#08] plain=PASS context=PASS extractive=PASS | 公开商品DP2004的价格和评分是多少？
+[#09] plain=FAIL context=PASS extractive=PASS | 公开商品DP2005来自 DummyJSON，它属于什么类目？
+[#10] plain=FAIL context=PASS extractive=PASS | 公开商品DP2005的价格和评分是多少？
+[#11] plain=FAIL context=PASS extractive=PASS | 公开商品DP2006来自 DummyJSON，它属于什么类目？
+[#12] plain=PASS context=PASS extractive=PASS | 公开商品DP2006的价格和评分是多少？
+[#13] plain=FAIL context=PASS extractive=PASS | 公开商品DP2007来自 DummyJSON，它属于什么类目？
+[#14] plain=PASS context=PASS extractive=PASS | 公开商品DP2007的价格和评分是多少？
+[#15] plain=FAIL context=PASS extractive=PASS | 公开商品DP2008来自 DummyJSON，它属于什么类目？
+[#16] plain=PASS context=PASS extractive=PASS | 公开商品DP2008的价格和评分是多少？
+[#17] plain=FAIL context=PASS extractive=PASS | 公开商品DP2009来自 DummyJSON，它属于什么类目？
+[#18] plain=FAIL context=PASS extractive=PASS | 公开商品DP2009的价格和评分是多少？
+[#19] plain=FAIL context=PASS extractive=PASS | 公开商品DP2010来自 DummyJSON，它属于什么类目？
+[#20] plain=FAIL context=PASS extractive=PASS | 公开商品DP2010的价格和评分是多少？
+
+=== summary ===
+plain_generate: 7/20
+context_generate: 20/20
+extractive_context: 20/20
+timing: total_sec=86.2

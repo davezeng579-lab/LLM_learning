@@ -1,0 +1,47 @@
+=== log metadata ===
+agent: Codex
+task_summary: PyTorch v4 CharTokenizer 两阶段训练实验，验证 autograd 版 3 层 4 头模型的稳定生成效果。
+started_at: 2026-05-31 12:21:00 +0800
+script: code/src/mini_transformer_torch.py
+run_log: logs/2026-05-31/train_torch_char_20260531_1221.log
+
+========== Stage 1 (1221) ==========
+device: cpu
+Traceback (most recent call last):
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/src/mini_transformer_torch.py", line 627, in <module>
+    main()
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/src/mini_transformer_torch.py", line 623, in main
+    args.func(args)
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/src/mini_transformer_torch.py", line 445, in train_command
+    tokenizer = build_tokenizer(args, text, full_text)
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/src/mini_transformer_torch.py", line 420, in build_tokenizer
+    return CharTokenizer.from_text(full)
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/src/mini_transformer_torch.py", line 143, in from_text
+    return cls(chars=sorted(set(text)))
+TypeError: CharTokenizer() takes no arguments
+
+========== Stage 2 (1239) ==========
+device: cpu
+data: 110906 chars | vocab: 1185 | tokens: 110906
+model: L=3, heads=4, embed=128, hidden=512
+params: 907,809 | tokenizer: bpe
+lr: schedule=warmup_cosine, base=0.003, min=0.0003, warmup=240
+step     1 | loss 0.5515 | test_loss 0.0000 | grad_norm 0.67 | lr 0.000013 | step_sec 0.158 | avg_sec 0.157 | elapsed 0s
+step   240 | loss 0.1824 | test_loss 0.0000 | grad_norm 0.36 | lr 0.003000 | step_sec 0.176 | avg_sec 0.129 | elapsed 31s
+step   480 | loss 0.1282 | test_loss 0.0000 | grad_norm 0.22 | lr 0.002919 | step_sec 0.111 | avg_sec 0.121 | elapsed 60s
+step   720 | loss 0.0945 | test_loss 0.0000 | grad_norm 0.20 | lr 0.002684 | step_sec 0.112 | avg_sec 0.112 | elapsed 87s
+step   960 | loss 0.0991 | test_loss 0.0000 | grad_norm 0.17 | lr 0.002325 | step_sec 0.142 | avg_sec 0.140 | elapsed 121s
+step  1200 | loss 0.0865 | test_loss 0.0000 | grad_norm 0.13 | lr 0.001884 | step_sec 0.125 | avg_sec 0.127 | elapsed 151s
+step  1440 | loss 0.0766 | test_loss 0.0000 | grad_norm 0.13 | lr 0.001416 | step_sec 0.146 | avg_sec 0.136 | elapsed 184s
+step  1680 | loss 0.0742 | test_loss 0.0000 | grad_norm 0.13 | lr 0.000975 | step_sec 0.118 | avg_sec 0.135 | elapsed 216s
+step  1920 | loss 0.0633 | test_loss 0.0000 | grad_norm 0.12 | lr 0.000616 | step_sec 0.123 | avg_sec 0.137 | elapsed 249s
+step  2160 | loss 0.0659 | test_loss 0.0000 | grad_norm 0.13 | lr 0.000381 | step_sec 0.138 | avg_sec 0.127 | elapsed 279s
+step  2400 | loss 0.0715 | test_loss 0.0000 | grad_norm 0.12 | lr 0.000300 | step_sec 0.116 | avg_sec 0.120 | elapsed 308s
+saved: checkpoints/mini_transformer_torch.pt
+timestamp: checkpoints/mini_transformer_torch_20260531_1244.pt
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=上海，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：通勤穿搭、轻运动、咖啡器具、护肤补水。
+长期偏好：喜欢简洁设计，关注评

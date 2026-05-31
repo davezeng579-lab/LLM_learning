@@ -1,0 +1,92 @@
+=== log metadata ===
+agent: Codex
+task_summary: PyTorch v4 CharTokenizer 两阶段训练与基础生成评估
+started_at: 2026-05-31 14:37:38 +0800
+script: run_demo_torch.sh
+run_log: logs/2026-05-31/train_torch_20260531_1437.log
+
+[time] full_run_torch_v4 started_at=2026-05-31 14:37:38
+=== stage 1: product catalog pretraining (torch, char) ===
+device: cpu
+data: 254883 chars | vocab: 1171 | tokens: 254883
+model: L=3, heads=4, embed=128, hidden=512
+params: 904,211 | tokenizer: char
+lr: schedule=warmup_cosine, base=0.003, min=0.0003, warmup=260
+step     1 | loss 7.2000 | test_loss 7.2234 | grad_norm 0.61 | lr 0.000012 | step_sec 0.255 | avg_sec 0.157 | elapsed 0s
+step   260 | loss 1.5631 | test_loss 4.2761 | grad_norm 0.61 | lr 0.003000 | step_sec 0.182 | avg_sec 0.128 | elapsed 33s
+step   520 | loss 1.0271 | test_loss 4.5223 | grad_norm 0.48 | lr 0.002919 | step_sec 0.299 | avg_sec 0.137 | elapsed 69s
+step   780 | loss 0.7990 | test_loss 4.6603 | grad_norm 0.45 | lr 0.002684 | step_sec 0.294 | avg_sec 0.161 | elapsed 111s
+step  1040 | loss 0.6966 | test_loss 4.7847 | grad_norm 0.43 | lr 0.002325 | step_sec 0.190 | avg_sec 0.119 | elapsed 142s
+step  1300 | loss 0.4966 | test_loss 4.9839 | grad_norm 0.44 | lr 0.001884 | step_sec 0.194 | avg_sec 0.109 | elapsed 170s
+step  1560 | loss 0.5291 | test_loss 5.3762 | grad_norm 0.49 | lr 0.001416 | step_sec 0.215 | avg_sec 0.129 | elapsed 204s
+step  1820 | loss 0.4092 | test_loss 5.3666 | grad_norm 0.42 | lr 0.000975 | step_sec 0.230 | avg_sec 0.127 | elapsed 237s
+step  2080 | loss 0.4460 | test_loss 5.6275 | grad_norm 0.46 | lr 0.000616 | step_sec 0.213 | avg_sec 0.129 | elapsed 271s
+step  2340 | loss 0.3263 | test_loss 5.6845 | grad_norm 0.39 | lr 0.000381 | step_sec 0.230 | avg_sec 0.128 | elapsed 304s
+step  2600 | loss 0.4001 | test_loss 5.8995 | grad_norm 0.46 | lr 0.000300 | step_sec 0.228 | avg_sec 0.129 | elapsed 337s
+saved: checkpoints/mini_transformer_torch_stage1.pt
+timestamp: checkpoints/mini_transformer_torch_stage1_20260531_1443.pt
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=Chengdu，城市等级=新一线城市，会员等级=银卡会员，消费力=消费力中等。
+行为统计：总浏览=2次，收藏=2次，加购=1次，广告点击=1次
+
+=== stage 2: local user-intent fine-tuning (torch, char) ===
+device: cpu
+data: 77004 chars | vocab: 1171 | tokens: 77004
+model: L=3, heads=4, embed=128, hidden=512
+params: 904,211 | tokenizer: bpe
+lr: schedule=warmup_cosine, base=0.003, min=0.0003, warmup=240
+step     1 | loss 0.3776 | test_loss 5.9623 | grad_norm 0.56 | lr 0.000013 | step_sec 0.258 | avg_sec 0.158 | elapsed 0s
+step   240 | loss 0.1455 | test_loss 5.7940 | grad_norm 0.31 | lr 0.003000 | step_sec 0.226 | avg_sec 0.133 | elapsed 32s
+step   480 | loss 0.1043 | test_loss 6.2723 | grad_norm 0.18 | lr 0.002919 | step_sec 0.213 | avg_sec 0.126 | elapsed 62s
+step   720 | loss 0.0947 | test_loss 6.5149 | grad_norm 0.15 | lr 0.002684 | step_sec 0.271 | avg_sec 0.143 | elapsed 96s
+step   960 | loss 0.0764 | test_loss 6.4387 | grad_norm 0.13 | lr 0.002325 | step_sec 0.215 | avg_sec 0.131 | elapsed 128s
+step  1200 | loss 0.0767 | test_loss 6.6681 | grad_norm 0.10 | lr 0.001884 | step_sec 0.225 | avg_sec 0.133 | elapsed 160s
+step  1440 | loss 0.0677 | test_loss 6.6359 | grad_norm 0.11 | lr 0.001416 | step_sec 0.251 | avg_sec 0.138 | elapsed 193s
+step  1680 | loss 0.0625 | test_loss 6.6960 | grad_norm 0.10 | lr 0.000975 | step_sec 0.249 | avg_sec 0.141 | elapsed 226s
+step  1920 | loss 0.0661 | test_loss 6.6635 | grad_norm 0.10 | lr 0.000616 | step_sec 0.233 | avg_sec 0.140 | elapsed 260s
+step  2160 | loss 0.0600 | test_loss 6.8099 | grad_norm 0.09 | lr 0.000381 | step_sec 0.250 | avg_sec 0.156 | elapsed 297s
+step  2400 | loss 0.0571 | test_loss 6.8057 | grad_norm 0.09 | lr 0.000300 | step_sec 0.270 | avg_sec 0.147 | elapsed 333s
+saved: checkpoints/mini_transformer_torch.pt
+timestamp: checkpoints/mini_transformer_torch_20260531_1448.pt
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=上海，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：通勤穿搭、轻运动、咖啡器具、护肤补水。
+长期偏好：喜欢简洁设计，关注评
+
+=== batch evaluation ===
+
+============================================================
+Running 8 test cases...
+============================================================
+
+[FAIL] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+        got: 问：用户U1001的 一近期意图是什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[FAIL] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+        got: 商品P2007属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+        got: 问：用户U1007的 一近期意图是什么？答：推荐商品P2007时要提示香型、颗粒大小和粉尘感受，避免与用户家中猫咪偏好不匹配。
+
+问：商品P2008的适配人群是
+[FAIL] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+        got: 商品P2007属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] #  7 Real session revenue                | expect: 是否成交
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] #  8 Real session action                 | expect: 运营动作
+        got: 用户U1001现在适合买春夏通勤鞋，可以匹配商品P2001春夏通勤低跟乐福鞋。
+
+============================================================
+summary: 2/8 passed (25%)
+failed (6): U1001 intent, U1003 product, U1007 intent, U1008 product, Real session revenue, Real session action
+timing: total_sec=93.4, avg_case_sec=11.7
+============================================================
+
+=== final generation ===
+问：用户U1001的 一近期意图是什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色
+[time] full_run_torch_v4 ended_at=2026-05-31 14:50:39

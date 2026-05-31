@@ -1,0 +1,1433 @@
+公开商品画像：DP1001
+来源：DummyJSON Products；原始ID=1。
+商品名称：Essence Mascara Lash Princess。
+类目：beauty；品牌：Essence；标签：beauty、mascara。
+价格：9.99 USD；折扣=10.48%；评分=2.56；库存=99。
+商品描述：The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.
+履约信息：质保=1 week warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1001属于什么类目？
+答：公开商品DP1001属于beauty类目。
+问：公开商品DP1001的价格和评分是多少？
+答：公开商品DP1001价格为9.99 USD，评分为2.56。
+问：公开商品DP1001的核心卖点是什么？
+答：公开商品DP1001是Essence Mascara Lash Princess，核心信息包括The Essence Mascara Lash Princess is a popular mascara known for its volumizing 。
+
+<|EOS|>
+公开商品画像：DP1002
+来源：DummyJSON Products；原始ID=2。
+商品名称：Eyeshadow Palette with Mirror。
+类目：beauty；品牌：Glamour Beauty；标签：beauty、eyeshadow。
+价格：19.99 USD；折扣=18.19%；评分=2.86；库存=34。
+商品描述：The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.
+履约信息：质保=1 year warranty；配送=Ships in 2 weeks。
+问：公开商品DP1002属于什么类目？
+答：公开商品DP1002属于beauty类目。
+问：公开商品DP1002的价格和评分是多少？
+答：公开商品DP1002价格为19.99 USD，评分为2.86。
+问：公开商品DP1002的核心卖点是什么？
+答：公开商品DP1002是Eyeshadow Palette with Mirror，核心信息包括The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades f。
+
+<|EOS|>
+公开商品画像：DP1003
+来源：DummyJSON Products；原始ID=3。
+商品名称：Powder Canister。
+类目：beauty；品牌：Velvet Touch；标签：beauty、face powder。
+价格：14.99 USD；折扣=9.84%；评分=4.64；库存=89。
+商品描述：The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.
+履约信息：质保=3 months warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1003属于什么类目？
+答：公开商品DP1003属于beauty类目。
+问：公开商品DP1003的价格和评分是多少？
+答：公开商品DP1003价格为14.99 USD，评分为4.64。
+问：公开商品DP1003的核心卖点是什么？
+答：公开商品DP1003是Powder Canister，核心信息包括The Powder Canister is a finely milled setting powder designed to set makeup and。
+
+<|EOS|>
+公开商品画像：DP1004
+来源：DummyJSON Products；原始ID=4。
+商品名称：Red Lipstick。
+类目：beauty；品牌：Chic Cosmetics；标签：beauty、lipstick。
+价格：12.99 USD；折扣=12.16%；评分=4.36；库存=91。
+商品描述：The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.
+履约信息：质保=3 year warranty；配送=Ships in 1 week。
+问：公开商品DP1004属于什么类目？
+答：公开商品DP1004属于beauty类目。
+问：公开商品DP1004的价格和评分是多少？
+答：公开商品DP1004价格为12.99 USD，评分为4.36。
+问：公开商品DP1004的核心卖点是什么？
+答：公开商品DP1004是Red Lipstick，核心信息包括The Red Lipstick is a classic and bold choice for adding a pop of color to your 。
+
+<|EOS|>
+公开商品画像：DP1005
+来源：DummyJSON Products；原始ID=5。
+商品名称：Red Nail Polish。
+类目：beauty；品牌：Nail Couture；标签：beauty、nail polish。
+价格：8.99 USD；折扣=11.44%；评分=4.32；库存=79。
+商品描述：The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.
+履约信息：质保=1 month warranty；配送=Ships overnight。
+问：公开商品DP1005属于什么类目？
+答：公开商品DP1005属于beauty类目。
+问：公开商品DP1005的价格和评分是多少？
+答：公开商品DP1005价格为8.99 USD，评分为4.32。
+问：公开商品DP1005的核心卖点是什么？
+答：公开商品DP1005是Red Nail Polish，核心信息包括The Red Nail Polish offers a rich and glossy red hue for vibrant and polished na。
+
+<|EOS|>
+公开商品画像：DP1006
+来源：DummyJSON Products；原始ID=6。
+商品名称：Calvin Klein CK One。
+类目：fragrances；品牌：Calvin Klein；标签：fragrances、perfumes。
+价格：49.99 USD；折扣=1.89%；评分=4.37；库存=29。
+商品描述：CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.
+履约信息：质保=1 week warranty；配送=Ships overnight。
+问：公开商品DP1006属于什么类目？
+答：公开商品DP1006属于fragrances类目。
+问：公开商品DP1006的价格和评分是多少？
+答：公开商品DP1006价格为49.99 USD，评分为4.37。
+问：公开商品DP1006的核心卖点是什么？
+答：公开商品DP1006是Calvin Klein CK One，核心信息包括CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and cl。
+
+<|EOS|>
+公开商品画像：DP1007
+来源：DummyJSON Products；原始ID=7。
+商品名称：Chanel Coco Noir Eau De。
+类目：fragrances；品牌：Chanel；标签：fragrances、perfumes。
+价格：129.99 USD；折扣=16.51%；评分=4.26；库存=58。
+商品描述：Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.
+履约信息：质保=3 year warranty；配送=Ships overnight。
+问：公开商品DP1007属于什么类目？
+答：公开商品DP1007属于fragrances类目。
+问：公开商品DP1007的价格和评分是多少？
+答：公开商品DP1007价格为129.99 USD，评分为4.26。
+问：公开商品DP1007的核心卖点是什么？
+答：公开商品DP1007是Chanel Coco Noir Eau De，核心信息包括Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of g。
+
+<|EOS|>
+公开商品画像：DP1008
+来源：DummyJSON Products；原始ID=8。
+商品名称：Dior J'adore。
+类目：fragrances；品牌：Dior；标签：fragrances、perfumes。
+价格：89.99 USD；折扣=14.72%；评分=3.8；库存=98。
+商品描述：J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.
+履约信息：质保=1 week warranty；配送=Ships in 2 weeks。
+问：公开商品DP1008属于什么类目？
+答：公开商品DP1008属于fragrances类目。
+问：公开商品DP1008的价格和评分是多少？
+答：公开商品DP1008价格为89.99 USD，评分为3.8。
+问：公开商品DP1008的核心卖点是什么？
+答：公开商品DP1008是Dior J'adore，核心信息包括J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylan。
+
+<|EOS|>
+公开商品画像：DP1009
+来源：DummyJSON Products；原始ID=9。
+商品名称：Dolce Shine Eau de。
+类目：fragrances；品牌：Dolce & Gabbana；标签：fragrances、perfumes。
+价格：69.99 USD；折扣=0.62%；评分=3.96；库存=4。
+商品描述：Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.
+履约信息：质保=3 year warranty；配送=Ships in 1 month。
+问：公开商品DP1009属于什么类目？
+答：公开商品DP1009属于fragrances类目。
+问：公开商品DP1009的价格和评分是多少？
+答：公开商品DP1009价格为69.99 USD，评分为3.96。
+问：公开商品DP1009的核心卖点是什么？
+答：公开商品DP1009是Dolce Shine Eau de，核心信息包括Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring note。
+
+<|EOS|>
+公开商品画像：DP1010
+来源：DummyJSON Products；原始ID=10。
+商品名称：Gucci Bloom Eau de。
+类目：fragrances；品牌：Gucci；标签：fragrances、perfumes。
+价格：79.99 USD；折扣=14.39%；评分=2.74；库存=91。
+商品描述：Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.
+履约信息：质保=6 months warranty；配送=Ships overnight。
+问：公开商品DP1010属于什么类目？
+答：公开商品DP1010属于fragrances类目。
+问：公开商品DP1010的价格和评分是多少？
+答：公开商品DP1010价格为79.99 USD，评分为2.74。
+问：公开商品DP1010的核心卖点是什么？
+答：公开商品DP1010是Gucci Bloom Eau de，核心信息包括Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tubero。
+
+<|EOS|>
+公开商品画像：DP1011
+来源：DummyJSON Products；原始ID=11。
+商品名称：Annibale Colombo Bed。
+类目：furniture；品牌：Annibale Colombo；标签：furniture、beds。
+价格：1899.99 USD；折扣=8.57%；评分=4.77；库存=88。
+商品描述：The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.
+履约信息：质保=1 year warranty；配送=Ships in 1 month。
+问：公开商品DP1011属于什么类目？
+答：公开商品DP1011属于furniture类目。
+问：公开商品DP1011的价格和评分是多少？
+答：公开商品DP1011价格为1899.99 USD，评分为4.77。
+问：公开商品DP1011的核心卖点是什么？
+答：公开商品DP1011是Annibale Colombo Bed，核心信息包括The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high。
+
+<|EOS|>
+公开商品画像：DP1012
+来源：DummyJSON Products；原始ID=12。
+商品名称：Annibale Colombo Sofa。
+类目：furniture；品牌：Annibale Colombo；标签：furniture、sofas。
+价格：2499.99 USD；折扣=14.4%；评分=3.92；库存=60。
+商品描述：The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.
+履约信息：质保=Lifetime warranty；配送=Ships in 1 week。
+问：公开商品DP1012属于什么类目？
+答：公开商品DP1012属于furniture类目。
+问：公开商品DP1012的价格和评分是多少？
+答：公开商品DP1012价格为2499.99 USD，评分为3.92。
+问：公开商品DP1012的核心卖点是什么？
+答：公开商品DP1012是Annibale Colombo Sofa，核心信息包括The Annibale Colombo Sofa is a sophisticated and comfortable seating option, fea。
+
+<|EOS|>
+公开商品画像：DP1013
+来源：DummyJSON Products；原始ID=13。
+商品名称：Bedside Table African Cherry。
+类目：furniture；品牌：Furniture Co.；标签：furniture、bedside tables。
+价格：299.99 USD；折扣=19.09%；评分=2.87；库存=64。
+商品描述：The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.
+履约信息：质保=5 year warranty；配送=Ships overnight。
+问：公开商品DP1013属于什么类目？
+答：公开商品DP1013属于furniture类目。
+问：公开商品DP1013的价格和评分是多少？
+答：公开商品DP1013价格为299.99 USD，评分为2.87。
+问：公开商品DP1013的核心卖点是什么？
+答：公开商品DP1013是Bedside Table African Cherry，核心信息包括The Bedside Table in African Cherry is a stylish and functional addition to your。
+
+<|EOS|>
+公开商品画像：DP1014
+来源：DummyJSON Products；原始ID=14。
+商品名称：Knoll Saarinen Executive Conference Chair。
+类目：furniture；品牌：Knoll；标签：furniture、office chairs。
+价格：499.99 USD；折扣=2.01%；评分=4.88；库存=26。
+商品描述：The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.
+履约信息：质保=2 year warranty；配送=Ships overnight。
+问：公开商品DP1014属于什么类目？
+答：公开商品DP1014属于furniture类目。
+问：公开商品DP1014的价格和评分是多少？
+答：公开商品DP1014价格为499.99 USD，评分为4.88。
+问：公开商品DP1014的核心卖点是什么？
+答：公开商品DP1014是Knoll Saarinen Executive Conference Chair，核心信息包括The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, p。
+
+<|EOS|>
+公开商品画像：DP1015
+来源：DummyJSON Products；原始ID=15。
+商品名称：Wooden Bathroom Sink With Mirror。
+类目：furniture；品牌：Bath Trends；标签：furniture、bathroom。
+价格：799.99 USD；折扣=8.8%；评分=3.59；库存=7。
+商品描述：The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.
+履约信息：质保=3 year warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1015属于什么类目？
+答：公开商品DP1015属于furniture类目。
+问：公开商品DP1015的价格和评分是多少？
+答：公开商品DP1015价格为799.99 USD，评分为3.59。
+问：公开商品DP1015的核心卖点是什么？
+答：公开商品DP1015是Wooden Bathroom Sink With Mirror，核心信息包括The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your ba。
+
+<|EOS|>
+公开商品画像：DP1016
+来源：DummyJSON Products；原始ID=16。
+商品名称：Apple。
+类目：groceries；品牌：无品牌；标签：fruits。
+价格：1.99 USD；折扣=12.62%；评分=4.19；库存=8。
+商品描述：Fresh and crisp apples, perfect for snacking or incorporating into various recipes.
+履约信息：质保=3 year warranty；配送=Ships in 2 weeks。
+问：公开商品DP1016属于什么类目？
+答：公开商品DP1016属于groceries类目。
+问：公开商品DP1016的价格和评分是多少？
+答：公开商品DP1016价格为1.99 USD，评分为4.19。
+问：公开商品DP1016的核心卖点是什么？
+答：公开商品DP1016是Apple，核心信息包括Fresh and crisp apples, perfect for snacking or incorporating into various recip。
+
+<|EOS|>
+公开商品画像：DP1017
+来源：DummyJSON Products；原始ID=17。
+商品名称：Beef Steak。
+类目：groceries；品牌：无品牌；标签：meat。
+价格：12.99 USD；折扣=9.61%；评分=4.47；库存=86。
+商品描述：High-quality beef steak, great for grilling or cooking to your preferred level of doneness.
+履约信息：质保=3 year warranty；配送=Ships overnight。
+问：公开商品DP1017属于什么类目？
+答：公开商品DP1017属于groceries类目。
+问：公开商品DP1017的价格和评分是多少？
+答：公开商品DP1017价格为12.99 USD，评分为4.47。
+问：公开商品DP1017的核心卖点是什么？
+答：公开商品DP1017是Beef Steak，核心信息包括High-quality beef steak, great for grilling or cooking to your preferred level o。
+
+<|EOS|>
+公开商品画像：DP1018
+来源：DummyJSON Products；原始ID=18。
+商品名称：Cat Food。
+类目：groceries；品牌：无品牌；标签：pet supplies、cat food。
+价格：8.99 USD；折扣=9.58%；评分=3.13；库存=46。
+商品描述：Nutritious cat food formulated to meet the dietary needs of your feline friend.
+履约信息：质保=1 year warranty；配送=Ships overnight。
+问：公开商品DP1018属于什么类目？
+答：公开商品DP1018属于groceries类目。
+问：公开商品DP1018的价格和评分是多少？
+答：公开商品DP1018价格为8.99 USD，评分为3.13。
+问：公开商品DP1018的核心卖点是什么？
+答：公开商品DP1018是Cat Food，核心信息包括Nutritious cat food formulated to meet the dietary needs of your feline friend.。
+
+<|EOS|>
+公开商品画像：DP1019
+来源：DummyJSON Products；原始ID=19。
+商品名称：Chicken Meat。
+类目：groceries；品牌：无品牌；标签：meat。
+价格：9.99 USD；折扣=13.7%；评分=3.19；库存=97。
+商品描述：Fresh and tender chicken meat, suitable for various culinary preparations.
+履约信息：质保=1 year warranty；配送=Ships in 1 month。
+问：公开商品DP1019属于什么类目？
+答：公开商品DP1019属于groceries类目。
+问：公开商品DP1019的价格和评分是多少？
+答：公开商品DP1019价格为9.99 USD，评分为3.19。
+问：公开商品DP1019的核心卖点是什么？
+答：公开商品DP1019是Chicken Meat，核心信息包括Fresh and tender chicken meat, suitable for various culinary preparations.。
+
+<|EOS|>
+公开商品画像：DP1020
+来源：DummyJSON Products；原始ID=20。
+商品名称：Cooking Oil。
+类目：groceries；品牌：无品牌；标签：cooking essentials。
+价格：4.99 USD；折扣=9.33%；评分=4.8；库存=10。
+商品描述：Versatile cooking oil suitable for frying, sautéing, and various culinary applications.
+履约信息：质保=Lifetime warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1020属于什么类目？
+答：公开商品DP1020属于groceries类目。
+问：公开商品DP1020的价格和评分是多少？
+答：公开商品DP1020价格为4.99 USD，评分为4.8。
+问：公开商品DP1020的核心卖点是什么？
+答：公开商品DP1020是Cooking Oil，核心信息包括Versatile cooking oil suitable for frying, sautéing, and various culinary applic。
+
+<|EOS|>
+公开商品画像：DP1021
+来源：DummyJSON Products；原始ID=21。
+商品名称：Cucumber。
+类目：groceries；品牌：无品牌；标签：vegetables。
+价格：1.49 USD；折扣=0.16%；评分=4.07；库存=84。
+商品描述：Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.
+履约信息：质保=2 year warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1021属于什么类目？
+答：公开商品DP1021属于groceries类目。
+问：公开商品DP1021的价格和评分是多少？
+答：公开商品DP1021价格为1.49 USD，评分为4.07。
+问：公开商品DP1021的核心卖点是什么？
+答：公开商品DP1021是Cucumber，核心信息包括Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side。
+
+<|EOS|>
+公开商品画像：DP1022
+来源：DummyJSON Products；原始ID=22。
+商品名称：Dog Food。
+类目：groceries；品牌：无品牌；标签：pet supplies、dog food。
+价格：10.99 USD；折扣=10.27%；评分=4.55；库存=71。
+商品描述：Specially formulated dog food designed to provide essential nutrients for your canine companion.
+履约信息：质保=No warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1022属于什么类目？
+答：公开商品DP1022属于groceries类目。
+问：公开商品DP1022的价格和评分是多少？
+答：公开商品DP1022价格为10.99 USD，评分为4.55。
+问：公开商品DP1022的核心卖点是什么？
+答：公开商品DP1022是Dog Food，核心信息包括Specially formulated dog food designed to provide essential nutrients for your c。
+
+<|EOS|>
+公开商品画像：DP1023
+来源：DummyJSON Products；原始ID=23。
+商品名称：Eggs。
+类目：groceries；品牌：无品牌；标签：dairy。
+价格：2.99 USD；折扣=11.05%；评分=2.53；库存=9。
+商品描述：Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.
+履约信息：质保=1 week warranty；配送=Ships in 1 week。
+问：公开商品DP1023属于什么类目？
+答：公开商品DP1023属于groceries类目。
+问：公开商品DP1023的价格和评分是多少？
+答：公开商品DP1023价格为2.99 USD，评分为2.53。
+问：公开商品DP1023的核心卖点是什么？
+答：公开商品DP1023是Eggs，核心信息包括Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.。
+
+<|EOS|>
+公开商品画像：DP1024
+来源：DummyJSON Products；原始ID=24。
+商品名称：Fish Steak。
+类目：groceries；品牌：无品牌；标签：seafood。
+价格：14.99 USD；折扣=4.23%；评分=3.78；库存=74。
+商品描述：Quality fish steak, suitable for grilling, baking, or pan-searing.
+履约信息：质保=1 month warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1024属于什么类目？
+答：公开商品DP1024属于groceries类目。
+问：公开商品DP1024的价格和评分是多少？
+答：公开商品DP1024价格为14.99 USD，评分为3.78。
+问：公开商品DP1024的核心卖点是什么？
+答：公开商品DP1024是Fish Steak，核心信息包括Quality fish steak, suitable for grilling, baking, or pan-searing.。
+
+<|EOS|>
+公开商品画像：DP1025
+来源：DummyJSON Products；原始ID=25。
+商品名称：Green Bell Pepper。
+类目：groceries；品牌：无品牌；标签：vegetables。
+价格：1.29 USD；折扣=0.16%；评分=3.25；库存=33。
+商品描述：Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.
+履约信息：质保=1 month warranty；配送=Ships in 1 week。
+问：公开商品DP1025属于什么类目？
+答：公开商品DP1025属于groceries类目。
+问：公开商品DP1025的价格和评分是多少？
+答：公开商品DP1025价格为1.29 USD，评分为3.25。
+问：公开商品DP1025的核心卖点是什么？
+答：公开商品DP1025是Green Bell Pepper，核心信息包括Fresh and vibrant green bell pepper, perfect for adding color and flavor to your。
+
+<|EOS|>
+公开商品画像：DP1026
+来源：DummyJSON Products；原始ID=26。
+商品名称：Green Chili Pepper。
+类目：groceries；品牌：无品牌；标签：vegetables。
+价格：0.99 USD；折扣=1%；评分=3.66；库存=3。
+商品描述：Spicy green chili pepper, ideal for adding heat to your favorite recipes.
+履约信息：质保=2 year warranty；配送=Ships in 1 week。
+问：公开商品DP1026属于什么类目？
+答：公开商品DP1026属于groceries类目。
+问：公开商品DP1026的价格和评分是多少？
+答：公开商品DP1026价格为0.99 USD，评分为3.66。
+问：公开商品DP1026的核心卖点是什么？
+答：公开商品DP1026是Green Chili Pepper，核心信息包括Spicy green chili pepper, ideal for adding heat to your favorite recipes.。
+
+<|EOS|>
+公开商品画像：DP1027
+来源：DummyJSON Products；原始ID=27。
+商品名称：Honey Jar。
+类目：groceries；品牌：无品牌；标签：condiments。
+价格：6.99 USD；折扣=14.4%；评分=3.97；库存=34。
+商品描述：Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.
+履约信息：质保=1 month warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1027属于什么类目？
+答：公开商品DP1027属于groceries类目。
+问：公开商品DP1027的价格和评分是多少？
+答：公开商品DP1027价格为6.99 USD，评分为3.97。
+问：公开商品DP1027的核心卖点是什么？
+答：公开商品DP1027是Honey Jar，核心信息包括Pure and natural honey in a convenient jar, perfect for sweetening beverages or 。
+
+<|EOS|>
+公开商品画像：DP1028
+来源：DummyJSON Products；原始ID=28。
+商品名称：Ice Cream。
+类目：groceries；品牌：无品牌；标签：desserts。
+价格：5.49 USD；折扣=8.69%；评分=3.39；库存=27。
+商品描述：Creamy and delicious ice cream, available in various flavors for a delightful treat.
+履约信息：质保=1 month warranty；配送=Ships in 2 weeks。
+问：公开商品DP1028属于什么类目？
+答：公开商品DP1028属于groceries类目。
+问：公开商品DP1028的价格和评分是多少？
+答：公开商品DP1028价格为5.49 USD，评分为3.39。
+问：公开商品DP1028的核心卖点是什么？
+答：公开商品DP1028是Ice Cream，核心信息包括Creamy and delicious ice cream, available in various flavors for a delightful tr。
+
+<|EOS|>
+公开商品画像：DP1029
+来源：DummyJSON Products；原始ID=29。
+商品名称：Juice。
+类目：groceries；品牌：无品牌；标签：beverages。
+价格：3.99 USD；折扣=12.06%；评分=3.94；库存=50。
+商品描述：Refreshing fruit juice, packed with vitamins and great for staying hydrated.
+履约信息：质保=6 months warranty；配送=Ships in 1 week。
+问：公开商品DP1029属于什么类目？
+答：公开商品DP1029属于groceries类目。
+问：公开商品DP1029的价格和评分是多少？
+答：公开商品DP1029价格为3.99 USD，评分为3.94。
+问：公开商品DP1029的核心卖点是什么？
+答：公开商品DP1029是Juice，核心信息包括Refreshing fruit juice, packed with vitamins and great for staying hydrated.。
+
+<|EOS|>
+公开商品画像：DP1030
+来源：DummyJSON Products；原始ID=30。
+商品名称：Kiwi。
+类目：groceries；品牌：无品牌；标签：fruits。
+价格：2.49 USD；折扣=15.22%；评分=4.93；库存=99。
+商品描述：Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.
+履约信息：质保=6 months warranty；配送=Ships overnight。
+问：公开商品DP1030属于什么类目？
+答：公开商品DP1030属于groceries类目。
+问：公开商品DP1030的价格和评分是多少？
+答：公开商品DP1030价格为2.49 USD，评分为4.93。
+问：公开商品DP1030的核心卖点是什么？
+答：公开商品DP1030是Kiwi，核心信息包括Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dish。
+
+<|EOS|>
+公开商品画像：DP1031
+来源：DummyJSON Products；原始ID=31。
+商品名称：Lemon。
+类目：groceries；品牌：无品牌；标签：fruits。
+价格：0.79 USD；折扣=9.7%；评分=3.53；库存=31。
+商品描述：Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.
+履约信息：质保=No warranty；配送=Ships in 1 month。
+问：公开商品DP1031属于什么类目？
+答：公开商品DP1031属于groceries类目。
+问：公开商品DP1031的价格和评分是多少？
+答：公开商品DP1031价格为0.79 USD，评分为3.53。
+问：公开商品DP1031的核心卖点是什么？
+答：公开商品DP1031是Lemon，核心信息包括Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beve。
+
+<|EOS|>
+公开商品画像：DP1032
+来源：DummyJSON Products；原始ID=32。
+商品名称：Milk。
+类目：groceries；品牌：无品牌；标签：dairy。
+价格：3.49 USD；折扣=13.74%；评分=2.61；库存=27。
+商品描述：Fresh and nutritious milk, a staple for various recipes and daily consumption.
+履约信息：质保=3 year warranty；配送=Ships in 2 weeks。
+问：公开商品DP1032属于什么类目？
+答：公开商品DP1032属于groceries类目。
+问：公开商品DP1032的价格和评分是多少？
+答：公开商品DP1032价格为3.49 USD，评分为2.61。
+问：公开商品DP1032的核心卖点是什么？
+答：公开商品DP1032是Milk，核心信息包括Fresh and nutritious milk, a staple for various recipes and daily consumption.。
+
+<|EOS|>
+公开商品画像：DP1033
+来源：DummyJSON Products；原始ID=33。
+商品名称：Mulberry。
+类目：groceries；品牌：无品牌；标签：fruits。
+价格：4.99 USD；折扣=12.87%；评分=4.95；库存=99。
+商品描述：Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.
+履约信息：质保=2 year warranty；配送=Ships in 1 week。
+问：公开商品DP1033属于什么类目？
+答：公开商品DP1033属于groceries类目。
+问：公开商品DP1033的价格和评分是多少？
+答：公开商品DP1033价格为4.99 USD，评分为4.95。
+问：公开商品DP1033的核心卖点是什么？
+答：公开商品DP1033是Mulberry，核心信息包括Sweet and juicy mulberries, perfect for snacking or adding to desserts and cerea。
+
+<|EOS|>
+公开商品画像：DP1034
+来源：DummyJSON Products；原始ID=34。
+商品名称：Nescafe Coffee。
+类目：groceries；品牌：无品牌；标签：beverages、coffee。
+价格：7.99 USD；折扣=1.59%；评分=4.82；库存=57。
+商品描述：Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.
+履约信息：质保=1 year warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1034属于什么类目？
+答：公开商品DP1034属于groceries类目。
+问：公开商品DP1034的价格和评分是多少？
+答：公开商品DP1034价格为7.99 USD，评分为4.82。
+问：公开商品DP1034的核心卖点是什么？
+答：公开商品DP1034是Nescafe Coffee，核心信息包括Quality coffee from Nescafe, available in various blends for a rich and satisfyi。
+
+<|EOS|>
+公开商品画像：DP1035
+来源：DummyJSON Products；原始ID=35。
+商品名称：Potatoes。
+类目：groceries；品牌：无品牌；标签：vegetables。
+价格：2.29 USD；折扣=5.38%；评分=4.81；库存=13。
+商品描述：Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.
+履约信息：质保=3 year warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1035属于什么类目？
+答：公开商品DP1035属于groceries类目。
+问：公开商品DP1035的价格和评分是多少？
+答：公开商品DP1035价格为2.29 USD，评分为4.81。
+问：公开商品DP1035的核心卖点是什么？
+答：公开商品DP1035是Potatoes，核心信息包括Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.。
+
+<|EOS|>
+公开商品画像：DP1036
+来源：DummyJSON Products；原始ID=36。
+商品名称：Protein Powder。
+类目：groceries；品牌：无品牌；标签：health supplements。
+价格：19.99 USD；折扣=7.59%；评分=4.18；库存=80。
+商品描述：Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.
+履约信息：质保=1 week warranty；配送=Ships in 1 month。
+问：公开商品DP1036属于什么类目？
+答：公开商品DP1036属于groceries类目。
+问：公开商品DP1036的价格和评分是多少？
+答：公开商品DP1036价格为19.99 USD，评分为4.18。
+问：公开商品DP1036的核心卖点是什么？
+答：公开商品DP1036是Protein Powder，核心信息包括Nutrient-packed protein powder, ideal for supplementing your diet with essential。
+
+<|EOS|>
+公开商品画像：DP1037
+来源：DummyJSON Products；原始ID=37。
+商品名称：Red Onions。
+类目：groceries；品牌：无品牌；标签：vegetables。
+价格：1.99 USD；折扣=9.9%；评分=4.2；库存=82。
+商品描述：Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.
+履约信息：质保=1 month warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1037属于什么类目？
+答：公开商品DP1037属于groceries类目。
+问：公开商品DP1037的价格和评分是多少？
+答：公开商品DP1037价格为1.99 USD，评分为4.2。
+问：公开商品DP1037的核心卖点是什么？
+答：公开商品DP1037是Red Onions，核心信息包括Flavorful and aromatic red onions, perfect for adding depth to your savory dishe。
+
+<|EOS|>
+公开商品画像：DP1038
+来源：DummyJSON Products；原始ID=38。
+商品名称：Rice。
+类目：groceries；品牌：无品牌；标签：grains。
+价格：5.99 USD；折扣=9.29%；评分=3.18；库存=59。
+商品描述：High-quality rice, a staple for various cuisines and a versatile base for many dishes.
+履约信息：质保=6 months warranty；配送=Ships overnight。
+问：公开商品DP1038属于什么类目？
+答：公开商品DP1038属于groceries类目。
+问：公开商品DP1038的价格和评分是多少？
+答：公开商品DP1038价格为5.99 USD，评分为3.18。
+问：公开商品DP1038的核心卖点是什么？
+答：公开商品DP1038是Rice，核心信息包括High-quality rice, a staple for various cuisines and a versatile base for many d。
+
+<|EOS|>
+公开商品画像：DP1039
+来源：DummyJSON Products；原始ID=39。
+商品名称：Soft Drinks。
+类目：groceries；品牌：无品牌；标签：beverages。
+价格：1.99 USD；折扣=17.48%；评分=4.75；库存=53。
+商品描述：Assorted soft drinks in various flavors, perfect for refreshing beverages.
+履约信息：质保=6 months warranty；配送=Ships in 2 weeks。
+问：公开商品DP1039属于什么类目？
+答：公开商品DP1039属于groceries类目。
+问：公开商品DP1039的价格和评分是多少？
+答：公开商品DP1039价格为1.99 USD，评分为4.75。
+问：公开商品DP1039的核心卖点是什么？
+答：公开商品DP1039是Soft Drinks，核心信息包括Assorted soft drinks in various flavors, perfect for refreshing beverages.。
+
+<|EOS|>
+公开商品画像：DP1040
+来源：DummyJSON Products；原始ID=40。
+商品名称：Strawberry。
+类目：groceries；品牌：无品牌；标签：fruits。
+价格：3.99 USD；折扣=1.12%；评分=3.08；库存=46。
+商品描述：Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.
+履约信息：质保=1 week warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1040属于什么类目？
+答：公开商品DP1040属于groceries类目。
+问：公开商品DP1040的价格和评分是多少？
+答：公开商品DP1040价格为3.99 USD，评分为3.08。
+问：公开商品DP1040的核心卖点是什么？
+答：公开商品DP1040是Strawberry，核心信息包括Sweet and succulent strawberries, great for snacking, desserts, or blending into。
+
+<|EOS|>
+公开商品画像：DP1041
+来源：DummyJSON Products；原始ID=41。
+商品名称：Tissue Paper Box。
+类目：groceries；品牌：无品牌；标签：household essentials。
+价格：2.49 USD；折扣=13.28%；评分=2.69；库存=86。
+商品描述：Convenient tissue paper box for everyday use, providing soft and absorbent tissues.
+履约信息：质保=No warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1041属于什么类目？
+答：公开商品DP1041属于groceries类目。
+问：公开商品DP1041的价格和评分是多少？
+答：公开商品DP1041价格为2.49 USD，评分为2.69。
+问：公开商品DP1041的核心卖点是什么？
+答：公开商品DP1041是Tissue Paper Box，核心信息包括Convenient tissue paper box for everyday use, providing soft and absorbent tissu。
+
+<|EOS|>
+公开商品画像：DP1042
+来源：DummyJSON Products；原始ID=42。
+商品名称：Water。
+类目：groceries；品牌：无品牌；标签：beverages。
+价格：0.99 USD；折扣=14.92%；评分=4.96；库存=53。
+商品描述：Pure and refreshing bottled water, essential for staying hydrated throughout the day.
+履约信息：质保=3 months warranty；配送=Ships in 1 month。
+问：公开商品DP1042属于什么类目？
+答：公开商品DP1042属于groceries类目。
+问：公开商品DP1042的价格和评分是多少？
+答：公开商品DP1042价格为0.99 USD，评分为4.96。
+问：公开商品DP1042的核心卖点是什么？
+答：公开商品DP1042是Water，核心信息包括Pure and refreshing bottled water, essential for staying hydrated throughout the。
+
+<|EOS|>
+公开商品画像：DP1043
+来源：DummyJSON Products；原始ID=43。
+商品名称：Decoration Swing。
+类目：home-decoration；品牌：无品牌；标签：home decor、swing。
+价格：59.99 USD；折扣=10.41%；评分=3.16；库存=47。
+商品描述：The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.
+履约信息：质保=1 week warranty；配送=Ships in 1 month。
+问：公开商品DP1043属于什么类目？
+答：公开商品DP1043属于home-decoration类目。
+问：公开商品DP1043的价格和评分是多少？
+答：公开商品DP1043价格为59.99 USD，评分为3.16。
+问：公开商品DP1043的核心卖点是什么？
+答：公开商品DP1043是Decoration Swing，核心信息包括The Decoration Swing is a charming addition to your home decor. Crafted with int。
+
+<|EOS|>
+公开商品画像：DP1044
+来源：DummyJSON Products；原始ID=44。
+商品名称：Family Tree Photo Frame。
+类目：home-decoration；品牌：无品牌；标签：home decor、photo frame。
+价格：29.99 USD；折扣=14.87%；评分=4.53；库存=77。
+商品描述：The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.
+履约信息：质保=1 month warranty；配送=Ships in 2 weeks。
+问：公开商品DP1044属于什么类目？
+答：公开商品DP1044属于home-decoration类目。
+问：公开商品DP1044的价格和评分是多少？
+答：公开商品DP1044价格为29.99 USD，评分为4.53。
+问：公开商品DP1044的核心卖点是什么？
+答：公开商品DP1044是Family Tree Photo Frame，核心信息包括The Family Tree Photo Frame is a sentimental and stylish way to display your che。
+
+<|EOS|>
+公开商品画像：DP1045
+来源：DummyJSON Products；原始ID=45。
+商品名称：House Showpiece Plant。
+类目：home-decoration；品牌：无品牌；标签：home decor、artificial plants。
+价格：39.99 USD；折扣=7.46%；评分=4.67；库存=28。
+商品描述：The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.
+履约信息：质保=1 year warranty；配送=Ships in 1 week。
+问：公开商品DP1045属于什么类目？
+答：公开商品DP1045属于home-decoration类目。
+问：公开商品DP1045的价格和评分是多少？
+答：公开商品DP1045价格为39.99 USD，评分为4.67。
+问：公开商品DP1045的核心卖点是什么？
+答：公开商品DP1045是House Showpiece Plant，核心信息包括The House Showpiece Plant is an artificial plant that brings a touch of nature t。
+
+<|EOS|>
+公开商品画像：DP1046
+来源：DummyJSON Products；原始ID=46。
+商品名称：Plant Pot。
+类目：home-decoration；品牌：无品牌；标签：home decor、plant accessories。
+价格：14.99 USD；折扣=6.84%；评分=3.01；库存=59。
+商品描述：The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.
+履约信息：质保=Lifetime warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1046属于什么类目？
+答：公开商品DP1046属于home-decoration类目。
+问：公开商品DP1046的价格和评分是多少？
+答：公开商品DP1046价格为14.99 USD，评分为3.01。
+问：公开商品DP1046的核心卖点是什么？
+答：公开商品DP1046是Plant Pot，核心信息包括The Plant Pot is a stylish container for your favorite plants. With a sleek desi。
+
+<|EOS|>
+公开商品画像：DP1047
+来源：DummyJSON Products；原始ID=47。
+商品名称：Table Lamp。
+类目：home-decoration；品牌：无品牌；标签：home decor、lighting。
+价格：49.99 USD；折扣=7.09%；评分=3.55；库存=9。
+商品描述：The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.
+履约信息：质保=3 months warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1047属于什么类目？
+答：公开商品DP1047属于home-decoration类目。
+问：公开商品DP1047的价格和评分是多少？
+答：公开商品DP1047价格为49.99 USD，评分为3.55。
+问：公开商品DP1047的核心卖点是什么？
+答：公开商品DP1047是Table Lamp，核心信息包括The Table Lamp is a functional and decorative lighting solution for your living 。
+
+<|EOS|>
+公开商品画像：DP1048
+来源：DummyJSON Products；原始ID=48。
+商品名称：Bamboo Spatula。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、utensils。
+价格：7.99 USD；折扣=2.84%；评分=3.27；库存=37。
+商品描述：The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.
+履约信息：质保=1 month warranty；配送=Ships overnight。
+问：公开商品DP1048属于什么类目？
+答：公开商品DP1048属于kitchen-accessories类目。
+问：公开商品DP1048的价格和评分是多少？
+答：公开商品DP1048价格为7.99 USD，评分为3.27。
+问：公开商品DP1048的核心卖点是什么？
+答：公开商品DP1048是Bamboo Spatula，核心信息包括The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Id。
+
+<|EOS|>
+公开商品画像：DP1049
+来源：DummyJSON Products；原始ID=49。
+商品名称：Black Aluminium Cup。
+类目：kitchen-accessories；品牌：无品牌；标签：drinkware、cups。
+价格：5.99 USD；折扣=15.65%；评分=4.46；库存=75。
+商品描述：The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.
+履约信息：质保=1 year warranty；配送=Ships overnight。
+问：公开商品DP1049属于什么类目？
+答：公开商品DP1049属于kitchen-accessories类目。
+问：公开商品DP1049的价格和评分是多少？
+答：公开商品DP1049价格为5.99 USD，评分为4.46。
+问：公开商品DP1049的核心卖点是什么？
+答：公开商品DP1049是Black Aluminium Cup，核心信息包括The Black Aluminium Cup is a stylish and durable cup suitable for both hot and c。
+
+<|EOS|>
+公开商品画像：DP1050
+来源：DummyJSON Products；原始ID=50。
+商品名称：Black Whisk。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、utensils。
+价格：9.99 USD；折扣=10.24%；评分=3.9；库存=73。
+商品描述：The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.
+履约信息：质保=3 months warranty；配送=Ships in 1 month。
+问：公开商品DP1050属于什么类目？
+答：公开商品DP1050属于kitchen-accessories类目。
+问：公开商品DP1050的价格和评分是多少？
+答：公开商品DP1050价格为9.99 USD，评分为3.9。
+问：公开商品DP1050的核心卖点是什么？
+答：公开商品DP1050是Black Whisk，核心信息包括The Black Whisk is a kitchen essential for whisking and beating ingredients. Its。
+
+<|EOS|>
+公开商品画像：DP1051
+来源：DummyJSON Products；原始ID=51。
+商品名称：Boxed Blender。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen appliances、blenders。
+价格：39.99 USD；折扣=7.26%；评分=4.56；库存=9。
+商品描述：The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.
+履约信息：质保=5 year warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1051属于什么类目？
+答：公开商品DP1051属于kitchen-accessories类目。
+问：公开商品DP1051的价格和评分是多少？
+答：公开商品DP1051价格为39.99 USD，评分为4.56。
+问：公开商品DP1051的核心卖点是什么？
+答：公开商品DP1051是Boxed Blender，核心信息包括The Boxed Blender is a powerful and compact blender perfect for smoothies, shake。
+
+<|EOS|>
+公开商品画像：DP1052
+来源：DummyJSON Products；原始ID=52。
+商品名称：Carbon Steel Wok。
+类目：kitchen-accessories；品牌：无品牌；标签：cookware、woks。
+价格：29.99 USD；折扣=6.53%；评分=4.05；库存=40。
+商品描述：The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.
+履约信息：质保=2 year warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1052属于什么类目？
+答：公开商品DP1052属于kitchen-accessories类目。
+问：公开商品DP1052的价格和评分是多少？
+答：公开商品DP1052价格为29.99 USD，评分为4.05。
+问：公开商品DP1052的核心卖点是什么？
+答：公开商品DP1052是Carbon Steel Wok，核心信息包括The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéi。
+
+<|EOS|>
+公开商品画像：DP1053
+来源：DummyJSON Products；原始ID=53。
+商品名称：Chopping Board。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、cutting boards。
+价格：12.99 USD；折扣=8.03%；评分=3.7；库存=14。
+商品描述：The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.
+履约信息：质保=3 months warranty；配送=Ships in 2 weeks。
+问：公开商品DP1053属于什么类目？
+答：公开商品DP1053属于kitchen-accessories类目。
+问：公开商品DP1053的价格和评分是多少？
+答：公开商品DP1053价格为12.99 USD，评分为3.7。
+问：公开商品DP1053的核心卖点是什么？
+答：公开商品DP1053是Chopping Board，核心信息包括The Chopping Board is an essential kitchen accessory for food preparation. Made 。
+
+<|EOS|>
+公开商品画像：DP1054
+来源：DummyJSON Products；原始ID=54。
+商品名称：Citrus Squeezer Yellow。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、juicers。
+价格：8.99 USD；折扣=12.1%；评分=4.63；库存=22。
+商品描述：The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.
+履约信息：质保=2 year warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1054属于什么类目？
+答：公开商品DP1054属于kitchen-accessories类目。
+问：公开商品DP1054的价格和评分是多少？
+答：公开商品DP1054价格为8.99 USD，评分为4.63。
+问：公开商品DP1054的核心卖点是什么？
+答：公开商品DP1054是Citrus Squeezer Yellow，核心信息包括The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus f。
+
+<|EOS|>
+公开商品画像：DP1055
+来源：DummyJSON Products；原始ID=55。
+商品名称：Egg Slicer。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、slicers。
+价格：6.99 USD；折扣=14.76%；评分=3.09；库存=40。
+商品描述：The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.
+履约信息：质保=1 week warranty；配送=Ships in 1 month。
+问：公开商品DP1055属于什么类目？
+答：公开商品DP1055属于kitchen-accessories类目。
+问：公开商品DP1055的价格和评分是多少？
+答：公开商品DP1055价格为6.99 USD，评分为3.09。
+问：公开商品DP1055的核心卖点是什么？
+答：公开商品DP1055是Egg Slicer，核心信息包括The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect。
+
+<|EOS|>
+公开商品画像：DP1056
+来源：DummyJSON Products；原始ID=56。
+商品名称：Electric Stove。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen appliances、cooktops。
+价格：49.99 USD；折扣=14.04%；评分=4.11；库存=21。
+商品描述：The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.
+履约信息：质保=2 year warranty；配送=Ships in 1 week。
+问：公开商品DP1056属于什么类目？
+答：公开商品DP1056属于kitchen-accessories类目。
+问：公开商品DP1056的价格和评分是多少？
+答：公开商品DP1056价格为49.99 USD，评分为4.11。
+问：公开商品DP1056的核心卖点是什么？
+答：公开商品DP1056是Electric Stove，核心信息包括The Electric Stove provides a portable and efficient cooking solution. Ideal for。
+
+<|EOS|>
+公开商品画像：DP1057
+来源：DummyJSON Products；原始ID=57。
+商品名称：Fine Mesh Strainer。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、strainers。
+价格：9.99 USD；折扣=3.5%；评分=3.04；库存=85。
+商品描述：The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.
+履约信息：质保=1 month warranty；配送=Ships overnight。
+问：公开商品DP1057属于什么类目？
+答：公开商品DP1057属于kitchen-accessories类目。
+问：公开商品DP1057的价格和评分是多少？
+答：公开商品DP1057价格为9.99 USD，评分为3.04。
+问：公开商品DP1057的核心卖点是什么？
+答：公开商品DP1057是Fine Mesh Strainer，核心信息包括The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry。
+
+<|EOS|>
+公开商品画像：DP1058
+来源：DummyJSON Products；原始ID=58。
+商品名称：Fork。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、utensils。
+价格：3.99 USD；折扣=8.07%；评分=3.11；库存=7。
+商品描述：The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.
+履约信息：质保=No warranty；配送=Ships in 1 month。
+问：公开商品DP1058属于什么类目？
+答：公开商品DP1058属于kitchen-accessories类目。
+问：公开商品DP1058的价格和评分是多少？
+答：公开商品DP1058价格为3.99 USD，评分为3.11。
+问：公开商品DP1058的核心卖点是什么？
+答：公开商品DP1058是Fork，核心信息包括The Fork is a classic utensil for various dining and serving purposes. Its durab。
+
+<|EOS|>
+公开商品画像：DP1059
+来源：DummyJSON Products；原始ID=59。
+商品名称：Glass。
+类目：kitchen-accessories；品牌：无品牌；标签：drinkware、glasses。
+价格：4.99 USD；折扣=7.92%；评分=4.02；库存=46。
+商品描述：The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.
+履约信息：质保=3 year warranty；配送=Ships overnight。
+问：公开商品DP1059属于什么类目？
+答：公开商品DP1059属于kitchen-accessories类目。
+问：公开商品DP1059的价格和评分是多少？
+答：公开商品DP1059价格为4.99 USD，评分为4.02。
+问：公开商品DP1059的核心卖点是什么？
+答：公开商品DP1059是Glass，核心信息包括The Glass is a versatile and elegant drinking vessel suitable for a variety of b。
+
+<|EOS|>
+公开商品画像：DP1060
+来源：DummyJSON Products；原始ID=60。
+商品名称：Grater Black。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、graters。
+价格：10.99 USD；折扣=3.56%；评分=3.21；库存=84。
+商品描述：The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.
+履约信息：质保=1 month warranty；配送=Ships in 1 week。
+问：公开商品DP1060属于什么类目？
+答：公开商品DP1060属于kitchen-accessories类目。
+问：公开商品DP1060的价格和评分是多少？
+答：公开商品DP1060价格为10.99 USD，评分为3.21。
+问：公开商品DP1060的核心卖点是什么？
+答：公开商品DP1060是Grater Black，核心信息包括The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and 。
+
+<|EOS|>
+公开商品画像：DP1061
+来源：DummyJSON Products；原始ID=61。
+商品名称：Hand Blender。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen appliances、blenders。
+价格：34.99 USD；折扣=17.02%；评分=3.86；库存=84。
+商品描述：The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.
+履约信息：质保=1 year warranty；配送=Ships in 1 week。
+问：公开商品DP1061属于什么类目？
+答：公开商品DP1061属于kitchen-accessories类目。
+问：公开商品DP1061的价格和评分是多少？
+答：公开商品DP1061价格为34.99 USD，评分为3.86。
+问：公开商品DP1061的核心卖点是什么？
+答：公开商品DP1061是Hand Blender，核心信息包括The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mi。
+
+<|EOS|>
+公开商品画像：DP1062
+来源：DummyJSON Products；原始ID=62。
+商品名称：Ice Cube Tray。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、ice cube trays。
+价格：5.99 USD；折扣=0.63%；评分=4.71；库存=13。
+商品描述：The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.
+履约信息：质保=1 month warranty；配送=Ships overnight。
+问：公开商品DP1062属于什么类目？
+答：公开商品DP1062属于kitchen-accessories类目。
+问：公开商品DP1062的价格和评分是多少？
+答：公开商品DP1062价格为5.99 USD，评分为4.71。
+问：公开商品DP1062的核心卖点是什么？
+答：公开商品DP1062是Ice Cube Tray，核心信息包括The Ice Cube Tray is a practical accessory for making ice cubes in various shape。
+
+<|EOS|>
+公开商品画像：DP1063
+来源：DummyJSON Products；原始ID=63。
+商品名称：Kitchen Sieve。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、strainers。
+价格：7.99 USD；折扣=18.91%；评分=3.09；库存=68。
+商品描述：The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.
+履约信息：质保=1 month warranty；配送=Ships overnight。
+问：公开商品DP1063属于什么类目？
+答：公开商品DP1063属于kitchen-accessories类目。
+问：公开商品DP1063的价格和评分是多少？
+答：公开商品DP1063价格为7.99 USD，评分为3.09。
+问：公开商品DP1063的核心卖点是什么？
+答：公开商品DP1063是Kitchen Sieve，核心信息包括The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingr。
+
+<|EOS|>
+公开商品画像：DP1064
+来源：DummyJSON Products；原始ID=64。
+商品名称：Knife。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、cutlery。
+价格：14.99 USD；折扣=18.86%；评分=3.26；库存=7。
+商品描述：The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.
+履约信息：质保=1 month warranty；配送=Ships in 1 week。
+问：公开商品DP1064属于什么类目？
+答：公开商品DP1064属于kitchen-accessories类目。
+问：公开商品DP1064的价格和评分是多少？
+答：公开商品DP1064价格为14.99 USD，评分为3.26。
+问：公开商品DP1064的核心卖点是什么？
+答：公开商品DP1064是Knife，核心信息包括The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sh。
+
+<|EOS|>
+公开商品画像：DP1065
+来源：DummyJSON Products；原始ID=65。
+商品名称：Lunch Box。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、storage。
+价格：12.99 USD；折扣=10.34%；评分=4.93；库存=94。
+商品描述：The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.
+履约信息：质保=5 year warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1065属于什么类目？
+答：公开商品DP1065属于kitchen-accessories类目。
+问：公开商品DP1065的价格和评分是多少？
+答：公开商品DP1065价格为12.99 USD，评分为4.93。
+问：公开商品DP1065的核心卖点是什么？
+答：公开商品DP1065是Lunch Box，核心信息包括The Lunch Box is a convenient and portable container for packing and carrying yo。
+
+<|EOS|>
+公开商品画像：DP1066
+来源：DummyJSON Products；原始ID=66。
+商品名称：Microwave Oven。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen appliances、microwaves。
+价格：89.99 USD；折扣=12.13%；评分=4.82；库存=59。
+商品描述：The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.
+履约信息：质保=1 year warranty；配送=Ships in 1 week。
+问：公开商品DP1066属于什么类目？
+答：公开商品DP1066属于kitchen-accessories类目。
+问：公开商品DP1066的价格和评分是多少？
+答：公开商品DP1066价格为89.99 USD，评分为4.82。
+问：公开商品DP1066的核心卖点是什么？
+答：公开商品DP1066是Microwave Oven，核心信息包括The Microwave Oven is a versatile kitchen appliance for quick and efficient cook。
+
+<|EOS|>
+公开商品画像：DP1067
+来源：DummyJSON Products；原始ID=67。
+商品名称：Mug Tree Stand。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、organization。
+价格：15.99 USD；折扣=9.25%；评分=2.64；库存=88。
+商品描述：The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.
+履约信息：质保=1 year warranty；配送=Ships in 1 month。
+问：公开商品DP1067属于什么类目？
+答：公开商品DP1067属于kitchen-accessories类目。
+问：公开商品DP1067的价格和评分是多少？
+答：公开商品DP1067价格为15.99 USD，评分为2.64。
+问：公开商品DP1067的核心卖点是什么？
+答：公开商品DP1067是Mug Tree Stand，核心信息包括The Mug Tree Stand is a stylish and space-saving solution for organizing your mu。
+
+<|EOS|>
+公开商品画像：DP1068
+来源：DummyJSON Products；原始ID=68。
+商品名称：Pan。
+类目：kitchen-accessories；品牌：无品牌；标签：cookware、pans。
+价格：24.99 USD；折扣=3%；评分=2.79；库存=90。
+商品描述：The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.
+履约信息：质保=1 year warranty；配送=Ships in 3-5 business days。
+问：公开商品DP1068属于什么类目？
+答：公开商品DP1068属于kitchen-accessories类目。
+问：公开商品DP1068的价格和评分是多少？
+答：公开商品DP1068价格为24.99 USD，评分为2.79。
+问：公开商品DP1068的核心卖点是什么？
+答：公开商品DP1068是Pan，核心信息包括The Pan is a versatile and essential cookware item for frying, sautéing, and coo。
+
+<|EOS|>
+公开商品画像：DP1069
+来源：DummyJSON Products；原始ID=69。
+商品名称：Plate。
+类目：kitchen-accessories；品牌：无品牌；标签：dinnerware、plates。
+价格：3.99 USD；折扣=7.31%；评分=3.65；库存=66。
+商品描述：The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.
+履约信息：质保=1 year warranty；配送=Ships in 1-2 business days。
+问：公开商品DP1069属于什么类目？
+答：公开商品DP1069属于kitchen-accessories类目。
+问：公开商品DP1069的价格和评分是多少？
+答：公开商品DP1069价格为3.99 USD，评分为3.65。
+问：公开商品DP1069的核心卖点是什么？
+答：公开商品DP1069是Plate，核心信息包括The Plate is a classic and essential dishware item for serving meals. Its durabl。
+
+<|EOS|>
+公开商品画像：DP1070
+来源：DummyJSON Products；原始ID=70。
+商品名称：Red Tongs。
+类目：kitchen-accessories；品牌：无品牌；标签：kitchen tools、tongs。
+价格：6.99 USD；折扣=14.52%；评分=4.42；库存=82。
+商品描述：The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.
+履约信息：质保=No warranty；配送=Ships in 1 week。
+问：公开商品DP1070属于什么类目？
+答：公开商品DP1070属于kitchen-accessories类目。
+问：公开商品DP1070的价格和评分是多少？
+答：公开商品DP1070价格为6.99 USD，评分为4.42。
+问：公开商品DP1070的核心卖点是什么？
+答：公开商品DP1070是Red Tongs，核心信息包括The Red Tongs are versatile kitchen tongs suitable for various cooking and servi。
+
+<|EOS|>
+公开商品画像：EP1001
+来源：Platzi Fake Store API；原始ID=257。
+商品名称：Classic Olive Chino Shorts。
+类目：Clothes；价格：84.00 USD。
+商品描述：Elevate your casual wardrobe with these classic olive chino shorts. Designed for comfort and versatility, they feature a smooth waistband, practical pockets, and a tailored fit that makes them perfect for both relaxed weekends and smart-casual occasions. The durable fabric ensures they hold up throughout your daily activities while maintaining a stylish look.
+问：公开商品EP1001是什么？
+答：公开商品EP1001是Classic Olive Chino Shorts，属于Clothes类目。
+问：公开商品EP1001适合什么推荐场景？
+答：公开商品EP1001适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1002
+来源：Platzi Fake Store API；原始ID=258。
+商品名称：Majestic Mountain Graphic T-Shirt。
+类目：Clothes；价格：44.00 USD。
+商品描述：Elevate your wardrobe with this stylish black t-shirt featuring a striking monochrome mountain range graphic. Perfect for those who love the outdoors or want to add a touch of nature-inspired design to their look, this tee is crafted from soft, breathable fabric ensuring all-day comfort. Ideal for casual outings or as a unique gift, this t-shirt is a versatile addition to any collection.
+问：公开商品EP1002是什么？
+答：公开商品EP1002是Majestic Mountain Graphic T-Shirt，属于Clothes类目。
+问：公开商品EP1002适合什么推荐场景？
+答：公开商品EP1002适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1003
+来源：Platzi Fake Store API；原始ID=259。
+商品名称：Classic White Tee - Timeless Style and Comfort。
+类目：Clothes；价格：73.00 USD。
+商品描述：Elevate your everyday wardrobe with our Classic White Tee. Crafted from premium soft cotton material, this versatile t-shirt combines comfort with durability, perfect for daily wear. Featuring a relaxed, unisex fit that flatters every body type, it's a staple piece for any casual ensemble. Easy to care for and machine washable, this white tee retains its shape and softness wash after wash. Pair it with your favorite jeans or layer it under a jacket for a smart look.
+问：公开商品EP1003是什么？
+答：公开商品EP1003是Classic White Tee - Timeless Style and Comfort，属于Clothes类目。
+问：公开商品EP1003适合什么推荐场景？
+答：公开商品EP1003适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1004
+来源：Platzi Fake Store API；原始ID=260。
+商品名称：Classic High-Waisted Athletic Shorts。
+类目：Clothes；价格：43.00 USD。
+商品描述：Stay comfortable and stylish with our Classic High-Waisted Athletic Shorts. Designed for optimal movement and versatility, these shorts are a must-have for your workout wardrobe. Featuring a figure-flattering high waist, breathable fabric, and a secure fit that ensures they stay in place during any activity, these shorts are perfect for the gym, running, or even just casual wear.
+问：公开商品EP1004是什么？
+答：公开商品EP1004是Classic High-Waisted Athletic Shorts，属于Clothes类目。
+问：公开商品EP1004适合什么推荐场景？
+答：公开商品EP1004适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1005
+来源：Platzi Fake Store API；原始ID=261。
+商品名称：Classic Red Pullover Hoodie。
+类目：Clothes；价格：10.00 USD。
+商品描述：Elevate your casual wardrobe with our Classic Red Pullover Hoodie. Crafted with a soft cotton blend for ultimate comfort, this vibrant red hoodie features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs for a snug fit. The timeless design ensures easy pairing with jeans or joggers for a relaxed yet stylish look, making it a versatile addition to your everyday attire.
+问：公开商品EP1005是什么？
+答：公开商品EP1005是Classic Red Pullover Hoodie，属于Clothes类目。
+问：公开商品EP1005适合什么推荐场景？
+答：公开商品EP1005适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1006
+来源：Platzi Fake Store API；原始ID=262。
+商品名称：Classic Black Baseball Cap。
+类目：Clothes；价格：58.00 USD。
+商品描述：Elevate your casual wear with this timeless black baseball cap. Made with high-quality, breathable fabric, it features an adjustable strap for the perfect fit. Whether you’re out for a jog or just running errands, this cap adds a touch of style to any outfit.
+问：公开商品EP1006是什么？
+答：公开商品EP1006是Classic Black Baseball Cap，属于Clothes类目。
+问：公开商品EP1006适合什么推荐场景？
+答：公开商品EP1006适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1007
+来源：Platzi Fake Store API；原始ID=263。
+商品名称：Classic Grey Hooded Sweatshirt。
+类目：Clothes；价格：90.00 USD。
+商品描述：Elevate your casual wear with our Classic Grey Hooded Sweatshirt. Made from a soft cotton blend, this hoodie features a front kangaroo pocket, an adjustable drawstring hood, and ribbed cuffs for a snug fit. Perfect for those chilly evenings or lazy weekends, it pairs effortlessly with your favorite jeans or joggers.
+问：公开商品EP1007是什么？
+答：公开商品EP1007是Classic Grey Hooded Sweatshirt，属于Clothes类目。
+问：公开商品EP1007适合什么推荐场景？
+答：公开商品EP1007适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1008
+来源：Platzi Fake Store API；原始ID=264。
+商品名称：Classic Red Baseball Cap。
+类目：Clothes；价格：35.00 USD。
+商品描述：Elevate your casual wardrobe with this timeless red baseball cap. Crafted from durable fabric, it features a comfortable fit with an adjustable strap at the back, ensuring one size fits all. Perfect for sunny days or adding a sporty touch to your outfit.
+问：公开商品EP1008是什么？
+答：公开商品EP1008是Classic Red Baseball Cap，属于Clothes类目。
+问：公开商品EP1008适合什么推荐场景？
+答：公开商品EP1008适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1009
+来源：Platzi Fake Store API；原始ID=265。
+商品名称：Classic Heather Gray Hoodie。
+类目：Clothes；价格：69.00 USD。
+商品描述：Stay cozy and stylish with our Classic Heather Gray Hoodie. Crafted from soft, durable fabric, it features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs. Perfect for a casual day out or a relaxing evening in, this hoodie is a versatile addition to any wardrobe.
+问：公开商品EP1009是什么？
+答：公开商品EP1009是Classic Heather Gray Hoodie，属于Clothes类目。
+问：公开商品EP1009适合什么推荐场景？
+答：公开商品EP1009适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1010
+来源：Platzi Fake Store API；原始ID=266。
+商品名称：Classic White Crew Neck T-Shirt。
+类目：Clothes；价格：39.00 USD。
+商品描述：Elevate your basics with this versatile white crew neck tee. Made from a soft, breathable cotton blend, it offers both comfort and durability. Its sleek, timeless design ensures it pairs well with virtually any outfit. Ideal for layering or wearing on its own, this t-shirt is a must-have staple for every wardrobe.
+问：公开商品EP1010是什么？
+答：公开商品EP1010是Classic White Crew Neck T-Shirt，属于Clothes类目。
+问：公开商品EP1010适合什么推荐场景？
+答：公开商品EP1010适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1011
+来源：Platzi Fake Store API；原始ID=267。
+商品名称：Classic Black Hooded Sweatshirt。
+类目：Clothes；价格：79.00 USD。
+商品描述：Elevate your casual wardrobe with our Classic Black Hooded Sweatshirt. Made from high-quality, soft fabric that ensures comfort and durability, this hoodie features a spacious kangaroo pocket and an adjustable drawstring hood. Its versatile design makes it perfect for a relaxed day at home or a casual outing.
+问：公开商品EP1011是什么？
+答：公开商品EP1011是Classic Black Hooded Sweatshirt，属于Clothes类目。
+问：公开商品EP1011适合什么推荐场景？
+答：公开商品EP1011适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1012
+来源：Platzi Fake Store API；原始ID=268。
+商品名称：Classic Red Jogger Sweatpants。
+类目：Clothes；价格：98.00 USD。
+商品描述：Experience ultimate comfort with our red jogger sweatpants, perfect for both workout sessions and lounging around the house. Made with soft, durable fabric, these joggers feature a snug waistband, adjustable drawstring, and practical side pockets for functionality. Their tapered design and elastic cuffs offer a modern fit that keeps you looking stylish on the go.
+问：公开商品EP1012是什么？
+答：公开商品EP1012是Classic Red Jogger Sweatpants，属于Clothes类目。
+问：公开商品EP1012适合什么推荐场景？
+答：公开商品EP1012适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1013
+来源：Platzi Fake Store API；原始ID=269。
+商品名称：Classic Comfort Fit Joggers。
+类目：Clothes；价格：25.00 USD。
+商品描述：Discover the perfect blend of style and comfort with our Classic Comfort Fit Joggers. These versatile black joggers feature a soft elastic waistband with an adjustable drawstring, two side pockets, and ribbed ankle cuffs for a secure fit. Made from a lightweight and durable fabric, they are ideal for both active days and relaxed lounging.
+问：公开商品EP1013是什么？
+答：公开商品EP1013是Classic Comfort Fit Joggers，属于Clothes类目。
+问：公开商品EP1013适合什么推荐场景？
+答：公开商品EP1013适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1014
+来源：Platzi Fake Store API；原始ID=270。
+商品名称：Sleek Mirror Finish Phone Case。
+类目：Electronics；价格：27.00 USD。
+商品描述：Enhance your smartphone's look with this ultra-sleek mirror finish phone case. Designed to offer style with protection, the case features a reflective surface that adds a touch of elegance while keeping your device safe from scratches and impacts. Perfect for those who love a minimalist and modern aesthetic.
+问：公开商品EP1014是什么？
+答：公开商品EP1014是Sleek Mirror Finish Phone Case，属于Electronics类目。
+问：公开商品EP1014适合什么推荐场景？
+答：公开商品EP1014适合对Electronics类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1015
+来源：Platzi Fake Store API；原始ID=271。
+商品名称：Sleek White & Orange Wireless Gaming Controller。
+类目：Electronics；价格：69.00 USD。
+商品描述：Elevate your gaming experience with this state-of-the-art wireless controller, featuring a crisp white base with vibrant orange accents. Designed for precision play, the ergonomic shape and responsive buttons provide maximum comfort and control for endless hours of gameplay. Compatible with multiple gaming platforms, this controller is a must-have for any serious gamer looking to enhance their setup.
+问：公开商品EP1015是什么？
+答：公开商品EP1015是Sleek White & Orange Wireless Gaming Controller，属于Electronics类目。
+问：公开商品EP1015适合什么推荐场景？
+答：公开商品EP1015适合对Electronics类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1016
+来源：Platzi Fake Store API；原始ID=272。
+商品名称：Classic Black T-Shirt。
+类目：Clothes；价格：35.00 USD。
+商品描述：Elevate your everyday style with our Classic Black T-Shirt. This staple piece is crafted from soft, breathable cotton for all-day comfort. Its versatile design features a classic crew neck and short sleeves, making it perfect for layering or wearing on its own. Durable and easy to care for, it's sure to become a favorite in your wardrobe.
+问：公开商品EP1016是什么？
+答：公开商品EP1016是Classic Black T-Shirt，属于Clothes类目。
+问：公开商品EP1016适合什么推荐场景？
+答：公开商品EP1016适合对Clothes类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1017
+来源：Platzi Fake Store API；原始ID=273。
+商品名称：Sleek Comfort-Fit Over-Ear Headphones。
+类目：Electronics；价格：28.00 USD。
+商品描述：Experience superior sound quality with our Sleek Comfort-Fit Over-Ear Headphones, designed for prolonged use with cushioned ear cups and an adjustable, padded headband. Ideal for immersive listening, whether you're at home, in the office, or on the move. Their durable construction and timeless design provide both aesthetically pleasing looks and long-lasting performance.
+问：公开商品EP1017是什么？
+答：公开商品EP1017是Sleek Comfort-Fit Over-Ear Headphones，属于Electronics类目。
+问：公开商品EP1017适合什么推荐场景？
+答：公开商品EP1017适合对Electronics类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1018
+来源：Platzi Fake Store API；原始ID=274。
+商品名称：Sleek Modern Laptop with Ambient Lighting。
+类目：Electronics；价格：43.00 USD。
+商品描述：Experience next-level computing with our ultra-slim laptop, featuring a stunning display illuminated by ambient lighting. This high-performance machine is perfect for both work and play, delivering powerful processing in a sleek, portable design. The vibrant colors add a touch of personality to your tech collection, making it as stylish as it is functional.
+问：公开商品EP1018是什么？
+答：公开商品EP1018是Sleek Modern Laptop with Ambient Lighting，属于Electronics类目。
+问：公开商品EP1018适合什么推荐场景？
+答：公开商品EP1018适合对Electronics类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1019
+来源：Platzi Fake Store API；原始ID=275。
+商品名称：Sleek Wireless Headphone & Inked Earbud Set。
+类目：Electronics；价格：44.00 USD。
+商品描述：Experience the fusion of style and sound with this sophisticated audio set featuring a pair of sleek, white wireless headphones offering crystal-clear sound quality and over-ear comfort. The set also includes a set of durable earbuds, perfect for an on-the-go lifestyle. Elevate your music enjoyment with this versatile duo, designed to cater to all your listening needs.
+问：公开商品EP1019是什么？
+答：公开商品EP1019是Sleek Wireless Headphone & Inked Earbud Set，属于Electronics类目。
+问：公开商品EP1019适合什么推荐场景？
+答：公开商品EP1019适合对Electronics类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：EP1020
+来源：Platzi Fake Store API；原始ID=276。
+商品名称：Efficient 2-Slice Toaster。
+类目：Electronics；价格：48.00 USD。
+商品描述：Enhance your morning routine with our sleek 2-slice toaster, featuring adjustable browning controls and a removable crumb tray for easy cleaning. This compact and stylish appliance is perfect for any kitchen, ensuring your toast is always golden brown and delicious.
+问：公开商品EP1020是什么？
+答：公开商品EP1020是Efficient 2-Slice Toaster，属于Electronics类目。
+问：公开商品EP1020适合什么推荐场景？
+答：公开商品EP1020适合对Electronics类目感兴趣、关注商品描述中相关功能的用户。
+
+<|EOS|>
+公开商品画像：FS1001
+来源：Fake Store API Products；原始ID=1。
+商品名称：Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops。
+类目：men's clothing；价格：109.95 USD；评分=3.9；评价数=120。
+商品描述：Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday
+问：FakeStore商品FS1001的类目和价格是什么？
+答：FakeStore商品FS1001属于men's clothing，价格为109.95 USD。
+问：FakeStore商品FS1001的评价表现如何？
+答：FakeStore商品FS1001评分为3.9，评价数为120。
+
+<|EOS|>
+公开商品画像：FS1002
+来源：Fake Store API Products；原始ID=2。
+商品名称：Mens Casual Premium Slim Fit T-Shirts。
+类目：men's clothing；价格：22.30 USD；评分=4.1；评价数=259。
+商品描述：Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.
+问：FakeStore商品FS1002的类目和价格是什么？
+答：FakeStore商品FS1002属于men's clothing，价格为22.30 USD。
+问：FakeStore商品FS1002的评价表现如何？
+答：FakeStore商品FS1002评分为4.1，评价数为259。
+
+<|EOS|>
+公开商品画像：FS1003
+来源：Fake Store API Products；原始ID=3。
+商品名称：Mens Cotton Jacket。
+类目：men's clothing；价格：55.99 USD；评分=4.7；评价数=500。
+商品描述：great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.
+问：FakeStore商品FS1003的类目和价格是什么？
+答：FakeStore商品FS1003属于men's clothing，价格为55.99 USD。
+问：FakeStore商品FS1003的评价表现如何？
+答：FakeStore商品FS1003评分为4.7，评价数为500。
+
+<|EOS|>
+公开商品画像：FS1004
+来源：Fake Store API Products；原始ID=4。
+商品名称：Mens Casual Slim Fit。
+类目：men's clothing；价格：15.99 USD；评分=2.1；评价数=430。
+商品描述：The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.
+问：FakeStore商品FS1004的类目和价格是什么？
+答：FakeStore商品FS1004属于men's clothing，价格为15.99 USD。
+问：FakeStore商品FS1004的评价表现如何？
+答：FakeStore商品FS1004评分为2.1，评价数为430。
+
+<|EOS|>
+公开商品画像：FS1005
+来源：Fake Store API Products；原始ID=5。
+商品名称：John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet。
+类目：jewelery；价格：695.00 USD；评分=4.6；评价数=400。
+商品描述：From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.
+问：FakeStore商品FS1005的类目和价格是什么？
+答：FakeStore商品FS1005属于jewelery，价格为695.00 USD。
+问：FakeStore商品FS1005的评价表现如何？
+答：FakeStore商品FS1005评分为4.6，评价数为400。
+
+<|EOS|>
+公开商品画像：FS1006
+来源：Fake Store API Products；原始ID=6。
+商品名称：Solid Gold Petite Micropave。
+类目：jewelery；价格：168.00 USD；评分=3.9；评价数=70。
+商品描述：Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.
+问：FakeStore商品FS1006的类目和价格是什么？
+答：FakeStore商品FS1006属于jewelery，价格为168.00 USD。
+问：FakeStore商品FS1006的评价表现如何？
+答：FakeStore商品FS1006评分为3.9，评价数为70。
+
+<|EOS|>
+公开商品画像：FS1007
+来源：Fake Store API Products；原始ID=7。
+商品名称：White Gold Plated Princess。
+类目：jewelery；价格：9.99 USD；评分=3；评价数=400。
+商品描述：Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...
+问：FakeStore商品FS1007的类目和价格是什么？
+答：FakeStore商品FS1007属于jewelery，价格为9.99 USD。
+问：FakeStore商品FS1007的评价表现如何？
+答：FakeStore商品FS1007评分为3，评价数为400。
+
+<|EOS|>
+公开商品画像：FS1008
+来源：Fake Store API Products；原始ID=8。
+商品名称：Pierced Owl Rose Gold Plated Stainless Steel Double。
+类目：jewelery；价格：10.99 USD；评分=1.9；评价数=100。
+商品描述：Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel
+问：FakeStore商品FS1008的类目和价格是什么？
+答：FakeStore商品FS1008属于jewelery，价格为10.99 USD。
+问：FakeStore商品FS1008的评价表现如何？
+答：FakeStore商品FS1008评分为1.9，评价数为100。
+
+<|EOS|>
+公开商品画像：FS1009
+来源：Fake Store API Products；原始ID=9。
+商品名称：WD 2TB Elements Portable External Hard Drive - USB 3.0。
+类目：electronics；价格：64.00 USD；评分=3.3；评价数=203。
+商品描述：USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system
+问：FakeStore商品FS1009的类目和价格是什么？
+答：FakeStore商品FS1009属于electronics，价格为64.00 USD。
+问：FakeStore商品FS1009的评价表现如何？
+答：FakeStore商品FS1009评分为3.3，评价数为203。
+
+<|EOS|>
+公开商品画像：FS1010
+来源：Fake Store API Products；原始ID=10。
+商品名称：SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s。
+类目：electronics；价格：109.00 USD；评分=2.9；评价数=470。
+商品描述：Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)
+问：FakeStore商品FS1010的类目和价格是什么？
+答：FakeStore商品FS1010属于electronics，价格为109.00 USD。
+问：FakeStore商品FS1010的评价表现如何？
+答：FakeStore商品FS1010评分为2.9，评价数为470。
+
+<|EOS|>
+公开商品画像：FS1011
+来源：Fake Store API Products；原始ID=11。
+商品名称：Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5。
+类目：electronics；价格：109.00 USD；评分=4.8；评价数=319。
+商品描述：3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking & Correction) to provide the optimized performance and enhanced reliability.
+问：FakeStore商品FS1011的类目和价格是什么？
+答：FakeStore商品FS1011属于electronics，价格为109.00 USD。
+问：FakeStore商品FS1011的评价表现如何？
+答：FakeStore商品FS1011评分为4.8，评价数为319。
+
+<|EOS|>
+公开商品画像：FS1012
+来源：Fake Store API Products；原始ID=12。
+商品名称：WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive。
+类目：electronics；价格：114.00 USD；评分=4.8；评价数=400。
+商品描述：Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty
+问：FakeStore商品FS1012的类目和价格是什么？
+答：FakeStore商品FS1012属于electronics，价格为114.00 USD。
+问：FakeStore商品FS1012的评价表现如何？
+答：FakeStore商品FS1012评分为4.8，评价数为400。
+
+<|EOS|>
+公开商品画像：FS1013
+来源：Fake Store API Products；原始ID=13。
+商品名称：Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin。
+类目：electronics；价格：599.00 USD；评分=2.9；评价数=250。
+商品描述：21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz
+问：FakeStore商品FS1013的类目和价格是什么？
+答：FakeStore商品FS1013属于electronics，价格为599.00 USD。
+问：FakeStore商品FS1013的评价表现如何？
+答：FakeStore商品FS1013评分为2.9，评价数为250。
+
+<|EOS|>
+公开商品画像：FS1014
+来源：Fake Store API Products；原始ID=14。
+商品名称：Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED。
+类目：electronics；价格：999.99 USD；评分=2.2；评价数=140。
+商品描述：49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag
+问：FakeStore商品FS1014的类目和价格是什么？
+答：FakeStore商品FS1014属于electronics，价格为999.99 USD。
+问：FakeStore商品FS1014的评价表现如何？
+答：FakeStore商品FS1014评分为2.2，评价数为140。
+
+<|EOS|>
+公开商品画像：FS1015
+来源：Fake Store API Products；原始ID=15。
+商品名称：BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats。
+类目：women's clothing；价格：56.99 USD；评分=2.6；评价数=235。
+商品描述：Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates
+问：FakeStore商品FS1015的类目和价格是什么？
+答：FakeStore商品FS1015属于women's clothing，价格为56.99 USD。
+问：FakeStore商品FS1015的评价表现如何？
+答：FakeStore商品FS1015评分为2.6，评价数为235。

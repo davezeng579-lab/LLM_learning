@@ -10,9 +10,11 @@ else
   PYTHON="python3"
 fi
 
-mkdir -p logs checkpoints
+RUN_DATE="$(date +%Y-%m-%d)"
 RUN_TS="$(date +%Y%m%d_%H%M)"
-LOG_FILE="logs/train_v3_${RUN_TS}.log"
+LOG_DIR="logs/${RUN_DATE}"
+LOG_FILE="${LOG_DIR}/train_v3_${RUN_TS}.log"
+mkdir -p "$LOG_DIR" checkpoints
 echo "training log: ${LOG_FILE}"
 
 now_human() { date "+%Y-%m-%d %H:%M:%S"; }
@@ -36,6 +38,8 @@ LOCAL_FILES=(
   data/train_data/ecommerce_profiles.txt
   data/train_data/ecommerce_intent_qa.txt
   data/train_data/ecommerce_user_intent_bindings.txt
+  data/train_data/ecommerce_real_session_targeted_qa.txt
+  data/train_data/ecommerce_paraphrase_targeted_qa.txt
   data/train_data/ecommerce_product_profiles.txt
   data/train_data/ecommerce_product_attribute_qa.txt
 )
@@ -68,6 +72,14 @@ SCHEDULE_FLAGS="--lr 0.003 --lr-schedule warmup_cosine --min-lr 0.0003"
 
 {
   RUN_START="$(now_epoch)"
+  echo "=== log metadata ==="
+  echo "agent: ${AGENT_NAME:-Codex}"
+  echo "task_summary: NumPy v3 warmup+cosine 两阶段训练与基础生成评估"
+  echo "started_at: $(now_human) $(date '+%z')"
+  echo "script: run_demo_v3.sh"
+  echo "run_log: ${LOG_FILE}"
+  echo
+
   log_time_start "full_run_v3" "$RUN_START"
 
   echo "=== stage 1: product catalog pretraining (v3) ==="

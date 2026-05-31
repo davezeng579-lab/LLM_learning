@@ -1,0 +1,173 @@
+=== log metadata ===
+agent: Codex
+task_summary: plain generate vs retrieval-context generate on public ecommerce holdout
+model: checkpoints/mini_transformer_torch_v16_scale.pt
+test_file: data/test_data/public_ecommerce_api_curated_qa.txt
+cases: 64
+
+[#01] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2001来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2001适合推荐给通勤穿搭用户、关注舒适评价的用户，以及近期搜索春夏通勤鞋的用户U1001。
+[#02] plain=PASS context=PASS extractive=FAIL | 公开商品DP2001的价格和评分是多少？
+[#03] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2002来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#04] plain=PASS context=PASS extractive=FAIL | 公开商品DP2002的价格和评分是多少？
+[#05] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2003来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2003不适合什么用户？
+答：商品P2003不太适合极低预算用户，也不适合要求绝对静音的办公环境。
+[#06] plain=PASS context=PASS extractive=FAIL | 公开商品DP2003的价格和评分是多少？
+[#07] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2004来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2004属于成交意图强的真实会话。
+[#08] plain=PASS context=PASS extractive=FAIL | 公开商品DP2004的价格和评分是多少？
+[#09] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2005来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2005可以和学习文具、平价彩妆小样、零食饮料和收纳袋搭配推荐。
+[#10] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2005的价格和评分是多少？
+      ctx got: 格敏感度=中等。
+兴趣标签：家用电器、健康食品、户外运动、茶具。
+长期偏好：关注质量、保修、能耗和真实买家评价。
+近期意图：更换空气炸锅，比较容量、功率和清洗便利性。
+推荐理由：近期访问厨房小
+[#11] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2006来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+[#12] plain=PASS context=PASS extractive=FAIL | 公开商品DP2006的价格和评分是多少？
+[#13] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2007来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2007属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#14] plain=PASS context=PASS extractive=FAIL | 公开商品DP2007的价格和评分是多少？
+[#15] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2008来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2008属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#16] plain=PASS context=PASS extractive=FAIL | 公开商品DP2008的价格和评分是多少？
+[#17] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2009来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2004属于成交意图强的真实会话。
+[#18] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2009的价格和评分是多少？
+      ctx got: ，适配距离=5-21公里。
+功能卖点：缓震、回弹、透气、长距离训练稳定。
+适配人群：跑步训练用户、半程马拉松备赛用户、关注专业评测的用户。
+适配场景：日常慢跑、半马训练、健身房跑步机。
+不适合
+[#19] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2010来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#20] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2010的价格和评分是多少？
+      ctx got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#21] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2011来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2001属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#22] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2011的价格和评分是多少？
+      ctx got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#23] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2012来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景。
+[#24] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2012的价格和评分是多少？
+      ctx got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#25] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2013来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2003不适合要求绝对静音的办公环境。
+[#26] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2013的价格和评分是多少？
+      ctx got: 商品P2001，核心属性是什么？
+答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#27] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2014来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2004属于低价高复购配件，适合养猫用户长期购买。
+[#28] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2014的价格和评分是多少？
+      ctx got: 商品P2004可以一起推荐吗？
+答：可以。商品P2009是主动降噪无线耳机，商品P2004是商务登机箱，二者都服务商务差旅场景，适合用户U1004。
+[#29] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2015来自 DummyJSON，它属于什么类目？
+      ctx got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#30] plain=FAIL context=FAIL extractive=FAIL | 公开商品DP2015的价格和评分是多少？
+      ctx got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#31] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2001属于什么类目？
+      ctx got: 商品P2001属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#32] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2002属于什么类目？
+      ctx got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#33] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2003属于什么类目？
+      ctx got: 商品P2003不太适合极低预算用户，也不适合要求绝对静音的办公环境。
+[#34] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2004属于什么类目？
+      ctx got: 商品P2004属于成交意图强的真实会话。
+[#35] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2005属于什么类目？
+      ctx got: 商品P2005可以和学习文具、平价彩妆小样、零食饮料和收纳袋搭配推荐。
+[#36] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2006属于什么类目？
+      ctx got: 商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+[#37] plain=FAIL context=FAIL extractive=FAIL | Platzi公开商品EP2007属于什么类目？
+      ctx got: 商品P2007属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[#38] plain=PASS context=PASS extractive=FAIL | FakeStore商品FS2001属于什么类目？
+[#39] plain=PASS context=PASS extractive=FAIL | FakeStore商品FS2002属于什么类目？
+[#40] plain=PASS context=PASS extractive=FAIL | FakeStore商品FS2003属于什么类目？
+[#41] plain=PASS context=PASS extractive=FAIL | FakeStore商品FS2004属于什么类目？
+[#42] plain=PASS context=PASS extractive=FAIL | FakeStore商品FS2005属于什么类目？
+[#43] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2001的商品种类和总件数是多少？
+      ctx got: 低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#44] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2001适合什么运营动作？
+      ctx got: 真实会话R5001适合的运营动作是成交意图强，已经完成购买或接近购买。
+[#45] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2002的商品种类和总件数是多少？
+      ctx got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+商品画像：P2004
+商品名称：
+[#46] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2002适合什么运营动作？
+      ctx got: 真实会话R5002适合的运营动作是成交意图强，已经完成购买或接近购买。
+[#47] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2003的商品种类和总件数是多少？
+      ctx got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+商品画像：P2004
+商品名称：
+[#48] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2003适合什么运营动作？
+      ctx got: 真实会话R5003适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+[#49] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2004的商品种类和总件数是多少？
+      ctx got: 游戏外设用户、关注舒适评价的用户，以及近期搜索春夏通勤鞋的用户U1004。
+[#50] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2004适合什么运营动作？
+      ctx got: 商品P2004适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+[#51] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2005的商品种类和总件数是多少？
+      ctx got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+商品画像：P2004
+商品名称：
+[#52] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2005适合什么运营动作？
+      ctx got: 真实会话R5005适合的运营动作是成交意图强，已经完成购买或接近购买。
+[#53] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2006的商品种类和总件数是多少？
+      ctx got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+商品画像：P2004
+商品名称：
+[#54] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2006适合什么运营动作？
+      ctx got: 真实会话R5006适合的运营动作是比较意图强，但暂未成交，适合优惠券或商品对比提醒。
+[#55] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2007的商品种类和总件数是多少？
+      ctx got: 游戏、编程、办公、多设备桌面。
+不适合场景和推荐理由：周期性购买宠物消耗品，最近对自动饮水机配件停留时间增加。
+
+用户画像：U1008
+基础属性：城市=西安，年龄段=32-38，会员等级=金卡
+[#56] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2007适合什么运营动作？
+      ctx got: 商品P2007适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+[#57] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2008的商品种类和总件数是多少？
+      ctx got: 低延迟鼠标是电竞桌面清单，点击了新品预约。
+
+用户画像：U1008
+基础属性：城市=西安，年龄段=32-38，会员等级=金卡，价格敏感度=中高。
+兴趣标签：运动鞋服、营养补剂、跑步装备、智能手
+[#58] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2008适合什么运营动作？
+      ctx got: 真实会话R5008适合的运营动作是成交意图强，已经完成购买或接近购买。
+[#59] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2009的商品种类和总件数是多少？
+      ctx got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+商品画像：P2004
+商品名称：
+[#60] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2009适合什么运营动作？
+      ctx got: 真实会话R5009适合的运营动作是成交意图强，已经完成购买或接近购买。
+[#61] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2010的商品种类和总件数是多少？
+      ctx got: 低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[#62] plain=FAIL context=FAIL extractive=FAIL | DummyJSON购物车DC2010适合什么运营动作？
+      ctx got: 真实会话R5010适合的运营动作是成交意图强，已经完成购买或接近购买。
+[#63] plain=FAIL context=FAIL extractive=FAIL | FakeStore购物车FC2001总件数是多少？
+      ctx got: 电商品画像是对用户基础属性、兴趣标签、价格敏感度、长期偏好和近期意图的结构化描述。
+[#64] plain=FAIL context=FAIL extractive=FAIL | FakeStore购物车FC2002总件数是多少？
+      ctx got: 电商用户画像是对用户基础属性、兴趣标签、价格敏感度、长期偏好和近期意图的结构化描述。
+
+=== summary ===
+plain_generate: 12/64
+context_generate: 12/64
+extractive_context: 0/64
+timing: total_sec=277.0

@@ -130,6 +130,9 @@
   - 理解：小模型会模仿训练语料的文本分布；换语料就是换它最容易生成的场景模式
   - 本次实验：从水滸傳/泛 QA 切换为合成电商用户画像、商品画像、行为序列和意图问答
   - 关键规范：源语料可追踪，`all_train.txt` 只作为生成合并文件并保持 Git 忽略
+  - 最新补强：`ecommerce_real_session_targeted_qa.txt` 扩展到 R5032，覆盖成交状态、运营动作、判断依据、规则问法和 R500x/U100x 防混淆；测试侧新增 `real_session_r500x_curated_qa.txt`
+  - 复训结果：Torch Char v15 将 40 条扩展评估从未重训 16/40 提升到 40/40；下一批短板是 U200x/U300x/P400x 和自由改写问法
+  - 公开语料：新增 DummyJSON/FakeStore/Platzi 商品与购物车公开 API 语料，训练侧 145 块、测试侧 39 块；尚未基于这批数据重训
   - 📎 语料：[`data/train_data/`](../data/train_data/)；脚本：[`run_demo.sh`](../run_demo.sh)
 
 - [x] **4.4 Tokenizer (`CharTokenizer`)**
@@ -149,6 +152,13 @@
   - 关键："loss 越小 grad_norm 反而越大" — 因为参数在长大（σ 从 0.02→0.5），激活值变大，梯度自然变大；dlogits 的缩小（~20x）远不如参数³的增长（~4000x）
   - 📎 代码：[L399-L405](../code/src/mini_transformer_lm.py#L399-L405) + 调用点 [L475](../code/src/mini_transformer_lm.py#L475)
   - 🧪 Demo：[`demo_grad_clip.py`](../code/test/demo_grad_clip.py) — 手算裁剪过程 + 解析 loss↓&grad↑ 悖论 + 模拟有无裁剪的全流程
+
+- [x] **4.10 Warmup + Cosine Decay**
+  - 理解：warmup 先用小学习率让深层模型稳定起步，cosine decay 后半段逐渐减小步长做细致收敛
+  - 关键：v3 在 v2 架构不变的前提下，把 stage2 loss 从 0.1257 降到 0.0827，batch eval 从 5/8 提升到 6/8
+  - 📎 代码：[`learning_rate_at_step`](../code/src/mini_transformer_v2.py)；脚本：[`run_demo_v3.sh`](../run_demo_v3.sh)
+  - 🧪 Demo：[`demo_lr_schedule.py`](../code/test/demo_lr_schedule.py) — 手算 warmup/cosine 关键点 + 三种调度策略对比
+  - 🧪 记录：[`EXPERIMENTS.md`](EXPERIMENTS.md) — v12/v3
 
 ---
 
@@ -186,9 +196,31 @@
   - 关键：没有 LayerNorm 的深层网络，信号/梯度在层间指数膨胀/消失；Pre-LN + 残差让任意深度都稳定
   - 🧪 Demo：[`demo_layernorm_deep.py`](../code/test/demo_layernorm_deep.py)
   - 🔥 已实现：[`mini_transformer_v2.py`](../code/src/mini_transformer_v2.py) — 3层Transformer, stage2 loss=0.1257, eval 5/8
-- [ ] **6.4 BPE Tokenizer** — 子词分词，接近真实 LLM
-- [ ] **6.5 PyTorch 重写** — `loss.backward()` 自动求导
-- [ ] **6.6 训练一个稍大的模型** — 增大 embed_dim / 层数 / 数据
+- [x] **6.4 BPE Tokenizer** — 子词分词，接近真实 LLM
+  - 理解：BPE 能把常见片段合并成子词，降低序列长度，提高同样 block_size 下的有效上下文
+  - 关键：当前纯 Python BPE 在小中文训练样本上合并规则不足，v13 loss 很低但生成乱码，基础 eval 仅 1/8
+  - 🧪 Demo：[`demo_bpe_tokenizer.py`](../code/test/demo_bpe_tokenizer.py)
+  - 结论：BPE 概念已验证；当前项目默认继续用 CharTokenizer，后续如继续 BPE 应改用更成熟的 tokenizer 实现
+- [x] **6.5 PyTorch 重写** — `loss.backward()` 自动求导
+  - 理解：保留 v2/v3 的 3层、4头、Pre-LN、GELU 结构，用 PyTorch autograd 替代手写反向传播
+  - 关键：v14 PyTorch + CharTokenizer 在约 11 分钟完成两阶段训练，基础 eval 6/8，速度约为 NumPy v3 的 5 倍
+  - 📎 代码：[`mini_transformer_torch.py`](../code/src/mini_transformer_torch.py)；脚本：[`run_demo_torch.sh`](../run_demo_torch.sh)
+- [x] **6.6 预训练→微调→对齐 三阶段训练**
+  - 理解：预训练学通用表示，微调学特定能力，对齐（RLHF/DPO）学人类偏好
+  - 关键：0.9M 参数模型不适合零样本泛化；数据分布变了→需预训练+微调，只是强调已有知识→只需微调
+  - 笔记：[KNOWLEDGE_BASE.md §3.7](../knowledge_doc/KNOWLEDGE_BASE.md)
+- [x] **6.7 DPO vs RLHF/PPO**
+  - 理解：DPO 只需 1 条公式直接优化偏好差距；RLHF/PPO 需要 4 个模型+强化学习
+  - 🧪 Demo：[`demo_dpo_ppo.py`](../code/test/demo_dpo_ppo.py)
+  - 📎 数据：[`preference_pairs.txt`](../data/train_data/preference_pairs.txt) (10 对)
+- [x] **6.8 思维链 (Chain of Thought)** — 让模型先推理再回答
+  - 理解：CoT 把"一步跳到答案"拆成多步简单推理，每一步都在模型能力范围内
+  - 🧪 Demo：[`demo_chain_of_thought.py`](../code/test/demo_chain_of_thought.py)
+  - 笔记：[fundamentals/chain_of_thought.md](../knowledge_doc/fundamentals/chain_of_thought.md)
+- [x] **6.9 训练 vs 推理资源需求** — 训练比推理多 10 倍资源
+  - 理解：训练 = forward + backward + 优化器状态，推理 = forward only
+  - 笔记：[fundamentals/training_vs_inference.md](../knowledge_doc/fundamentals/training_vs_inference.md)
+- [ ] **6.10 训练一个稍大的模型** — 增大 embed_dim / 层数 / 数据
 
 ---
 
@@ -199,7 +231,8 @@ LLM_learning/
 ├── code/                       ← 💻 所有代码
 │   ├── src/
 │   │   ├── mini_transformer_lm.py  ← 🔥 v1 核心源码 (单层·单头·ReLU)
-│   │   └── mini_transformer_v2.py  ← 🔥 v2 升级版 (3层·4头·Pre-LN·GELU)
+│   │   ├── mini_transformer_v2.py  ← 🔥 v2/v3 NumPy版 (3层·4头·Pre-LN·GELU)
+│   │   └── mini_transformer_torch.py ← 🔥 v4 PyTorch版 (Char/BPE + autograd)
 │   ├── lib/
 │   │   ├── model_architecture.py   ← 📐 架构图 ASCII 源码 (可运行)
 │   │   └── convert_kaggle_data.py  ← 🔧 Kaggle→训练语料转换脚本
@@ -214,13 +247,17 @@ LLM_learning/
 │       ├── demo_layernorm_deep.py   ← 🧪 LayerNorm手算 + 1/3层训练对比 + 激活值分布
 │       ├── demo_activation_functions.py ← 🧪 ReLU/GELU/SiLU 对比 + 梯度特性
 │       ├── demo_softmax_backward.py ← 🧪 Softmax 反向传播手算验证
-│       ├── eval_generation_cases.py ← ✅ 批量生成测试用例
+│       ├── demo_lr_schedule.py      ← 🧪 Warmup/Cosine 学习率调度
+│       ├── demo_bpe_tokenizer.py    ← 🧪 BPE 合并规则与压缩率演示
+│       ├── eval_generation_cases.py ← ✅ 基础批量生成测试用例
+│       ├── eval_generation_extended.py ← ✅ 扩展生成测试用例
 │       └── demo_qkv_projection.py  ← 🧪 x@Wq 手算验证 & QKV 直觉
 ├── README.md                   ← 📖 项目说明 & 运行方式
 ├── AGENTS.md                   ← 🤖 Agent 协作规范 (本文档的守门人)
 ├── run_demo.sh                 ← 🚀 一键训练+生成 (v1)
 ├── run_demo_v2.sh              ← 🚀 一键训练+生成 (v2 升级版)
 ├── run_demo_v3.sh              ← 🚀 一键训练+生成 (v3 warmup+cosine)
+├── run_demo_torch.sh           ← 🚀 v4 PyTorch CharTokenizer 两阶段训练
 ├── logs/                       ← 🧾 训练日志（step/loss/grad_norm/sample）
 ├── requirements.txt
 │
@@ -229,6 +266,8 @@ LLM_learning/
 │   ├── ecommerce_behavior_events.txt ← 合成浏览/搜索/加购/下单行为
 │   ├── ecommerce_intent_qa.txt       ← 意图识别与推荐问答
 │   ├── ecommerce_user_intent_bindings.txt ← 用户-意图-商品强绑定修复语料
+│   ├── ecommerce_real_session_targeted_qa.txt ← R500x 真实会话专项 QA（成交状态/运营动作/判断依据/规则问法）
+│   ├── ecommerce_paraphrase_targeted_qa.txt ← 改写问法专项 QA
 │   ├── ecommerce_product_profiles.txt      ← 合成商品画像与属性
 │   ├── ecommerce_product_attribute_qa.txt  ← 商品属性与人货匹配问答
 │   ├── ecommerce_public_dummyjson_products.txt ← DummyJSON 公开假商品改写语料
@@ -247,7 +286,7 @@ LLM_learning/
 ├── checkpoints/                ← 训练后保存模型参数 (含时间戳副本)
 │
 ├── tracker/                    ← 📚 学习追踪 & 架构文档
-│   ├── LEARNING_TRACKER.md     ← 🗺️ 学习追踪器 (32个话题 + checkbox)
+│   ├── LEARNING_TRACKER.md     ← 🗺️ 学习追踪器 (33个话题 + checkbox)
 │   ├── LEARNING_PLAN.md        ← 📖 学习计划文档 (阶段路线图)
 │   ├── EXPERIMENTS.md          ← 🧪 实验记录 (参数 + loss 对比)
 │   └── model_architecture.md   ← 📐 完整架构图 (Mermaid 流程图)
@@ -266,11 +305,11 @@ LLM_learning/
 
 | 指标 | 数值 |
 |------|:----:|
-| 已覆盖话题 | **25** |
-| 待深入话题 | **7** |
-| 配套 Demo 文件 | **11** |
+| 已覆盖话题 | **32** |
+| 待深入话题 | **1** |
+| 配套 Demo 文件 | **14** |
 | 文档页 | **8** (README + AGENTS + TRACKER + PLAN + EXPERIMENTS + ARCHITECTURE + KB + SERIES) |
-| 核心源码行数 | **≈595** |
+| 核心源码行数 | **v1≈595 / v2≈683** |
 
 ---
 

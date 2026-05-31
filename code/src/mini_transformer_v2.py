@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import math
 import sys
+from collections import Counter
 import time
 from dataclasses import dataclass
 from datetime import datetime
@@ -126,6 +127,142 @@ class CharTokenizer:
 
     def decode(self, ids: Array | List[int]) -> str:
         return "".join(self.chars[int(i)] for i in ids)
+
+
+# ============================================================
+# BPE Tokenizer — 子词分词，压缩率 50-70%
+# ============================================================
+
+class BPETokenizer:
+    """BPE 子词分词器（纯 Python，零依赖）
+
+    用法:
+        tok = BPETokenizer()
+        tok.train(corpus_text, vocab_size=2000)
+        ids = tok.encode("用户画像：U1001")
+        text = tok.decode(ids)
+    """
+
+    def __init__(self):
+        self.merges: list[tuple[str, str]] = []
+        self.vocab: dict[str, int] = {}
+        self._base_chars: set[str] = set()
+
+    def train(self, text: str, vocab_size: int, verbose: bool = False):
+        """从语料学习 BPE 合并规则"""
+        words = text.split()
+        corpus = [list(w) + ["</w>"] for w in words]
+        chars = set()
+        for w in corpus:
+            for c in w:
+                chars.add(c)
+        self._base_chars = chars.copy()
+        initial_vocab = len(chars)
+
+        if vocab_size <= initial_vocab:
+            if verbose:
+                print(f"  BPE: 目标词表({vocab_size}) <= 字符数({initial_vocab})，跳过合并")
+            self._build_vocab(corpus)
+            return
+
+        num_merges = vocab_size - initial_vocab
+        for iteration in range(num_merges):
+            pair_counts = Counter()
+            for word in corpus:
+                for i in range(len(word) - 1):
+                    pair_counts[(word[i], word[i+1])] += 1
+            if not pair_counts:
+                break
+            best_pair, best_count = pair_counts.most_common(1)[0]
+            if best_count < 2:
+                break
+            self.merges.append(best_pair)
+            merged = best_pair[0] + best_pair[1]
+            for word in corpus:
+                i, nw = 0, []
+                while i < len(word):
+                    if (i + 1 < len(word) and
+                        word[i] == best_pair[0] and word[i+1] == best_pair[1]):
+                        nw.append(merged); i += 2
+                    else:
+                        nw.append(word[i]); i += 1
+                word[:] = nw
+
+        self._build_vocab(corpus)
+
+    def _build_vocab(self, corpus):
+        """构建 token→id 映射（始终保留基础字符）"""
+        all_tokens = set(self._base_chars)
+        for w in corpus:
+            for tok in w:
+                all_tokens.add(tok)
+        all_tokens = sorted(all_tokens)
+        for i, tok in enumerate(all_tokens):
+            self.vocab[tok] = i
+
+    def encode(self, text: str) -> "np.ndarray":
+        """编码文本 → token id 序列"""
+        import numpy as np
+        words = text.split()
+        all_ids = []
+        for word in words:
+            tokens = list(word) + ["</w>"]
+            for (a, b) in self.merges:
+                merged = a + b
+                i, nt = 0, []
+                while i < len(tokens):
+                    if (i + 1 < len(tokens) and
+                        tokens[i] == a and tokens[i+1] == b):
+                        nt.append(merged); i += 2
+                    else:
+                        nt.append(tokens[i]); i += 1
+                tokens = nt
+            for tok in tokens:
+                all_ids.append(self.vocab.get(tok, 0))
+        return np.array(all_ids, dtype=np.int64)
+
+    def decode(self, ids: "Array | List[int]") -> str:
+        """解码 token ids → 文本"""
+        id_to_token = {v: k for k, v in self.vocab.items()}
+        result = []
+        for i in ids:
+            tok = id_to_token.get(int(i), "?")
+            if tok.endswith("</w>"):
+                result.append(tok[:-4])
+                result.append(" ")
+            elif tok == "</w>":
+                result.append(" ")
+            else:
+                result.append(tok)
+        text = "".join(result).strip()
+        while "  " in text:
+            text = text.replace("  ", " ")
+        return text
+
+    def _build_vocab_from_scratch(self):
+        """用当前 _base_chars + merges 重建 vocab（应对新增基础字符）"""
+        # 模拟 corpus: 把所有基础字符作为"词"，然后应用 merges
+        corpus = [[c] for c in sorted(self._base_chars)]
+        for (a, b) in self.merges:
+            merged = a + b
+            for word in corpus:
+                i, nw = 0, []
+                while i < len(word):
+                    if (i+1 < len(word) and word[i] == a and word[i+1] == b):
+                        nw.append(merged); i += 2
+                    else:
+                        nw.append(word[i]); i += 1
+                word[:] = nw
+        self._build_vocab(corpus)
+
+    @property
+    def vocab_size(self) -> int:
+        return len(self.vocab)
+
+    @property
+    def chars(self) -> List[str]:
+        """兼容 CharTokenizer 接口（用于保存基础字符集）"""
+        return sorted(self._base_chars)
 
 
 # ============================================================
@@ -451,10 +588,11 @@ def sample_batch(ids: Array, batch_size: int, block_size: int,
 
 
 # ---- Checkpoint ----
-def save_checkpoint(path: Path, model: MiniTransformerV2, tokenizer: CharTokenizer) -> None:
+def save_checkpoint(path: Path, model: MiniTransformerV2,
+                    tokenizer: "CharTokenizer | BPETokenizer") -> None:
+    import json as _json
     path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "chars": np.array(tokenizer.chars),
         "vocab_size": np.array(model.vocab_size),
         "block_size": np.array(model.block_size),
         "embed_dim": np.array(model.embed_dim),
@@ -463,13 +601,33 @@ def save_checkpoint(path: Path, model: MiniTransformerV2, tokenizer: CharTokeniz
         "d_head": np.array(model.d_head),
         "num_layers": np.array(model.num_layers),
     }
+    if isinstance(tokenizer, BPETokenizer):
+        payload["tokenizer_type"] = np.array("bpe")
+        payload["bpe_vocab_json"] = np.array(_json.dumps(tokenizer.vocab))
+        payload["bpe_merges_json"] = np.array(_json.dumps(tokenizer.merges))
+        payload["bpe_base_chars"] = np.array(sorted(tokenizer._base_chars))
+    else:
+        payload["tokenizer_type"] = np.array("char")
+        payload["chars"] = np.array(tokenizer.chars)
+
     payload.update({f"p_{n}": v for n, v in model.params.items()})
     np.savez(path, **payload)
 
 
-def load_checkpoint(path: Path, seed: int) -> Tuple[MiniTransformerV2, CharTokenizer]:
+def load_checkpoint(path: Path, seed: int) -> Tuple[MiniTransformerV2,
+                                                      "CharTokenizer | BPETokenizer"]:
+    import json as _json
     data = np.load(path, allow_pickle=False)
-    tokenizer = CharTokenizer(chars=[str(ch) for ch in data["chars"].tolist()])
+    tk_type = str(data.get("tokenizer_type", "char"))
+
+    if tk_type == "bpe":
+        tokenizer = BPETokenizer()
+        tokenizer.vocab = _json.loads(str(data["bpe_vocab_json"]))
+        tokenizer.merges = [tuple(p) for p in _json.loads(str(data["bpe_merges_json"]))]
+        tokenizer._base_chars = set(str(c) for c in data["bpe_base_chars"].tolist())
+    else:
+        tokenizer = CharTokenizer(chars=[str(ch) for ch in data["chars"].tolist()])
+
     params = {n[2:]: data[n].copy() for n in data.files if n.startswith("p_")}
     rng = np.random.default_rng(seed)
     model = MiniTransformerV2(
@@ -531,21 +689,38 @@ def train_command(args: argparse.Namespace) -> None:
 
     # Load data
     text = Path(args.data).read_text(encoding="utf-8")
-    tokenizer = CharTokenizer.from_text(text)
-    ids = tokenizer.encode(text)
 
     # Init or load model
     if args.init_from:
-        model, _ = load_checkpoint(Path(args.init_from), args.seed)
+        model, tokenizer = load_checkpoint(Path(args.init_from), args.seed)
         model.debug = args.debug
-        # Re-build tokenizer from current data (vocab may differ)
-        tokenizer = CharTokenizer.from_text(text)
     else:
+        # Build tokenizer
+        if args.tokenizer == "bpe":
+            tokenizer = BPETokenizer()
+            # 在子集上训练合并规则（速度快，规则泛化好）
+            train_sample = text[:args.bpe_train_chars] if len(text) > args.bpe_train_chars else text
+            print(f"BPE: training on {len(train_sample)} chars sample "
+                  f"(full corpus={len(text)} chars)...")
+            tokenizer.train(train_sample, vocab_size=args.bpe_vocab_size, verbose=True)
+            # 确保全量语料的所有字符都在基础词表中（避免 OOV → #）
+            all_chars = set(text)
+            missing = all_chars - tokenizer._base_chars
+            if missing:
+                tokenizer._base_chars |= missing
+                tokenizer._build_vocab_from_scratch()
+            print(f"BPE: vocab={tokenizer.vocab_size}, merges={len(tokenizer.merges)}"
+                  f"{' (+' + str(len(missing)) + ' chars from full corpus)' if missing else ''}")
+        else:
+            tokenizer = CharTokenizer.from_text(text)
+
         model = MiniTransformerV2(
             vocab_size=tokenizer.vocab_size, block_size=args.block_size,
             embed_dim=args.embed_dim, hidden_dim=args.hidden_dim,
             num_heads=args.num_heads, d_head=args.d_head,
             num_layers=args.num_layers, rng=rng, debug=args.debug)
+
+    ids = tokenizer.encode(text)
 
     # Gradient check
     if args.grad_check:
@@ -657,6 +832,12 @@ def build_parser() -> argparse.ArgumentParser:
     tr.add_argument("--top-k", type=int, default=20)
     tr.add_argument("--grad-check", action="store_true", default=False)
     tr.add_argument("--debug", action="store_true", default=False)
+    tr.add_argument("--tokenizer", choices=["char", "bpe"], default="char",
+                    help="分词器: char(字符级) / bpe(子词级)")
+    tr.add_argument("--bpe-vocab-size", type=int, default=2000,
+                    help="BPE 目标词表大小")
+    tr.add_argument("--bpe-train-chars", type=int, default=80000,
+                    help="BPE 训练用字符数（子集加速，默认80K）")
     tr.set_defaults(func=train_command)
 
     ge = sub.add_parser("generate")

@@ -1,0 +1,162 @@
+=== core eval after DPO ===
+
+============================================================
+Running 8 test cases...
+============================================================
+
+[PASS] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[PASS] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+[PASS] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+[PASS] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+[PASS] #  7 Real session revenue                | expect: 是否成交
+[PASS] #  8 Real session action                 | expect: 运营动作
+
+============================================================
+summary: 8/8 passed (100%)
+timing: total_sec=16.2, avg_case_sec=2.0
+============================================================
+
+=== extended eval after DPO ===
+=== log metadata ===
+agent: Codex
+task_summary: DPO checkpoint extended generation eval
+started_at: 2026-05-31 21:59:03 +0800
+model: checkpoints/mini_transformer_torch_v16_scale_dpo.pt
+source: code/src/mini_transformer_torch.py
+device: cpu
+cases: 40
+
+[PASS] binding / U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] binding / U1002 intent
+问：用户U1002近期最可能的购买意图是什么？答：用户U1002近期最可能购买婴儿湿巾、洗衣凝珠、厨房纸和宝宝护理用品。
+
+[PASS] binding / U1003 intent
+问：用户U1003近期最可能的购买意图是什么？答：用户U1003近期最可能升级机械键盘和无线鼠标。
+
+[PASS] binding / U1004 products
+问：用户U1004应该匹配哪些商品？答：用户U1004应该匹配商品P2004商务登机箱和P2009主动降噪无线耳机。
+
+[PASS] binding / U1005 product
+问：用户U1005应该匹配哪个商品？答：用户U1005应该匹配商品P2005学生双肩包。
+
+[PASS] binding / U1006 product
+问：用户U1006应该匹配哪个商品？答：用户U1006应该匹配商品P2006六升可视空气炸锅。
+
+[PASS] binding / U1007 products
+问：用户U1007应该匹配哪些商品？答：用户U1007应该匹配商品P2007除臭豆腐猫砂和P2010自动饮水机滤芯三件装。
+
+[PASS] binding / U1008 intent
+问：用户U1008近期最可能的购买意图是什么？答：用户U1008近期最可能购买缓震跑鞋、运动腰包、能量胶和运动手表。
+
+[PASS] product / P2001 attributes
+问：商品P2001的核心属性是什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+
+[PASS] product / P2002 selling point
+问：商品P2002的卖点是什么？答：商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景。
+
+[PASS] product / P2004 reason
+问：为什么商品P2004适合用户U1004？答：因为用户U1004关注商务差旅、登机箱材质和保修政策，且价格敏感度低，商品P2004的品牌感和售后服务更匹配。
+
+[PASS] product / P2006 decision
+问：商品P2006的主要购买决策点是什么？答：商品P2006的主要购买决策点是什么？
+答：商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+
+[PASS] product / P2008 fit
+问：为什么商品P2008适合用户U1008？答：用户U1008近期搜索半马训练、缓震跑鞋和能量胶，商品P2008的长距离缓震属性与训练目标匹配。
+
+[PASS] product / P2010 cycle
+问：商品P2010为什么适合周期购？答：商品P2010是自动饮水机滤芯，建议30天更换一次，属于低价高复购配件，适合养猫用户长期购买。
+
+[PASS] real_session / R5001 revenue
+问：真实会话R5001是否成交？答：真实会话R5001是否成交=是。
+
+[PASS] real_session / R5003 revenue
+问：真实会话R5003是否成交？答：真实会话R5003是否成交=否。
+
+[PASS] real_session / R5006 action
+问：真实会话R5006适合什么运营动作？答：真实会话R5006适合的运营动作是比较意图强，但暂未成交，适合优惠券或商品对比提醒。
+
+[PASS] real_session / R5007 action
+问：真实会话R5007适合什么运营动作？答：真实会话R5007适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session / R5017 action
+问：真实会话R5017适合什么运营动作？答：真实会话R5017适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5001 alt revenue
+问：R5001这次访问有没有成交？答：R5001这次访问已经成交。
+
+[PASS] real_session_targeted / R5006 coupon reason
+问：R5006为什么适合优惠券或商品对比提醒？答：因为真实会话R5006比较意图强但暂未成交，适合优惠券或商品对比提醒。
+
+[PASS] real_session_targeted / R5017 simplify reason
+问：R5017为什么适合简化路径？答：因为真实会话R5017跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5002 action
+问：真实会话R5002适合什么运营动作？答：真实会话R5002适合的运营动作是成交意图强，已经完成购买或接近购买。
+
+[PASS] real_session_targeted / R5004 revenue alt
+问：R5004是成交还是未成交？答：R5004是成交会话。
+
+[PASS] real_session_targeted / R5008 reason
+问：为什么判断R5008成交意图强？答：因为真实会话R5008页面价值很高且跳出率低，说明已经完成购买或接近购买。
+
+[PASS] real_session_targeted / R5014 action
+问：真实会话R5014适合什么运营动作？答：真实会话R5014适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session_targeted / R5018 action
+问：真实会话R5018适合什么运营动作？答：真实会话R5018适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5020 revenue alt
+问：R5020是成交还是未成交？答：R5020是成交会话。
+
+[PASS] real_session_targeted / R5021 action
+问：真实会话R5021适合什么运营动作？答：真实会话R5021适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session_rules / strong intent signals
+问：真实会话成交意图强通常有哪些信号？答：真实会话成交意图强通常有页面价值为正或很高、跳出率低、退出率低、商品页停留较长等信号。
+
+[PASS] real_session_rules / bounce risk signals
+问：真实会话跳出风险高通常有哪些信号？答：真实会话跳出风险高通常有商品页极少、停留时间很短、跳出率高、退出率高、页面价值为0等信号。
+
+[PASS] real_session_rules / comparison ops
+问：真实会话比较意图强但未成交适合什么运营动作？答：真实会话比较意图强但未成交适合优惠券、商品对比提醒、收藏召回和价格提醒。
+
+[PASS] paraphrase / U1001 recommend alt
+问：应该给用户U1001推荐什么？答：应该给用户U1001推荐什么？
+答：应该给用户U1001推荐春夏通勤鞋，优先推荐商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] paraphrase / U1004 service
+问：用户U1004更看重价格还是服务？答：用户U1004价格敏感度低，更看重品牌、正品保障、售后服务和商务出行体验。
+
+[PASS] paraphrase / U1007 ops
+问：用户U1007适合什么运营动作？答：用户U1007适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[PASS] paraphrase / intent method
+问：如何根据用户行为判断购买意图？答：可以综合搜索关键词、浏览类目、收藏、加购、下单、停留时间和价格筛选，判断用户当前最可能解决的购物任务。
+
+[PASS] paraphrase_targeted / U1001 current buy
+问：用户U1001现在适合买什么？答：用户U1001现在适合买春夏通勤鞋，可以匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] paraphrase_targeted / U1004 decision
+问：U1004做购买决策时最重视什么？答：U1004最重视品牌感、正品保障、售后服务和商务差旅体验。
+
+[PASS] paraphrase_targeted / U1007 repeat ops
+问：U1007应该做什么复购运营？答：U1007应该做宠物用品周期购运营，推荐猫砂、冻干和自动饮水机滤芯。
+
+[PASS] paraphrase_targeted / intent signals
+问：判断用户购买意图要看哪些行为？答：判断用户购买意图要看搜索、浏览、收藏、加购、下单、停留时间和价格筛选。
+
+=== group summary ===
+binding: 8/8
+product: 6/6
+real_session: 5/5
+real_session_targeted: 10/10
+real_session_rules: 3/3
+paraphrase: 4/4
+paraphrase_targeted: 4/4
+total: 40/40
+timing: load_sec=1.352, eval_sec=13.324, total_sec=14.676, avg_case_sec=0.333

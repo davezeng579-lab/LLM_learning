@@ -1,0 +1,517 @@
+=== log metadata ===
+agent: Codex
+task_summary: v16 scaled Torch CharTokenizer training on expanded ecommerce corpus, then core/extended/public eval
+started_at: 2026-05-31 20:22:04 +0800
+script: run_demo_torch_v16_scale.sh
+run_log: logs/2026-05-31/train_eval_torch_v16_scale_20260531_2022.log
+stage1_data: data/train_data/all_train_stage1.txt
+stage2_data: data/train_data/all_train_stage2.txt
+model_scale: embed=160 hidden=640 heads=4 layers=4 block=96
+
+[time] full_run_torch_v16_scale started_at=2026-05-31 20:22:04
+=== stage 1: expanded ecommerce pretraining (torch, char, scaled) ===
+device: cpu
+data: 408805 chars | vocab: 1235 | tokens: 408805
+model: L=4, heads=4, embed=160, hidden=640
+params: 1,649,235 | tokenizer: char
+lr: schedule=warmup_cosine, base=0.0025, min=0.00025, warmup=300
+step     1 | loss 7.2719 | test_loss 7.2733 | grad_norm 0.64 | lr 0.000008 | step_sec 1.252 | avg_sec 0.685 | elapsed 1s
+step   300 | loss 1.5875 | test_loss 3.5089 | grad_norm 0.55 | lr 0.002500 | step_sec 0.559 | avg_sec 0.350 | elapsed 105s
+step   600 | loss 0.8559 | test_loss 3.8489 | grad_norm 0.43 | lr 0.002432 | step_sec 0.554 | avg_sec 0.334 | elapsed 206s
+step   900 | loss 0.5945 | test_loss 3.7153 | grad_norm 0.41 | lr 0.002237 | step_sec 0.999 | avg_sec 0.337 | elapsed 307s
+step  1200 | loss 0.6164 | test_loss 3.9093 | grad_norm 0.44 | lr 0.001938 | step_sec 0.699 | avg_sec 0.363 | elapsed 416s
+step  1500 | loss 0.4178 | test_loss 3.9653 | grad_norm 0.39 | lr 0.001570 | step_sec 0.645 | avg_sec 0.342 | elapsed 518s
+step  1800 | loss 0.4165 | test_loss 4.5654 | grad_norm 0.41 | lr 0.001180 | step_sec 0.605 | avg_sec 0.296 | elapsed 607s
+step  2100 | loss 0.3316 | test_loss 4.7878 | grad_norm 0.38 | lr 0.000813 | step_sec 0.427 | avg_sec 0.301 | elapsed 697s
+step  2400 | loss 0.2441 | test_loss 4.5086 | grad_norm 0.34 | lr 0.000513 | step_sec 0.429 | avg_sec 0.242 | elapsed 770s
+step  2700 | loss 0.2470 | test_loss 5.0964 | grad_norm 0.33 | lr 0.000318 | step_sec 0.461 | avg_sec 0.244 | elapsed 843s
+step  3000 | loss 0.2023 | test_loss 4.9913 | grad_norm 0.30 | lr 0.000250 | step_sec 0.574 | avg_sec 0.270 | elapsed 924s
+saved: checkpoints/mini_transformer_torch_v16_scale_stage1.pt
+timestamp: checkpoints/mini_transformer_torch_v16_scale_stage1_20260531_2037.pt
+
+--- sample ---
+公开商品DP1001来自 DummyJSON，它属于什么类目？答：公开商品DP1001属于beauty类目。
+问：公开商品DP1001的价格和评分是多少？
+答：公开商品DP1001价格为14.99 USD，评分为3.9。
+问：公开商品DP1001的核心卖点是
+
+=== stage 2: local user-intent fine-tuning (torch, char, scaled) ===
+device: cpu
+data: 226236 chars | vocab: 1235 | tokens: 226236
+model: L=4, heads=4, embed=160, hidden=640
+params: 1,649,235 | tokenizer: bpe
+lr: schedule=warmup_cosine, base=0.0025, min=0.00025, warmup=280
+step     1 | loss 0.2411 | test_loss 4.6940 | grad_norm 0.39 | lr 0.000009 | step_sec 0.523 | avg_sec 0.299 | elapsed 0s
+step   280 | loss 0.1230 | test_loss 5.2098 | grad_norm 0.26 | lr 0.002500 | step_sec 0.473 | avg_sec 0.248 | elapsed 70s
+step   560 | loss 0.0799 | test_loss 5.6486 | grad_norm 0.14 | lr 0.002432 | step_sec 0.419 | avg_sec 0.339 | elapsed 165s
+step   840 | loss 0.0784 | test_loss 5.5948 | grad_norm 0.12 | lr 0.002237 | step_sec 0.735 | avg_sec 0.310 | elapsed 251s
+step  1120 | loss 0.0734 | test_loss 5.8587 | grad_norm 0.10 | lr 0.001938 | step_sec 0.452 | avg_sec 0.282 | elapsed 330s
+step  1400 | loss 0.0635 | test_loss 6.1624 | grad_norm 0.10 | lr 0.001570 | step_sec 0.440 | avg_sec 0.246 | elapsed 399s
+step  1680 | loss 0.0641 | test_loss 6.0070 | grad_norm 0.08 | lr 0.001180 | step_sec 0.522 | avg_sec 0.282 | elapsed 478s
+step  1960 | loss 0.0602 | test_loss 6.0462 | grad_norm 0.08 | lr 0.000813 | step_sec 0.623 | avg_sec 0.345 | elapsed 575s
+step  2240 | loss 0.0507 | test_loss 6.2127 | grad_norm 0.07 | lr 0.000513 | step_sec 0.602 | avg_sec 0.288 | elapsed 656s
+step  2520 | loss 0.0540 | test_loss 5.9616 | grad_norm 0.07 | lr 0.000318 | step_sec 0.702 | avg_sec 0.409 | elapsed 770s
+step  2800 | loss 0.0596 | test_loss 6.1904 | grad_norm 0.08 | lr 0.000250 | step_sec 0.420 | avg_sec 0.322 | elapsed 860s
+saved: checkpoints/mini_transformer_torch_v16_scale.pt
+timestamp: checkpoints/mini_transformer_torch_v16_scale_20260531_2051.pt
+
+--- sample ---
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+问：用户U1001应该匹配哪个商品？
+答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+绑定：用户=U1002；
+
+=== core generation evaluation ===
+
+============================================================
+Running 8 test cases...
+============================================================
+
+[PASS] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[PASS] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+[PASS] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+[PASS] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+[PASS] #  7 Real session revenue                | expect: 是否成交
+[PASS] #  8 Real session action                 | expect: 运营动作
+
+============================================================
+summary: 8/8 passed (100%)
+timing: total_sec=17.0, avg_case_sec=2.1
+============================================================
+
+=== extended generation evaluation (40 fixed cases) ===
+=== log metadata ===
+agent: Codex
+task_summary: v16 scaled model extended generation eval after public ecommerce corpus retraining
+started_at: 2026-05-31 20:52:15 +0800
+model: checkpoints/mini_transformer_torch_v16_scale.pt
+source: code/src/mini_transformer_torch.py
+device: cpu
+cases: 40
+
+[PASS] binding / U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] binding / U1002 intent
+问：用户U1002近期最可能的购买意图是什么？答：用户U1002近期最可能购买婴儿湿巾、洗衣凝珠、厨房纸和宝宝护理用品。
+
+[PASS] binding / U1003 intent
+问：用户U1003近期最可能的购买意图是什么？答：用户U1003近期最可能升级机械键盘和无线鼠标。
+
+[PASS] binding / U1004 products
+问：用户U1004应该匹配哪些商品？答：用户U1004应该匹配商品P2004商务登机箱和P2009主动降噪无线耳机。
+
+[PASS] binding / U1005 product
+问：用户U1005应该匹配哪个商品？答：用户U1005应该匹配商品P2005学生双肩包。
+
+[PASS] binding / U1006 product
+问：用户U1006应该匹配哪个商品？答：用户U1006应该匹配商品P2006六升可视空气炸锅。
+
+[PASS] binding / U1007 products
+问：用户U1007应该匹配哪些商品？答：用户U1007应该匹配商品P2007除臭豆腐猫砂和P2010自动饮水机滤芯三件装。
+
+[PASS] binding / U1008 intent
+问：用户U1008近期最可能的购买意图是什么？答：用户U1008近期最可能购买缓震跑鞋、运动腰包、能量胶和运动手表。
+
+[PASS] product / P2001 attributes
+问：商品P2001的核心属性是什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+
+[PASS] product / P2002 selling point
+问：商品P2002的卖点是什么？答：商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景。
+
+[PASS] product / P2004 reason
+问：为什么商品P2004适合用户U1004？答：因为用户U1004关注商务差旅、登机箱材质和保修政策，且价格敏感度低，商品P2004的品牌感和售后服务更匹配。
+
+[PASS] product / P2006 decision
+问：商品P2006的主要购买决策点是什么？答：商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+
+[PASS] product / P2008 fit
+问：为什么商品P2008适合用户U1008？答：用户U1008近期搜索半马训练、缓震跑鞋和能量胶，商品P2008的长距离缓震属性与训练目标匹配。
+
+[PASS] product / P2010 cycle
+问：商品P2010为什么适合周期购？答：商品P2010是自动饮水机滤芯，建议30天更换一次，属于低价高复购配件，适合养猫用户长期购买。
+
+[PASS] real_session / R5001 revenue
+问：真实会话R5001是否成交？答：真实会话R5001是否成交=是。
+
+[PASS] real_session / R5003 revenue
+问：真实会话R5003是否成交？答：真实会话R5003是否成交=否。
+
+[PASS] real_session / R5006 action
+问：真实会话R5006适合什么运营动作？答：真实会话R5006适合的运营动作是比较意图强，但暂未成交，适合优惠券或商品对比提醒。
+
+[PASS] real_session / R5007 action
+问：真实会话R5007适合什么运营动作？答：真实会话R5007适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session / R5017 action
+问：真实会话R5017适合什么运营动作？答：真实会话R5017适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5001 alt revenue
+问：R5001这次访问有没有成交？答：R5001这次访问已经成交。
+
+[PASS] real_session_targeted / R5006 coupon reason
+问：R5006为什么适合优惠券或商品对比提醒？答：因为真实会话R5006比较意图强但暂未成交，适合优惠券或商品对比提醒。
+
+[PASS] real_session_targeted / R5017 simplify reason
+问：R5017为什么适合简化路径？答：因为真实会话R5017跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5002 action
+问：真实会话R5002适合什么运营动作？答：真实会话R5002适合的运营动作是成交意图强，已经完成购买或接近购买。
+
+[PASS] real_session_targeted / R5004 revenue alt
+问：R5004是成交还是未成交？答：R5004是成交会话。
+
+[PASS] real_session_targeted / R5008 reason
+问：为什么判断R5008成交意图强？答：因为真实会话R5008页面价值很高且跳出率低，说明已经完成购买或接近购买。
+
+[PASS] real_session_targeted / R5014 action
+问：真实会话R5014适合什么运营动作？答：真实会话R5014适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session_targeted / R5018 action
+问：真实会话R5018适合什么运营动作？答：真实会话R5018适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5020 revenue alt
+问：R5020是成交还是未成交？答：R5020是成交会话。
+
+[PASS] real_session_targeted / R5021 action
+问：真实会话R5021适合什么运营动作？答：真实会话R5021适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session_rules / strong intent signals
+问：真实会话成交意图强通常有哪些信号？答：真实会话成交意图强通常有页面价值为正或很高、跳出率低、退出率低、商品页停留较长等信号。
+
+[PASS] real_session_rules / bounce risk signals
+问：真实会话跳出风险高通常有哪些信号？答：真实会话跳出风险高通常有商品页极少、停留时间很短、跳出率高、退出率高、页面价值为0等信号。
+
+[PASS] real_session_rules / comparison ops
+问：真实会话比较意图强但未成交适合什么运营动作？答：真实会话比较意图强但未成交适合优惠券、商品对比提醒、收藏召回和价格提醒。
+
+[PASS] paraphrase / U1001 recommend alt
+问：应该给用户U1001推荐什么？答：应该给用户U1001推荐春夏通勤鞋，优先推荐商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] paraphrase / U1004 service
+问：用户U1004更看重价格还是服务？答：用户U1004价格敏感度低，更看重品牌、正品保障、售后服务和商务出行体验。
+
+[PASS] paraphrase / U1007 ops
+问：用户U1007适合什么运营动作？答：用户U1007适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[PASS] paraphrase / intent method
+问：如何根据用户行为判断购买意图？答：可以综合搜索关键词、浏览类目、收藏、加购、下单、停留时间和价格筛选，判断用户当前最可能解决的购物任务。
+
+[PASS] paraphrase_targeted / U1001 current buy
+问：用户U1001现在适合买什么？答：用户U1001现在适合买春夏通勤鞋，可以匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] paraphrase_targeted / U1004 decision
+问：U1004做购买决策时最重视什么？答：U1004最重视品牌感、正品保障、售后服务和商务差旅体验。
+
+[PASS] paraphrase_targeted / U1007 repeat ops
+问：U1007应该做什么复购运营？答：U1007应该做宠物用品周期购运营，推荐猫砂、冻干和自动饮水机滤芯。
+
+[PASS] paraphrase_targeted / intent signals
+问：判断用户购买意图要看哪些行为？答：判断用户购买意图要看搜索、浏览、收藏、加购、下单、停留时间和价格筛选。
+
+=== group summary ===
+binding: 8/8
+product: 6/6
+real_session: 5/5
+real_session_targeted: 10/10
+real_session_rules: 3/3
+paraphrase: 4/4
+paraphrase_targeted: 4/4
+total: 40/40
+timing: load_sec=1.793, eval_sec=13.365, total_sec=15.159, avg_case_sec=0.334
+
+=== curated qa file evaluation ===
+[load] test_curated_18.txt: 18 cases
+[load] real_session_r500x_curated_qa.txt: 18 cases
+[load] public_ecommerce_api_curated_qa.txt: 64 cases
+
+============================================================
+Running 108 test cases...
+============================================================
+
+[PASS] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[PASS] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+[PASS] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+[PASS] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+[PASS] #  7 Real session revenue                | expect: 是否成交
+[PASS] #  8 Real session action                 | expect: 运营动作
+[PASS] #  9 用户U1001的唯一近期意图是什么？                  | expect: 1001,的唯一近期意图是春夏通勤鞋,不是宠物用品周期补货
+[PASS] # 10 用户U1007的唯一近期意图是什么？                  | expect: 1007,的唯一近期意图是宠物用品周期补货,不是春夏通勤鞋
+[PASS] # 11 用户U1001应该匹配哪个商品？                    | expect: 1001,应该匹配商品,2001
+[PASS] # 12 用户U1003应该匹配哪个商品？                    | expect: 1003,应该优先匹配商品,2003
+[PASS] # 13 用户U1008应该匹配哪个商品？                    | expect: 1008,应该优先匹配商品,2008
+[FAIL] # 14 商品P2001的核心卖点是什么？                    | expect: 轻量,软底,不磨脚
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 15 商品P4003适合什么人群？                      | expect: Python,基础的程序员转,数据工程师
+        got: 商品P2003适合游戏、编程、办公和多设备桌面场景，强调低延迟、三模连接、线性轴和桌搭颜值。
+[FAIL] # 16 用户U3001处于什么生命周期阶段？                  | expect: 新客,注册,天尚未下单
+        got: 用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+[FAIL] # 17 用户U3004是什么类型的用户？                    | expect: 高价值复购用户,月均,黑卡会员
+        got: U1004最重视品牌感、正品保障、售后服务和商务差旅体验。
+[FAIL] # 18 用户U3007为什么被标记为流失风险？                 | expect: 天无浏览无加购无下单,属于沉默型流失风险用户
+        got: 因为用户U1007处于浏览探索阶段，适合推荐热门商品和类目导航。
+[PASS] # 19 真实会话R5001是否成交？                      | expect: 真实会话,5001,是否成交
+[PASS] # 20 真实会话R5001适合什么运营动作？                  | expect: 成交意图强,已经完成购买或接近购买
+[FAIL] # 21 用户U2006是哪个城市的什么等级用户？                | expect: Shanghai,一线城市,会员等级为金卡会员
+        got: 用户U1006的原因是什么？
+答：用户U1006正在比较空气炸锅容量、功率和清洗便利性，商品P2006满足大容量、易清洁和家庭健康饮食需求。
+[FAIL] # 22 用户U2012是哪个城市的什么等级用户？                | expect: 二线城市,会员等级为银卡会员
+        got: 用户U1002近期最可能购买婴儿湿巾、洗衣凝珠、厨房纸和宝宝护理用品。
+[FAIL] # 23 电商用户画像通常包含哪些维度？                     | expect: 包含基础属性,兴趣标签,长期偏好
+        got: ，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：通勤穿搭、轻运动、咖啡器具、护肤补水。
+长期偏好：喜欢简洁设计，关注评价稳定、尺码准确和退换
+[FAIL] # 24 新客、复购用户、流失风险用户的核心运营目标分别是什么？         | expect: 新客促成首单,复购维持频次和客单价,流失风险重新激活
+        got: U1001做推荐时，核心方向是通勤穿搭和春夏通勤鞋，不是宠物用品周期补货。
+
+改写绑定：用户=U1004；主题=商务差旅；商品=P2004商务登机箱和P2009
+[FAIL] # 25 商品P4007为什么适合租房用户？                   | expect: 免打孔安装不破坏墙面,变声对讲保护隐私,电池供电不用布线
+        got: 商品P2007时要提示香型、颗粒大小和粉尘感受，避免与用户家中猫咪偏好不匹配。
+[PASS] # 26 真实会话比较意图强但未成交时适合什么运营动作？             | expect: 适合优惠券,商品对比提醒,收藏召回和价格提醒
+[FAIL] # 27 R5001这次访问最终成交了吗？                    | expect: 5001,这次访问已经成交,属于成交意图强的真实会话
+        got: 真实会话R5001是成交会话。
+[FAIL] # 28 R5003为什么不应该判断为成交？                   | expect: 5003,是否成交,跳出率和退出率较高
+        got: 因为真实会话R5003连续浏览线性轴机械键盘、收藏三模键盘，并点击了新品预约，说明有升级桌面外设的明确意图。
+[FAIL] # 29 R5006未成交但为什么仍然值得召回？                 | expect: 5006,商品页较多,停留时间很长
+        got: 问：R5006未成交但为什么仍然值 召回？答：因为真实会话R5006比较意图强但暂未成交，适合优惠券或商品对比提醒。
+问：真实会话R5006适合什么运营动作？
+
+[FAIL] # 30 R5007处于什么会话阶段？                      | expect: 5007,处于浏览探索阶段,适合推荐热门商品和类目导航
+        got: 真实会话R5007适合宠物用品周期购吗？
+答：不适合。R5007是跳出风险高的真实会话，适合简化路径或展示更明确卖点，不是宠物用品周期购。
+[FAIL] # 31 R5008的运营判断是什么？                      | expect: 5008,是成交会话,运营判断是成交意图强
+        got: 真实会话R5008成交意图强？
+答：因为真实会话R5008页面价值很高且跳出率低，说明已经完成购买或接近购买。
+
+专项绑定：会话=R5014；是否成交=否；运营
+[FAIL] # 32 R5014成交了吗？适合什么动作？                   | expect: 5014,没有成交,处于浏览探索阶段
+        got: 适合推荐机械键盘？
+答：因为用户U1004关注商务差旅、登机箱材质和保修政策，且价格敏感度低，商品P2004的品牌感和售后服务更匹配。
+[FAIL] # 33 R5017为什么要简化路径？                      | expect: 5017,商品页极少,停留时间为
+        got: 因为真实会话R5017跳出风险高，适合简化路径或展示更明确卖点。
+[PASS] # 34 R5018这次访问有没有成交？                     | expect: 5018,这次访问没有成交,属于跳出风险高的真实会话
+[FAIL] # 35 R5020是成交会话还是未成交会话？                  | expect: 5020,是成交会话,商品页停留很长
+        got: R5020是成交会话。
+[PASS] # 36 R5021适合做什么运营？                       | expect: 5021,适合推荐热门商品和类目导航,因为它仍处于浏览探索阶段
+[PASS] # 37 R5026为什么适合优惠券？                      | expect: 5026,商品页较多,停留时间很长
+[FAIL] # 38 R5028是否成交？依据是什么？                    | expect: 5028,是否成交,依据是商品页较多
+        got: 真实会话R5028是否成交=是。
+[FAIL] # 39 R5029应该做商品对比提醒吗？                    | expect: 应该,5029,比较意图强但暂未成交
+        got: 因为真实会话R5029商品页较多、停留较长、页面价值为0，说明比较意图强但暂未成交。
+
+专项绑定：会话=R5030；是否成交=否；运营动作=比较意图强，但暂未成
+[FAIL] # 40 R5032为什么不是跳出风险高？                    | expect: 5032,商品页较多,停留较长
+        got: 真实会话R5032适合的运营动作是比较意图强，但暂未成交，适合优惠券或商品对比提醒。
+[PASS] # 41 真实会话成交意图强的常见信号是什么？                  | expect: 常见信号包括页面价值为正或很高,跳出率低,退出率低
+[PASS] # 42 真实会话跳出风险高的常见信号是什么？                  | expect: 常见信号包括商品页极少,停留时间很短,跳出率高
+[PASS] # 43 真实会话比较意图强但暂未成交时应该怎么运营？              | expect: 适合优惠券,商品对比提醒,收藏召回和价格提醒
+[PASS] # 44 真实会话浏览探索阶段应该怎么运营？                   | expect: 适合推荐热门商品,类目导航,低门槛推荐和更清晰的商品入口
+[FAIL] # 45 公开商品DP2001来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2001,Silver
+        got: 商品P2001适合推荐给通勤穿搭用户、关注舒适评价的用户，以及近期搜索春夏通勤鞋的用户U1001。
+[FAIL] # 46 公开商品DP2001的价格和评分是多少？                | expect: 公开商品,2001,价格为
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 47 公开商品DP2002来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2002,Slotted
+        got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 48 公开商品DP2002的价格和评分是多少？                | expect: 公开商品,2002,价格为
+        got: 商品P2002的卖点是6L容量、15002的卖点是什么？
+答：商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景
+[FAIL] # 49 公开商品DP2003来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2003,Spice
+        got: 商品P2003不适合什么用户？
+答：商品P2003不太适合极低预算用户，也不适合要求绝对静音的办公环境。
+[FAIL] # 50 公开商品DP2003的价格和评分是多少？                | expect: 公开商品,2003,价格为
+        got: 商品P2003，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 51 公开商品DP2004来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2004,Spoon
+        got: 商品P2004属于成交意图强的真实会话。
+
+专项绑定：会话=R5005；是否成交=是；运营动作=成交意图强，已经完成购买或接近购买；依据=商品页数量很多、停留时
+[FAIL] # 52 公开商品DP2004的价格和评分是多少？                | expect: 公开商品,2004,价格为
+        got: 商品P2004是20寸商务登机箱，关键属性包括PC铝框、静音万向轮、TSA密码锁、3.2千克重量和长售后。
+[FAIL] # 53 公开商品DP2005来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2005,Tray
+        got: 商品P2005可以和学习文具、平价彩妆小样、零食饮料和收纳袋搭配推荐。
+[FAIL] # 54 公开商品DP2005的价格和评分是多少？                | expect: 公开商品,2005,价格为
+        got: 格敏感度=中等。
+兴趣标签：家用电器、健康食品、户外运动、茶具。
+长期偏好：关注质量、保修、能耗和真实买家评价。
+近期意图：更换空气炸锅，比较容量、功率和清洗便
+[FAIL] # 55 公开商品DP2006来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2006,Wooden
+        got: 商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+[FAIL] # 56 公开商品DP2006的价格和评分是多少？                | expect: 公开商品,2006,价格为
+        got: 商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+[FAIL] # 57 公开商品DP2007来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2007,Yellow
+        got: 商品P2007属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 58 公开商品DP2007的价格和评分是多少？                | expect: 公开商品,2007,价格为
+        got: 商品P2007的风险提示是什么？
+答：推荐商品P2007时要提示香型、颗粒大小和粉尘感受，避免与用户家中猫咪偏好不匹配。
+[FAIL] # 59 公开商品DP2008来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2008,Apple
+        got: 商品P2008属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 60 公开商品DP2008的价格和评分是多少？                | expect: 公开商品,2008,价格为
+        got: 商品P2008的适配人群是什么？
+答：商品P2008适合跑步训练用户、半程马拉松备赛用户、关注缓震回弹和专业评测的用户。
+[FAIL] # 61 公开商品DP2009来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2009,Asus
+        got: 商品P2004属于成交意图强的真实会话。
+
+专项绑定：会话=R5005；是否成交=是；运营动作=成交意图强，已经完成购买或接近购买；依据=商品页数量很多、停留时
+[FAIL] # 62 公开商品DP2009的价格和评分是多少？                | expect: 公开商品,2009,价格为
+        got: ，适配距离=5-21公里。
+功能卖点：缓震、回弹、透气、长距离训练稳定。
+适配人群：跑步训练用户、半程马拉松备赛用户、关注专业评测的用户。
+适配场景：日常慢跑、
+[FAIL] # 63 公开商品DP2010来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2010,Huawei
+        got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 64 公开商品DP2010的价格和评分是多少？                | expect: 公开商品,2010,价格为
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 65 公开商品DP2011来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2011,Lenovo
+        got: 商品P2001属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 66 公开商品DP2011的价格和评分是多少？                | expect: 公开商品,2011,价格为
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 67 公开商品DP2012来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2012,New
+        got: 商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景。
+[FAIL] # 68 公开商品DP2012的价格和评分是多少？                | expect: 公开商品,2012,价格为
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 69 公开商品DP2013来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2013,Blue
+        got: 商品P2003不适合要求绝对静音的办公环境。
+[FAIL] # 70 公开商品DP2013的价格和评分是多少？                | expect: 公开商品,2013,价格为
+        got: 商品P2001，核心属性是什么？
+答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 71 公开商品DP2014来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2014,Gigabyte
+        got: 商品P2004属于低价高复购配件，适合养猫用户长期购买。
+[FAIL] # 72 公开商品DP2014的价格和评分是多少？                | expect: 公开商品,2014,价格为
+        got: 商品P2004可以一起推荐吗？
+答：可以。商品P2009是主动降噪无线耳机，商品P2004是商务登机箱，二者都服务商务差旅场景，适合用户U1004。
+[FAIL] # 73 公开商品DP2015来自 DummyJSON，它属于什么类目...   | expect: 公开商品,2015,Man
+        got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 74 公开商品DP2015的价格和评分是多少？                | expect: 公开商品,2015,价格为
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 75 Platzi公开商品EP2001属于什么类目？             | expect: Platzi,公开商品,2001
+        got: 商品P2001属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 76 Platzi公开商品EP2002属于什么类目？             | expect: Platzi,公开商品,2002
+        got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 77 Platzi公开商品EP2003属于什么类目？             | expect: Platzi,公开商品,2003
+        got: 商品P2003不太适合极低预算用户，也不适合要求绝对静音的办公环境。
+[FAIL] # 78 Platzi公开商品EP2004属于什么类目？             | expect: Platzi,公开商品,2004
+        got: 商品P2004属于成交意图强的真实会话。
+
+专项绑定：会话=R5005；是否成交=是；运营动作=成交意图强，已经完成购买或接近购买；依据=商品页数量很多、停留时
+[FAIL] # 79 Platzi公开商品EP2005属于什么类目？             | expect: Platzi,公开商品,2005
+        got: 商品P2005可以和学习文具、平价彩妆小样、零食饮料和收纳袋搭配推荐。
+[FAIL] # 80 Platzi公开商品EP2006属于什么类目？             | expect: Platzi,公开商品,2006
+        got: 商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+[FAIL] # 81 Platzi公开商品EP2007属于什么类目？             | expect: Platzi,公开商品,2007
+        got: 商品P2007属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 82 FakeStore商品FS2001属于什么类目？            | expect: FakeStore,2001,Lock
+        got: 商品P2001属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 83 FakeStore商品FS2002属于什么类目？            | expect: FakeStore,2002,Rain
+        got: 商品P2002属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 84 FakeStore商品FS2003属于什么类目？            | expect: FakeStore,2003,MBJ
+        got: 商品P2003属于成交意图强的真实会话。
+
+专项绑定：会话=R5005；是否成交=是；运营动作=成交意图强，已经完成购买或接近购买；依据=商品页数量很多、停留时
+[FAIL] # 85 FakeStore商品FS2004属于什么类目？            | expect: FakeStore,2004,Opna
+        got: 商品P2004属于成交意图强的真实会话。
+
+专项绑定：会话=R5005；是否成交=是；运营动作=成交意图强，已经完成购买或接近购买；依据=商品页数量很多、停留时
+[FAIL] # 86 FakeStore商品FS2005属于什么类目？            | expect: FakeStore,2005,DANVOUY
+        got: 商品P2005属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+[FAIL] # 87 DummyJSON购物车DC2001的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2001
+        got: 低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 88 DummyJSON购物车DC2001适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5001适合的运营动作是成交意图强，已经完成购买或接近购买。
+
+专项绑定：会话=R5003；是否成交=否；运营动作=跳出风险高，适合简化路径或展示更明
+[FAIL] # 89 DummyJSON购物车DC2002的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2002
+        got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+
+[FAIL] # 90 DummyJSON购物车DC2002适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5002适合的运营动作是成交意图强，已经完成购买或接近购买。
+[FAIL] # 91 DummyJSON购物车DC2003的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2003
+        got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+
+[FAIL] # 92 DummyJSON购物车DC2003适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5003适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+专项绑定：会话=R5006；是否成交=否；运营动作=比较意图强，但暂未成交，适合
+[FAIL] # 93 DummyJSON购物车DC2004的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2004
+        got: 游戏外设用户、关注舒适评价的用户，以及近期搜索春夏通勤鞋的用户U1004。
+[FAIL] # 94 DummyJSON购物车DC2004适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 商品P2004适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+[FAIL] # 95 DummyJSON购物车DC2005的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2005
+        got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+
+[FAIL] # 96 DummyJSON购物车DC2005适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5005适合的运营动作是成交意图强，已经完成购买或接近购买。
+[FAIL] # 97 DummyJSON购物车DC2006的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2006
+        got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+
+[FAIL] # 98 DummyJSON购物车DC2006适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5006适合的运营动作是比较意图强，但暂未成交，适合优惠券或商品对比提醒。
+
+专项绑定：会话=R5007；是否成交=否；运营动作=浏览探索阶段，适合推
+[FAIL] # 99 DummyJSON购物车DC2007的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2007
+        got: 游戏、编程、办公、多设备桌面。
+不适合场景和推荐理由：周期性购买宠物消耗品，最近对自动饮水机配件停留时间增加。
+
+用户画像：U1008
+基础属性：城市=西安，年
+[FAIL] #100 DummyJSON购物车DC2007适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 商品P2007适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+[FAIL] #101 DummyJSON购物车DC2008的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2008
+        got: 低延迟鼠标是电竞桌面清单，点击了新品预约。
+
+用户画像：U1008
+基础属性：城市=西安，年龄段=32-38，会员等级=金卡，价格敏感度=中高。
+兴趣标签：运动
+[FAIL] #102 DummyJSON购物车DC2008适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5008适合的运营动作是成交意图强，已经完成购买或接近购买。
+[FAIL] #103 DummyJSON购物车DC2009的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2009
+        got: 游戏、编程、办公、多设备桌面。
+不适合场景：极静音办公环境、低预算入门需求。
+推荐理由：商品属性与用户U1003的机械键盘浏览、新品预约和桌面升级意图匹配。
+
+
+[FAIL] #104 DummyJSON购物车DC2009适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5009适合的运营动作是成交意图强，已经完成购买或接近购买。
+[FAIL] #105 DummyJSON购物车DC2010的商品种类和总件数是多少...   | expect: DummyJSON,购物车,2010
+        got: 低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] #106 DummyJSON购物车DC2010适合什么运营动作？         | expect: 适合凑单提醒,优惠力度提示,关联商品推荐和结算转化提醒
+        got: 真实会话R5010适合的运营动作是成交意图强，已经完成购买或接近购买。
+[FAIL] #107 FakeStore购物车FC2001总件数是多少？           | expect: FakeStore,购物车,2001
+        got: 电商品画像是对用户基础属性、兴趣标签、价格敏感度、长期偏好和近期意图的结构化描述。
+[FAIL] #108 FakeStore购物车FC2002总件数是多少？           | expect: FakeStore,购物车,2002
+        got: 电商用户画像是对用户基础属性、兴趣标签、价格敏感度、长期偏好和近期意图的结构化描述。
+
+============================================================
+summary: 23/108 passed (21%)
+failed (85): 商品P2001的核心卖点是什么？, 商品P4003适合什么人群？, 用户U3001处于什么生命周期阶段？, 用户U3004是什么类型的用户？, 用户U3007为什么被标记为流失风险？, 用户U2006是哪个城市的什么等级用户？, 用户U2012是哪个城市的什么等级用户？, 电商用户画像通常包含哪些维度？, 新客、复购用户、流失风险用户的核心运营目标分别是什么？, 商品P4007为什么适合租房用户？
+timing: total_sec=231.3, avg_case_sec=2.1
+============================================================
+
+=== all extended test loss ===
+test_loss: 6.0136 | time: 1.0s
+
+=== final generation ===
+问：公开商品DP2008来自 DummyJSON，它属于什么类目？答：商品P2008属于宠物消耗品，具有高复购、周期购买、组合装优惠和稳定需求的特点。
+
+问：商品P2007的风险提示是什么？
+答：推
+[time] full_run_torch_v16_scale ended_at=2026-05-31 20:56:27
+
+=== post-run note ===
+The stage2 metadata line shows "tokenizer: bpe" because the logger printed CLI args after loading from a stage1 checkpoint.
+Actual tokenizer state was loaded from the stage1 checkpoint and is CharTokenizer. This display issue was fixed in code/src/mini_transformer_torch.py after the run.

@@ -1,7 +1,7 @@
 # 🎯 LLM 从 0 到 1 学习计划
 
 > 基于 [`mini_transformer_lm.py`](../code/src/mini_transformer_lm.py)（≈595 行 NumPy 纯手写 GPT）的系统学习路线。
-> 配套追踪器：[`LEARNING_TRACKER.md`](LEARNING_TRACKER.md)（32 个话题 + checkbox）
+> 配套追踪器：[`LEARNING_TRACKER.md`](LEARNING_TRACKER.md)（33 个话题 + checkbox）
 
 ---
 
@@ -136,9 +136,9 @@ dlogits → Wlm → dh2 → 残差②分叉 → FFN(W2→ReLU→W1) + dh
 - [x] 4.2 自监督 — X 和 Y 来自同一文本，Y = X 右移一位
 - [x] 4.3 `c = embed_dim` — 贯穿全文的"管道宽度"
 - [x] 4.4 训练规模实验 — steps/embed_dim/语料对效果的影响
-- [ ] 4.5 Tokenizer (`CharTokenizer`) — 字符级分词 vs BPE
-- [ ] 4.6 Adam 优化器 — 动量 + 自适应学习率
-- [ ] 4.7 梯度裁剪 (`clip_grad_norm`) — 防止梯度爆炸
+- [x] 4.5 Tokenizer (`CharTokenizer`) — 字符级分词 vs BPE
+- [x] 4.6 Adam 优化器 — 动量 + 自适应学习率
+- [x] 4.7 梯度裁剪 (`clip_grad_norm`) — 防止梯度爆炸
 
 ### 自监督原理
 
@@ -191,27 +191,29 @@ ids.append(next_id)                                     # 拼回输入
 
 **目标：理解当前模型的局限，以及真实 LLM 做了什么来克服它们。**
 
-### 推荐学习顺序（按价值排序）
+### 推荐学习顺序（按当前项目价值排序）
 
 | 优先级 | 话题 | 学习价值 | 预计时间 |
 |:------:|:-----|:--------|:--------|
-| 🔥 | **Multi-Head Attention** | 理解"多个头关注不同模式"不是魔法 | 1-2 天 |
-| 🔥 | **LayerNorm + 多层堆叠** | 亲眼看到加深→变强→但更难训练 | 1-2 天 |
-| ⭐ | **GELU + Dropout** | 理解真实 GPT 不用 ReLU 的原因 | 0.5 天 |
-| ⭐ | **BPE Tokenizer** | 子词分词，大幅提升语义密度 | 1 天 |
-| ⭐ | **学习率调度器** | Warmup + Cosine Decay | 0.5 天 |
-| 💡 | **PyTorch 重写** | `loss.backward()` 自动求导 | 2-3 天 |
-| 💡 | **训练更大模型** | 增大 embed_dim / 层数 / 数据量 | 按需 |
+| 🔥 | **评估体系固定** | 用基础 eval、扩展 eval、日志元信息把每次实验变成可对比记录 | 0.5 天 |
+| 🔥 | **真实会话专项 QA** | 针对 R500x 匿名会话补成交状态、运营动作、判断依据、规则问法和负样本 | 1 天 |
+| ✅ | **Torch + CharTokenizer 复训对照** | R500x 数据补强后已把 40 条扩展评估提升到 40/40 | 已完成 |
+| 🔥 | **U200x/U300x/P400x 数据补齐** | curated 测试仍暴露生命周期、新类目和公开商品 QA 权重不足 | 1 天 |
+| ⭐ | **更长上下文与更多 steps** | 在下一批薄弱数据补齐后，再观察 5000+ steps 或更大 block_size 的收益 | 按需 |
+| ⭐ | **Multi-Head Attention / LayerNorm / GELU 复盘** | 已实现，可从代码和 demo 反向复盘为什么 v2/v3 更稳 | 1 天 |
+| ⭐ | **BPE Tokenizer 专题** | 概念已验证；当前纯 Python BPE 在中文小语料上生成乱码，默认回到 CharTokenizer | 按需 |
+| ✅ | **学习率调度器** | Warmup + Cosine Decay 已进入 v3/v4 默认训练策略 | 已完成 |
+| ✅ | **PyTorch 重写** | 已新增 v4 PyTorch 版，使用 `loss.backward()` 自动求导，默认 CharTokenizer | 已完成 |
 
 ### 每阶段标准动作
 
 ```
-1. 修改 mini_transformer_lm.py → 实现新特性
-2. 创建 demo_xxx.py → 手算验证理解
-3. 小规模训练对比 → 跑前后 loss 对比
-4. 记录到 EXPERIMENTS.md → 填一行实验记录
-5. 更新 model_architecture.md → 补充新结构到流程图
-6. 勾选 LEARNING_TRACKER.md → 标记进度
+1. 明确实验问题 → 例如“真实会话专项 QA 是否改善 R500x 泛化”
+2. 固定评估集 → 更新 `eval_generation_cases.py` 或 `eval_generation_extended.py`
+3. 补训练/测试数据 → 源数据放 `data/train_data/` 或 `data/test_data/`
+4. 训练或仅评估 → 日志写入 `logs/YYYY-MM-DD/*_YYYYMMDD_HHMM.log`
+5. 记录到 `EXPERIMENTS.md` → 写清 checkpoint、分组指标和结论
+6. 更新 README / tracker → 只沉淀稳定结论
 ```
 
 ---
@@ -224,6 +226,9 @@ ids.append(next_id)                                     # 拼回输入
 4. **偶有幻觉**：训练数据中高频共现的用户、商品和意图可能被模型混淆，需要更多负样本和更清晰格式
 5. **模型不是理解，是统计**：没见过的问法不会答，说明只是模式匹配而非推理
 6. **残差连接是深层网络的关键**：梯度不会在某层衰减到 0
+7. **真实会话标准评估已明显改善**：R500x 数据补强 + Torch Char 重训后，40 条扩展评估从 16/40 提升到 40/40。
+8. **当前默认路线是 Torch + CharTokenizer**：PyTorch autograd 简化训练代码，CharTokenizer 在中文小语料上比当前 BPE 更稳。
+9. **下一批短板转向长尾数据**：curated 测试仍暴露 U200x/U300x/P400x 和自由改写问法覆盖不足，需要继续补训练权重和测试样本。
 
 ---
 
@@ -231,22 +236,26 @@ ids.append(next_id)                                     # 拼回输入
 
 ```
 LLM_learning/
-├── code/src/mini_transformer_lm.py  ← 🔥 核心源码
-├── code/test/demo_*.py (11个)       ← 🧪 配套验证 Demo
+├── code/src/mini_transformer_lm.py  ← 🔥 v1 NumPy 核心源码
+├── code/src/mini_transformer_v2.py  ← 🔥 v2/v3 NumPy 多层多头源码
+├── code/src/mini_transformer_torch.py ← 🔥 v4 PyTorch Char/BPE 源码
+├── code/test/demo_*.py              ← 🧪 配套验证 Demo
 ├── code/lib/model_architecture.py   ← ASCII 架构图
 ├── tracker/
-│   ├── LEARNING_TRACKER.md          ← 🗺️ 32 个话题 + checkbox
+│   ├── LEARNING_TRACKER.md          ← 🗺️ 33 个话题 + checkbox
 │   ├── LEARNING_PLAN.md             ← 📖 本文件
 │   ├── EXPERIMENTS.md               ← 🧪 实验记录
 │   └── model_architecture.md        ← 📐 Mermaid 架构图
 ├── data/train_data/                 ← 📝 训练语料
 ├── README.md                        ← 📖 项目入口
 ├── AGENTS.md                        ← 🤖 Agent 协作规范
-└── run_demo.sh                      ← 🚀 一键训练+生成
+├── run_demo.sh                      ← 🚀 v1 一键训练+生成
+├── run_demo_v3.sh                   ← 🚀 NumPy v3 warmup+cosine
+└── run_demo_torch.sh                ← 🚀 PyTorch v4 默认路线
 ```
 
 ---
 
 > 💡 **使用建议**：跟着阶段顺序走，每个 Demo 跑通后再进下一阶段。LEARNING_TRACKER.md 勾 checkbox 会给你正反馈。
 >
-> 最后更新：2026-05-30
+> 最后更新：2026-05-31

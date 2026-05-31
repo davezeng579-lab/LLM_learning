@@ -1,0 +1,191 @@
+问：公开商品DP2001来自 DummyJSON，它属于什么类目？
+答：公开商品DP2001是Silver Pot With Glass Cap，属于kitchen-accessories类目。
+
+问：公开商品DP2001的价格和评分是多少？
+答：公开商品DP2001价格为39.99 USD，评分为3.22。
+<|EOS|>
+问：公开商品DP2002来自 DummyJSON，它属于什么类目？
+答：公开商品DP2002是Slotted Turner，属于kitchen-accessories类目。
+
+问：公开商品DP2002的价格和评分是多少？
+答：公开商品DP2002价格为8.99 USD，评分为3.4。
+<|EOS|>
+问：公开商品DP2003来自 DummyJSON，它属于什么类目？
+答：公开商品DP2003是Spice Rack，属于kitchen-accessories类目。
+
+问：公开商品DP2003的价格和评分是多少？
+答：公开商品DP2003价格为19.99 USD，评分为4.87。
+<|EOS|>
+问：公开商品DP2004来自 DummyJSON，它属于什么类目？
+答：公开商品DP2004是Spoon，属于kitchen-accessories类目。
+
+问：公开商品DP2004的价格和评分是多少？
+答：公开商品DP2004价格为4.99 USD，评分为4.03。
+<|EOS|>
+问：公开商品DP2005来自 DummyJSON，它属于什么类目？
+答：公开商品DP2005是Tray，属于kitchen-accessories类目。
+
+问：公开商品DP2005的价格和评分是多少？
+答：公开商品DP2005价格为16.99 USD，评分为4.62。
+<|EOS|>
+问：公开商品DP2006来自 DummyJSON，它属于什么类目？
+答：公开商品DP2006是Wooden Rolling Pin，属于kitchen-accessories类目。
+
+问：公开商品DP2006的价格和评分是多少？
+答：公开商品DP2006价格为11.99 USD，评分为2.92。
+<|EOS|>
+问：公开商品DP2007来自 DummyJSON，它属于什么类目？
+答：公开商品DP2007是Yellow Peeler，属于kitchen-accessories类目。
+
+问：公开商品DP2007的价格和评分是多少？
+答：公开商品DP2007价格为5.99 USD，评分为4.24。
+<|EOS|>
+问：公开商品DP2008来自 DummyJSON，它属于什么类目？
+答：公开商品DP2008是Apple MacBook Pro 14 Inch Space Grey，属于laptops类目。
+
+问：公开商品DP2008的价格和评分是多少？
+答：公开商品DP2008价格为1999.99 USD，评分为3.65。
+<|EOS|>
+问：公开商品DP2009来自 DummyJSON，它属于什么类目？
+答：公开商品DP2009是Asus Zenbook Pro Dual Screen Laptop，属于laptops类目。
+
+问：公开商品DP2009的价格和评分是多少？
+答：公开商品DP2009价格为1799.99 USD，评分为3.95。
+<|EOS|>
+问：公开商品DP2010来自 DummyJSON，它属于什么类目？
+答：公开商品DP2010是Huawei Matebook X Pro，属于laptops类目。
+
+问：公开商品DP2010的价格和评分是多少？
+答：公开商品DP2010价格为1399.99 USD，评分为4.98。
+<|EOS|>
+问：公开商品DP2011来自 DummyJSON，它属于什么类目？
+答：公开商品DP2011是Lenovo Yoga 920，属于laptops类目。
+
+问：公开商品DP2011的价格和评分是多少？
+答：公开商品DP2011价格为1099.99 USD，评分为2.86。
+<|EOS|>
+问：公开商品DP2012来自 DummyJSON，它属于什么类目？
+答：公开商品DP2012是New DELL XPS 13 9300 Laptop，属于laptops类目。
+
+问：公开商品DP2012的价格和评分是多少？
+答：公开商品DP2012价格为1499.99 USD，评分为2.67。
+<|EOS|>
+问：公开商品DP2013来自 DummyJSON，它属于什么类目？
+答：公开商品DP2013是Blue & Black Check Shirt，属于mens-shirts类目。
+
+问：公开商品DP2013的价格和评分是多少？
+答：公开商品DP2013价格为29.99 USD，评分为3.64。
+<|EOS|>
+问：公开商品DP2014来自 DummyJSON，它属于什么类目？
+答：公开商品DP2014是Gigabyte Aorus Men Tshirt，属于mens-shirts类目。
+
+问：公开商品DP2014的价格和评分是多少？
+答：公开商品DP2014价格为24.99 USD，评分为3.18。
+<|EOS|>
+问：公开商品DP2015来自 DummyJSON，它属于什么类目？
+答：公开商品DP2015是Man Plaid Shirt，属于mens-shirts类目。
+
+问：公开商品DP2015的价格和评分是多少？
+答：公开商品DP2015价格为34.99 USD，评分为3.46。
+<|EOS|>
+问：Platzi公开商品EP2001属于什么类目？
+答：Platzi公开商品EP2001是Sleek Smartwatch with Vibrant Display，属于Electronics类目。
+<|EOS|>
+问：Platzi公开商品EP2002属于什么类目？
+答：Platzi公开商品EP2002是Stylish Red & Silver Over-Ear Headphones，属于Electronics类目。
+<|EOS|>
+问：Platzi公开商品EP2003属于什么类目？
+答：Platzi公开商品EP2003是Classic Navy Blue Baseball Cap，属于Clothes类目。
+<|EOS|>
+问：Platzi公开商品EP2004属于什么类目？
+答：Platzi公开商品EP2004是Classic Comfort Drawstring Joggers，属于Clothes类目。
+<|EOS|>
+问：Platzi公开商品EP2005属于什么类目？
+答：Platzi公开商品EP2005是Sleek Wireless Computer Mouse，属于Electronics类目。
+<|EOS|>
+问：Platzi公开商品EP2006属于什么类目？
+答：Platzi公开商品EP2006是Sleek Modern Laptop for Professionals，属于Electronics类目。
+<|EOS|>
+问：Platzi公开商品EP2007属于什么类目？
+答：Platzi公开商品EP2007是Classic Blue Baseball Cap，属于Clothes类目。
+<|EOS|>
+问：FakeStore商品FS2001属于什么类目？
+答：FakeStore商品FS2001是Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket，属于women's clothing类目，价格为29.95 USD。
+<|EOS|>
+问：FakeStore商品FS2002属于什么类目？
+答：FakeStore商品FS2002是Rain Jacket Women Windbreaker Striped Climbing Raincoats，属于women's clothing类目，价格为39.99 USD。
+<|EOS|>
+问：FakeStore商品FS2003属于什么类目？
+答：FakeStore商品FS2003是MBJ Women's Solid Short Sleeve Boat Neck V，属于women's clothing类目，价格为9.85 USD。
+<|EOS|>
+问：FakeStore商品FS2004属于什么类目？
+答：FakeStore商品FS2004是Opna Women's Short Sleeve Moisture，属于women's clothing类目，价格为7.95 USD。
+<|EOS|>
+问：FakeStore商品FS2005属于什么类目？
+答：FakeStore商品FS2005是DANVOUY Womens T Shirt Casual Cotton Short，属于women's clothing类目，价格为12.99 USD。
+<|EOS|>
+问：DummyJSON购物车DC2001的商品种类和总件数是多少？
+答：DummyJSON购物车DC2001有3种商品，总件数为9。
+
+问：DummyJSON购物车DC2001适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2002的商品种类和总件数是多少？
+答：DummyJSON购物车DC2002有2种商品，总件数为7。
+
+问：DummyJSON购物车DC2002适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2003的商品种类和总件数是多少？
+答：DummyJSON购物车DC2003有3种商品，总件数为5。
+
+问：DummyJSON购物车DC2003适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2004的商品种类和总件数是多少？
+答：DummyJSON购物车DC2004有2种商品，总件数为4。
+
+问：DummyJSON购物车DC2004适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2005的商品种类和总件数是多少？
+答：DummyJSON购物车DC2005有3种商品，总件数为10。
+
+问：DummyJSON购物车DC2005适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2006的商品种类和总件数是多少？
+答：DummyJSON购物车DC2006有5种商品，总件数为18。
+
+问：DummyJSON购物车DC2006适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2007的商品种类和总件数是多少？
+答：DummyJSON购物车DC2007有5种商品，总件数为16。
+
+问：DummyJSON购物车DC2007适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2008的商品种类和总件数是多少？
+答：DummyJSON购物车DC2008有4种商品，总件数为12。
+
+问：DummyJSON购物车DC2008适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2009的商品种类和总件数是多少？
+答：DummyJSON购物车DC2009有6种商品，总件数为16。
+
+问：DummyJSON购物车DC2009适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：DummyJSON购物车DC2010的商品种类和总件数是多少？
+答：DummyJSON购物车DC2010有6种商品，总件数为21。
+
+问：DummyJSON购物车DC2010适合什么运营动作？
+答：适合凑单提醒、优惠力度提示、关联商品推荐和结算转化提醒。
+<|EOS|>
+问：FakeStore购物车FC2001总件数是多少？
+答：FakeStore购物车FC2001总件数为5。
+<|EOS|>
+问：FakeStore购物车FC2002总件数是多少？
+答：FakeStore购物车FC2002总件数为1。

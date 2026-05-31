@@ -38,3 +38,59 @@ step   480 | loss 0.1572 | grad_norm 0.48 | lr 0.002919 | step_sec 0.474 | avg_s
 step   720 | loss 0.1472 | grad_norm 0.41 | lr 0.002684 | step_sec 0.522 | avg_step_sec 0.534 | elapsed_sec 379.1
 step   960 | loss 0.1358 | grad_norm 0.42 | lr 0.002325 | step_sec 0.443 | avg_step_sec 0.581 | elapsed_sec 518.5
 step  1200 | loss 0.1028 | grad_norm 0.30 | lr 0.001884 | step_sec 0.527 | avg_step_sec 0.488 | elapsed_sec 635.5
+step  1440 | loss 0.0830 | grad_norm 0.26 | lr 0.001416 | step_sec 0.515 | avg_step_sec 0.508 | elapsed_sec 757.5
+step  1680 | loss 0.0966 | grad_norm 0.23 | lr 0.000975 | step_sec 0.438 | avg_step_sec 0.462 | elapsed_sec 868.4
+step  1920 | loss 0.0745 | grad_norm 0.21 | lr 0.000616 | step_sec 0.427 | avg_step_sec 0.436 | elapsed_sec 973.0
+step  2160 | loss 0.0719 | grad_norm 0.20 | lr 0.000381 | step_sec 0.416 | avg_step_sec 0.452 | elapsed_sec 1081.5
+step  2400 | loss 0.0827 | grad_norm 0.20 | lr 0.000300 | step_sec 0.505 | avg_step_sec 0.541 | elapsed_sec 1211.2
+saved: checkpoints/mini_transformer_v3.npz
+timestamp copy: checkpoints/mini_transformer_v3_20260531_0806.npz
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=上海，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：通勤穿搭、轻运动、咖啡器具、护肤补水。
+长期偏好：喜欢简洁设计，关注评
+[time] stage2_finetuning ended_at=2026-05-31 08:06:04 epoch=1780185964 duration_sec=1213
+
+=== final generation (v3) ===
+[time] final_generation started_at=2026-05-31 08:06:04 epoch=1780185964
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+问：用户U1001应该匹配哪个
+[time] final_generation ended_at=2026-05-31 08:06:05 epoch=1780185965 duration_sec=1
+
+=== batch evaluation (v3) ===
+[time] batch_evaluation started_at=2026-05-31 08:06:05 epoch=1780185965
+[PASS] U1001 intent
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品周期补货。
+
+[PASS] U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] U1002 product
+问：用户U1002应该匹配哪个商品？答：用户U1002应该匹配商品P2002婴儿湿巾整箱装。
+
+[PASS] U1003 product
+问：用户U1003应该匹配哪个商品？答：用户U1003应该匹配商品P2003三模机械键盘。
+
+[PASS] U1007 intent
+问：用户U1007的唯一近期意图是什么？答：用户U1007的唯一近期意图是宠物用品周期补货，不是春夏通勤鞋、母婴湿巾、机械键盘或空气炸锅。
+
+[PASS] U1008 product
+问：用户U1008应该匹配哪个商品？答：用户U1008应该匹配商品P2008半马训练缓震跑鞋。
+
+
+<|EOS|>
+
+[FAIL] Real session revenue
+问：真实会话R5001是 成交？答：电商用户画像是对用户基础属性、兴趣标签、价格敏感度、长期偏好和近期意图的结构化描述。
+
+问：什么是电商行为序列？
+答：电商行为序列是用户在一段时
+
+[FAIL] Real session action
+问：真实会话R5001适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+summary: 6/8 passed
+[time] batch_evaluation ended_at=2026-05-31 08:06:16 epoch=1780185976 duration_sec=11
+[time] full_run_v3 ended_at=2026-05-31 08:06:16 epoch=1780185976 duration_sec=2493

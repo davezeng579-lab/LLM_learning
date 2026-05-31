@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/test/train_dpo_torch.py", line 162, in <module>
+    raise SystemExit(main())
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/test/train_dpo_torch.py", line 108, in main
+    policy, tokenizer = module.load_checkpoint(ROOT / args.model, device)
+  File "/Users/mac/Documents/work_study/codex_project/LLM_learning/code/src/mini_transformer_torch.py", line 326, in load_checkpoint
+    payload = torch.load(path, map_location=device, weights_only=False)
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/torch/serialization.py", line 1026, in load
+    return _load(opened_zipfile,
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/torch/serialization.py", line 1438, in _load
+    result = unpickler.load()
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/torch/serialization.py", line 1431, in find_class
+    return super().find_class(mod_name, name)
+AttributeError: Can't get attribute 'train_command' on <module '__main__' from '/Users/mac/Documents/work_study/codex_project/LLM_learning/code/test/train_dpo_torch.py'>

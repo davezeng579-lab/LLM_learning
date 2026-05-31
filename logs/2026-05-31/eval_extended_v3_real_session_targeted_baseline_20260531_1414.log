@@ -1,0 +1,144 @@
+=== log metadata ===
+agent: Codex
+task_summary: 真实会话专项 QA 强化后未重训基线评估：使用 mini_transformer_v3.npz 仅调用 generate，复测 40 条扩展用例。
+started_at: 2026-05-31 14:12:00 +0800
+model: checkpoints/mini_transformer_v3.npz
+source: code/src/mini_transformer_v2.py
+cases: 40
+
+[PASS] binding / U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] binding / U1002 intent
+问：用户U1002近期最可能的购买意图是什么？答：用户U1002近期最可能购买婴儿湿巾、洗衣凝珠、厨房纸和宝宝护理用品。
+
+[PASS] binding / U1003 intent
+问：用户U1003近期最可能的购买意图是什么？答：用户U1003近期最可能升级机械键盘和无线鼠标。
+
+[PASS] binding / U1004 products
+问：用户U1004应该匹配哪些商品？答：用户U1004应该匹配商品P2004商务登机箱和P2009主动降噪无线耳机。
+
+[PASS] binding / U1005 product
+问：用户U1005应该匹配哪个商品？答：用户U1005应该匹配商品P2005学生双肩包。
+
+[PASS] binding / U1006 product
+问：用户U1006应该匹配哪个商品？答：用户U1006应该匹配商品P2006六升可视空气炸锅。
+
+[PASS] binding / U1007 products
+问：用户U1007应该匹配哪些商品？答：用户U1007应该匹配商品P2007除臭豆腐猫砂和P2010自动饮水机滤芯三件装。
+
+[PASS] binding / U1008 intent
+问：用户U1008近期最可能的购买意图是什么？答：用户U1008近期最可能购买缓震跑鞋、运动腰包、能量胶和运动手表。
+
+[PASS] product / P2001 attributes
+问：商品P2001的核心属性是什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+
+[PASS] product / P2002 selling point
+问：商品P2002的卖点是什么？答：商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景。
+
+[PASS] product / P2004 reason
+问：为什么商品P2004适合用户U1004？答：因为用户U1004关注商务差旅、登机箱材质和保修政策，且价格敏感度低，商品P2004的品牌感和售后服务更匹配。
+
+[PASS] product / P2006 decision
+问：商品P2006的主要购买决策点是什么？答：商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+
+[PASS] product / P2008 fit
+问：为什么商品P2008适合用户U1008？答：用户U1008近期搜索半马训练、缓震跑鞋和能量胶，商品P2008的长距离缓震属性与训练目标匹配。
+
+[PASS] product / P2010 cycle
+问：商品P2010为什么适合周期购？答：商品P2010是自动饮水机滤芯，建议30天更换一次，属于低价高复购配件，适合养猫用户长期购买。
+
+[FAIL] real_session / R5001 revenue
+问：真实会话R5001是否成交？答：问：真实会话R5001是 成交？答：电商用户画像是对用户基础属性、兴趣标签、价格敏感度、长期偏好和近期意图的结构化描述。
+
+[FAIL] real_session / R5003 revenue
+问：真实会话R5003是否成交？答：问：真实会话R5003是 成交？答：用户U1003应该匹配商品P2003三模机械键盘。
+
+[FAIL] real_session / R5006 action
+问：真实会话R5006适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session / R5007 action
+问：真实会话R5007适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session / R5017 action
+问：真实会话R5017适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session_targeted / R5001 alt revenue
+问：R5001这次访问有没有成交？答：问：R5001 次访问有 有成交？答：用户U1007的唯一近期意图是什么？
+答：用户U1007的唯一近期意图是宠物用品周期补货，不是春夏通勤鞋、母婴湿巾、机械键盘或空气炸锅。
+
+[FAIL] real_session_targeted / R5006 coupon reason
+问：R5006为什么适合优惠券或商品对比提醒？答：问：R5006为什么适合优惠 或商品对比提 ？答：推荐商品P2006关注容量、功率、能耗、清洗便利性、真实评价和保修政策。
+
+[FAIL] real_session_targeted / R5017 simplify reason
+问：R5017为什么适合简化路径？答：商品P2007的风险提示是什么？
+答：推荐商品P2007时要提示香型、颗粒大小和粉尘感受，避免与用户家中猫咪偏好不匹配。
+
+[FAIL] real_session_targeted / R5002 action
+问：真实会话R5002适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session_targeted / R5004 revenue alt
+问：R5004是成交还是未成交？答：问：R5004是成交还是 成交？答：用户U1004价格敏感度低，更看重品牌、正品保障、售后服务和商务出行体验。
+
+[FAIL] real_session_targeted / R5008 reason
+问：为什么判断R5008成交意图强？答：因为用户U1003连续浏览线性轴机械键盘、收藏三模键盘，并点击了新品预约，说明有升级桌面外设的明确意图。
+
+[FAIL] real_session_targeted / R5014 action
+问：真实会话R5014适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session_targeted / R5018 action
+问：真实会话R5018适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session_targeted / R5020 revenue alt
+问：R5020是成交还是未成交？答：问：R5020是成交还是 成交？答：商品P2003适合游戏、编程、办公和多设备桌面场景，强调低延迟、三模连接、线性轴和桌搭颜值。
+
+[FAIL] real_session_targeted / R5021 action
+问：真实会话R5021适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] real_session_rules / strong intent signals
+问：真实会话成交意图强通常有哪些信号？答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+[FAIL] real_session_rules / bounce risk signals
+问：真实会话跳出风险高通常有哪些信号？答：问：真实会话 出风险高通常有哪些信号？答：行为什么商品属性画像可以包含商品名称、类目路径、价格带、规格参数、功能卖点、适配人群、适配场景、不适合场景和推荐理由。
+
+[FAIL] real_session_rules / comparison ops
+问：真实会话比较意图强但未成交适合什么运营动作？答：问：真实会话比较意图强  成交适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[FAIL] paraphrase / U1001 recommend alt
+问：应该给用户U1001推荐什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+
+[FAIL] paraphrase / U1004 service
+问：用户U1004更看重价格还是服务？答：商务差旅清单、箱装
+价格带：中高价位，日常价599元。
+核心属性：尺码=39-45，中底=高弹缓震泡棉，鞋面=透气织物，重量=单只260克，适配距离=5-21公里。
+功能卖点：缓震、回弹、透气
+
+[FAIL] paraphrase / U1007 ops
+问：用户U1007适合什么运营动作？答：适合推荐周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[PASS] paraphrase / intent method
+问：如何根据用户行为判断购买意图？答：可以综合搜索关键词、浏览类目、收藏、加购、下单、停留时间和价格筛选，判断用户当前最可能解决的购物任务。
+
+[PASS] paraphrase_targeted / U1001 current buy
+问：用户U1001现在适合买什么？答：问：用户U1001 在适合买什么？答：用户U1001近期最可能购买春夏通勤鞋，偏好舒适、不磨脚、颜色百搭、价格在300到600元之间的款式。
+
+[FAIL] paraphrase_targeted / U1004 decision
+问：U1004做购买决策时最重视什么？答：问：U1004 购买决策时最重视什么？答：用户U1004近期最可能购买商务登机箱和降噪耳机。
+
+[FAIL] paraphrase_targeted / U1007 repeat ops
+问：U1007应该做什么复购运营？答：问：U1007应该 什么复购运营？答：商品P2008适合用户U1008？
+答：用户U1008近期搜索半马训练、缓震跑鞋和能量胶，商品P2008的长距离缓震属性与训练目标匹配。
+
+[FAIL] paraphrase_targeted / intent signals
+问：判断用户购买意图要看哪些行为？答：用户U1008近期搜索半马训练、缓震跑鞋和能量胶，商品P2008的长距离缓震属性与训练目标匹配。
+
+=== group summary ===
+binding: 8/8
+product: 6/6
+real_session: 0/5
+real_session_targeted: 0/10
+real_session_rules: 0/3
+paraphrase: 1/4
+paraphrase_targeted: 1/4
+total: 16/40
+timing: load_sec=0.355, eval_sec=119.108, total_sec=119.462, avg_case_sec=2.978

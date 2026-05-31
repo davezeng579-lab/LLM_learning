@@ -1,0 +1,369 @@
+=== combined experiment log ===
+agent: Codex
+task_summary: R500x 数据补强后 Torch Char 重训 + 全量后测整合日志
+combined_at: 2026-05-31 19:45:15 +0800
+train_log: logs/2026-05-31/train_torch_20260531_1924.log
+eval_logs: eval_extended_torch_20260531_1939, eval_torch_curated_20260531_1934, eval_torch_r500x_20260531_1935, eval_torch_loss_extended_20260531_1936
+
+===== TRAIN LOG =====
+=== log metadata ===
+agent: Codex
+task_summary: PyTorch v4 CharTokenizer 两阶段训练与基础生成评估
+started_at: 2026-05-31 19:24:08 +0800
+script: run_demo_torch.sh
+run_log: logs/2026-05-31/train_torch_20260531_1924.log
+
+[time] full_run_torch_v4 started_at=2026-05-31 19:24:08
+=== stage 1: product catalog pretraining (torch, char) ===
+device: cpu
+data: 331060 chars | vocab: 1207 | tokens: 331060
+model: L=3, heads=4, embed=128, hidden=512
+params: 913,463 | tokenizer: char
+lr: schedule=warmup_cosine, base=0.003, min=0.0003, warmup=260
+step     1 | loss 7.2984 | test_loss 7.3586 | grad_norm 0.55 | lr 0.000012 | step_sec 0.379 | avg_sec 0.256 | elapsed 0s
+step   260 | loss 1.4234 | test_loss 4.5351 | grad_norm 0.53 | lr 0.003000 | step_sec 0.220 | avg_sec 0.128 | elapsed 33s
+step   520 | loss 1.0062 | test_loss 4.6169 | grad_norm 0.46 | lr 0.002919 | step_sec 0.179 | avg_sec 0.116 | elapsed 63s
+step   780 | loss 0.8833 | test_loss 4.7695 | grad_norm 0.48 | lr 0.002684 | step_sec 0.184 | avg_sec 0.102 | elapsed 90s
+step  1040 | loss 0.5885 | test_loss 4.9435 | grad_norm 0.42 | lr 0.002325 | step_sec 0.173 | avg_sec 0.116 | elapsed 120s
+step  1300 | loss 0.7016 | test_loss 5.0186 | grad_norm 0.46 | lr 0.001884 | step_sec 0.179 | avg_sec 0.105 | elapsed 148s
+step  1560 | loss 0.5174 | test_loss 5.2051 | grad_norm 0.40 | lr 0.001416 | step_sec 0.174 | avg_sec 0.106 | elapsed 175s
+step  1820 | loss 0.4881 | test_loss 5.2353 | grad_norm 0.42 | lr 0.000975 | step_sec 0.247 | avg_sec 0.122 | elapsed 207s
+step  2080 | loss 0.4161 | test_loss 5.4598 | grad_norm 0.40 | lr 0.000616 | step_sec 0.170 | avg_sec 0.108 | elapsed 235s
+step  2340 | loss 0.4388 | test_loss 5.5792 | grad_norm 0.45 | lr 0.000381 | step_sec 0.181 | avg_sec 0.104 | elapsed 262s
+step  2600 | loss 0.3310 | test_loss 5.5795 | grad_norm 0.39 | lr 0.000300 | step_sec 0.166 | avg_sec 0.109 | elapsed 290s
+saved: checkpoints/mini_transformer_torch_stage1.pt
+timestamp: checkpoints/mini_transformer_torch_stage1_20260531_1929.pt
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=Shanghai，城市等级=一线城市，会员等级=黑卡会员，消费力=消费力中上。
+行为统计：总浏览=2次，收藏=2次，加购=1次，广告点击=1次
+
+=== stage 2: local user-intent fine-tuning (torch, char) ===
+device: cpu
+data: 226236 chars | vocab: 1207 | tokens: 226236
+model: L=3, heads=4, embed=128, hidden=512
+params: 913,463 | tokenizer: bpe
+lr: schedule=warmup_cosine, base=0.003, min=0.0003, warmup=240
+step     1 | loss 0.4567 | test_loss 5.5837 | grad_norm 0.56 | lr 0.000013 | step_sec 0.198 | avg_sec 0.121 | elapsed 0s
+step   240 | loss 0.1908 | test_loss 6.0640 | grad_norm 0.37 | lr 0.003000 | step_sec 0.753 | avg_sec 0.110 | elapsed 26s
+step   480 | loss 0.1486 | test_loss 6.5159 | grad_norm 0.28 | lr 0.002919 | step_sec 0.178 | avg_sec 0.139 | elapsed 60s
+step   720 | loss 0.1203 | test_loss 6.7406 | grad_norm 0.19 | lr 0.002684 | step_sec 0.175 | avg_sec 0.103 | elapsed 85s
+step   960 | loss 0.1049 | test_loss 6.9768 | grad_norm 0.18 | lr 0.002325 | step_sec 0.171 | avg_sec 0.102 | elapsed 109s
+step  1200 | loss 0.0991 | test_loss 7.0334 | grad_norm 0.14 | lr 0.001884 | step_sec 0.179 | avg_sec 0.101 | elapsed 134s
+step  1440 | loss 0.0935 | test_loss 7.0435 | grad_norm 0.11 | lr 0.001416 | step_sec 0.173 | avg_sec 0.101 | elapsed 158s
+step  1680 | loss 0.0931 | test_loss 7.2589 | grad_norm 0.13 | lr 0.000975 | step_sec 0.179 | avg_sec 0.102 | elapsed 182s
+step  1920 | loss 0.0886 | test_loss 7.3573 | grad_norm 0.13 | lr 0.000616 | step_sec 0.178 | avg_sec 0.103 | elapsed 207s
+step  2160 | loss 0.0796 | test_loss 7.4014 | grad_norm 0.11 | lr 0.000381 | step_sec 0.181 | avg_sec 0.102 | elapsed 232s
+step  2400 | loss 0.0830 | test_loss 7.1786 | grad_norm 0.11 | lr 0.000300 | step_sec 0.185 | avg_sec 0.104 | elapsed 256s
+saved: checkpoints/mini_transformer_torch.pt
+timestamp: checkpoints/mini_transformer_torch_20260531_1933.pt
+
+--- sample ---
+用户画像：U1001
+基础属性：城市=上海，年龄段=25-30，会员等级=金卡，价格敏感度=中等。
+兴趣标签：通勤穿搭、轻运动、咖啡器具、护肤补水。
+长期偏好：喜欢简洁设计，关注评
+
+=== batch evaluation ===
+
+============================================================
+Running 8 test cases...
+============================================================
+
+[PASS] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[PASS] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+[PASS] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+[PASS] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+[PASS] #  7 Real session revenue                | expect: 是否成交
+[PASS] #  8 Real session action                 | expect: 运营动作
+
+============================================================
+summary: 8/8 passed (100%)
+timing: total_sec=15.2, avg_case_sec=1.9
+============================================================
+
+=== final generation ===
+问：用户U1001的唯一近期意图是什么？答：用户U1001的唯一近期意图是春夏通勤鞋，不是宠物用品、母婴囤货、机械键盘或空气炸锅。
+
+问：用
+[time] full_run_torch_v4 ended_at=2026-05-31 19:33:40
+
+===== FINAL 40-CASE EXTENDED GENERATION EVAL =====
+=== log metadata ===
+agent: Codex
+task_summary: Torch Char 重训后 40 条扩展生成评估：修正答案截断后的最终复测
+started_at: 2026-05-31 19:39:05 +0800
+model: checkpoints/mini_transformer_torch.pt
+source: code/src/mini_transformer_torch.py
+device: cpu
+cases: 40
+
+[PASS] binding / U1001 product
+问：用户U1001应该匹配哪个商品？答：用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] binding / U1002 intent
+问：用户U1002近期最可能的购买意图是什么？答：用户U1002近期最可能购买婴儿湿巾、洗衣凝珠、厨房纸和宝宝护理用品。
+
+[PASS] binding / U1003 intent
+问：用户U1003近期最可能的购买意图是什么？答：用户U1003近期最可能升级机械键盘和无线鼠标。
+
+[PASS] binding / U1004 products
+问：用户U1004应该匹配哪些商品？答：用户U1004应该匹配商品P2004商务登机箱和P2009主动降噪无线耳机。
+
+[PASS] binding / U1005 product
+问：用户U1005应该匹配哪个商品？答：用户U1005应该优先匹配商品P2005学生双肩包，因为它符合开学采购、学生价和高颜值需求。
+
+[PASS] binding / U1006 product
+问：用户U1006应该匹配哪个商品？答：用户U1006应该匹配商品P2006六升可视空气炸锅。
+
+[PASS] binding / U1007 products
+问：用户U1007应该匹配哪些商品？答：用户U1007应该匹配商品P2007除臭豆腐猫砂和P2010自动饮水机滤芯三件装。
+
+[PASS] binding / U1008 intent
+问：用户U1008近期最可能的购买意图是什么？答：用户U1008近期最可能购买缓震跑鞋、运动腰包、能量胶和运动手表。
+
+[PASS] product / P2001 attributes
+问：商品P2001的核心属性是什么？答：商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+
+[PASS] product / P2002 selling point
+问：商品P2002的卖点是什么？答：商品P2002是婴儿湿巾整箱装，卖点是无酒精、加厚、带盖抽取、整箱囤货划算，适合母婴和家庭清洁场景。
+
+[PASS] product / P2004 reason
+问：为什么商品P2004适合用户U1004？答：因为用户U1004关注商务差旅、登机箱材质和保修政策，且价格敏感度低，商品P2004的品牌感和售后服务更匹配。
+
+[PASS] product / P2006 decision
+问：商品P2006的主要购买决策点是什么？答：商品P2006的主要购买决策点是6L容量、1500W功率、可视窗口、可拆洗内胆、少油烹饪和保修政策。
+
+[PASS] product / P2008 fit
+问：为什么商品P2008适合用户U1008？答：用户U1008近期搜索半马训练、缓震跑鞋和能量胶，商品P2008的长距离缓震属性与训练目标匹配。
+
+[PASS] product / P2010 cycle
+问：商品P2010为什么适合周期购？答：商品P2010是自动饮水机滤芯，建议30天更换一次，属于低价高复购配件，适合养猫用户长期购买。
+
+[PASS] real_session / R5001 revenue
+问：真实会话R5001是否成交？答：真实会话R5001是否成交=是。
+
+[PASS] real_session / R5003 revenue
+问：真实会话R5003是否成交？答：真实会话R5003是否成交=否。
+
+[PASS] real_session / R5006 action
+问：真实会话R5006适合什么运营动作？答：真实会话R5006适合的运营动作是比较意图强，但暂未成交，适合优惠券或商品对比提醒。
+
+[PASS] real_session / R5007 action
+问：真实会话R5007适合什么运营动作？答：真实会话R5007适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session / R5017 action
+问：真实会话R5017适合什么运营动作？答：真实会话R5017适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5001 alt revenue
+问：R5001这次访问有没有成交？答：R5001这次访问已经成交。
+
+[PASS] real_session_targeted / R5006 coupon reason
+问：R5006为什么适合优惠券或商品对比提醒？答：因为真实会话R5006比较意图强但暂未成交，适合优惠券或商品对比提醒。
+
+[PASS] real_session_targeted / R5017 simplify reason
+问：R5017为什么适合简化路径？答：因为真实会话R5017跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5002 action
+问：真实会话R5002适合什么运营动作？答：真实会话R5002适合的运营动作是成交意图强，已经完成购买或接近购买。
+
+[PASS] real_session_targeted / R5004 revenue alt
+问：R5004是成交还是未成交？答：R5004是成交会话。
+
+[PASS] real_session_targeted / R5008 reason
+问：为什么判断R5008成交意图强？答：因为真实会话R5008页面价值很高且跳出率低，说明已经完成购买或接近购买。
+
+[PASS] real_session_targeted / R5014 action
+问：真实会话R5014适合什么运营动作？答：真实会话R5014适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session_targeted / R5018 action
+问：真实会话R5018适合什么运营动作？答：真实会话R5018适合的运营动作是跳出风险高，适合简化路径或展示更明确卖点。
+
+[PASS] real_session_targeted / R5020 revenue alt
+问：R5020是成交还是未成交？答：R5020是成交会话。
+
+[PASS] real_session_targeted / R5021 action
+问：真实会话R5021适合什么运营动作？答：真实会话R5021适合的运营动作是浏览探索阶段，适合推荐热门商品和类目导航。
+
+[PASS] real_session_rules / strong intent signals
+问：真实会话成交意图强通常有哪些信号？答：真实会话成交意图强通常有页面价值为正或很高、跳出率低、退出率低、商品页停留较长等信号。
+
+[PASS] real_session_rules / bounce risk signals
+问：真实会话跳出风险高通常有哪些信号？答：真实会话跳出风险高通常有商品页极少、停留时间很短、跳出率高、退出率高、页面价值为0等信号。
+
+[PASS] real_session_rules / comparison ops
+问：真实会话比较意图强但未成交适合什么运营动作？答：真实会话比较意图强但未成交适合优惠券、商品对比提醒、收藏召回和价格提醒。
+
+[PASS] paraphrase / U1001 recommend alt
+问：应该给用户U1001推荐什么？答：应该给用户U1001推荐春夏通勤鞋，优先推荐商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] paraphrase / U1004 service
+问：用户U1004更看重价格还是服务？答：用户U1004价格敏感度低，更看重品牌、正品保障、售后服务和商务出行体验。
+
+[PASS] paraphrase / U1007 ops
+问：用户U1007适合什么运营动作？答：用户U1007适合周期购、同品牌配件、宠物消耗品组合包和环保包装商品。
+
+[PASS] paraphrase / intent method
+问：如何根据用户行为判断购买意图？答：可以综合搜索关键词、浏览类目、收藏、加购、下单、停留时间和价格筛选，判断用户当前最可能解决的购物任务。
+
+[PASS] paraphrase_targeted / U1001 current buy
+问：用户U1001现在适合买什么？答：用户U1001现在适合买春夏通勤鞋，可以匹配商品P2001春夏通勤低跟乐福鞋。
+
+[PASS] paraphrase_targeted / U1004 decision
+问：U1004做购买决策时最重视什么？答：U1004最重视品牌感、正品保障、售后服务和商务差旅体验。
+
+[PASS] paraphrase_targeted / U1007 repeat ops
+问：U1007应该做什么复购运营？答：U1007应该做宠物用品周期购运营，推荐猫砂、冻干和自动饮水机滤芯。
+
+[PASS] paraphrase_targeted / intent signals
+问：判断用户购买意图要看哪些行为？答：判断用户购买意图要看搜索、浏览、收藏、加购、下单、停留时间和价格筛选。
+
+=== group summary ===
+binding: 8/8
+product: 6/6
+real_session: 5/5
+real_session_targeted: 10/10
+real_session_rules: 3/3
+paraphrase: 4/4
+paraphrase_targeted: 4/4
+total: 40/40
+timing: load_sec=1.537, eval_sec=8.067, total_sec=9.604, avg_case_sec=0.202
+
+===== CURATED 18 + CORE 8 GENERATION EVAL =====
+=== log metadata ===
+agent: Codex
+task_summary: Torch Char 重训后核心 curated 18 生成测试
+started_at: 2026-05-31 19:34:15 +0800
+model: checkpoints/mini_transformer_torch.pt
+source: code/src/mini_transformer_torch.py
+test_file: data/test_data/test_curated_18.txt
+
+[load] test_curated_18.txt: 18 cases
+
+============================================================
+Running 26 test cases...
+============================================================
+
+[PASS] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[PASS] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+[PASS] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+[PASS] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+[PASS] #  7 Real session revenue                | expect: 是否成交
+[PASS] #  8 Real session action                 | expect: 运营动作
+[PASS] #  9 用户U1001的唯一近期意图是什么？                  | expect: 1001,的唯一近期意图是春夏通勤鞋,不是宠物用品周期补货
+[PASS] # 10 用户U1007的唯一近期意图是什么？                  | expect: 1007,的唯一近期意图是宠物用品周期补货,不是春夏通勤鞋
+[PASS] # 11 用户U1001应该匹配哪个商品？                    | expect: 1001,应该匹配商品,2001
+[PASS] # 12 用户U1003应该匹配哪个商品？                    | expect: 1003,应该优先匹配商品,2003
+[PASS] # 13 用户U1008应该匹配哪个商品？                    | expect: 1008,应该优先匹配商品,2008
+[FAIL] # 14 商品P2001的核心卖点是什么？                    | expect: 轻量,软底,不磨脚
+        got: 商品P2001是春夏通勤低跟乐福鞋，核心属性包括柔软牛皮、防滑橡胶底、2.5厘米低跟、米色或黑色、尺码35到40。
+[FAIL] # 15 商品P4003适合什么人群？                      | expect: Python,基础的程序员转,数据工程师
+        got: 商品P2003适合游戏、编程、办公和多设备桌面场景，强调低延迟、三模连接、线性轴和桌搭颜值。
+[FAIL] # 16 用户U3001处于什么生命周期阶段？                  | expect: 新客,注册,天尚未下单
+        got: 用户U1001应该匹配商品P2001春夏通勤低跟乐福鞋。
+[FAIL] # 17 用户U3004是什么类型的用户？                    | expect: 高价值复购用户,月均,黑卡会员
+        got: 用户U1004更看重服务、品牌、正品保障、售后服务和商务出行体验，价格敏感度低。
+[FAIL] # 18 用户U3007为什么被标记为流失风险？                 | expect: 天无浏览无加购无下单,属于沉默型流失风险用户
+        got: 推荐商品P2007时要提示香型、颗粒大小和粉尘感受，避免与用户家中猫咪偏好不匹配。
+[PASS] # 19 真实会话R5001是否成交？                      | expect: 真实会话,5001,是否成交
+[PASS] # 20 真实会话R5001适合什么运营动作？                  | expect: 成交意图强,已经完成购买或接近购买
+[FAIL] # 21 用户U2006是哪个城市的什么等级用户？                | expect: Shanghai,一线城市,会员等级为金卡会员
+        got: 用户U1006关注容量、功率、能耗、清洗便利性、真实评价和保修政策。
+[FAIL] # 22 用户U2012是哪个城市的什么等级用户？                | expect: 二线城市,会员等级为银卡会员
+        got: 用户U1002近期最可能需要婴儿湿巾、洗衣凝珠、厨房纸和宝宝护理用品。
+[FAIL] # 23 电商用户画像通常包含哪些维度？                     | expect: 包含基础属性,兴趣标签,长期偏好
+        got: 判断用户购买意图要看搜索、浏览、收藏、加购、下单、停留时间和价格筛选。
+[FAIL] # 24 新客、复购用户、流失风险用户的核心运营目标分别是什么？         | expect: 新客促成首单,复购维持频次和客单价,流失风险重新激活
+        got: 商品P2003三模机械键盘。
+[FAIL] # 25 商品P4007为什么适合租房用户？                   | expect: 免打孔安装不破坏墙面,变声对讲保护隐私,电池供电不用布线
+        got: 用户U1007有稳定的宠物用品复购需求，近期重点关注猫砂、冻干和自动饮水机滤芯。
+[PASS] # 26 真实会话比较意图强但未成交时适合什么运营动作？             | expect: 适合优惠券,商品对比提醒,收藏召回和价格提醒
+
+============================================================
+summary: 16/26 passed (61%)
+failed (10): 商品P2001的核心卖点是什么？, 商品P4003适合什么人群？, 用户U3001处于什么生命周期阶段？, 用户U3004是什么类型的用户？, 用户U3007为什么被标记为流失风险？, 用户U2006是哪个城市的什么等级用户？, 用户U2012是哪个城市的什么等级用户？, 电商用户画像通常包含哪些维度？, 新客、复购用户、流失风险用户的核心运营目标分别是什么？, 商品P4007为什么适合租房用户？
+timing: total_sec=49.1, avg_case_sec=1.9
+============================================================
+
+===== R500X CURATED + CORE 8 GENERATION EVAL =====
+=== log metadata ===
+agent: Codex
+task_summary: Torch Char 重训后 R500x 真实会话专项生成测试
+started_at: 2026-05-31 19:35:18 +0800
+model: checkpoints/mini_transformer_torch.pt
+source: code/src/mini_transformer_torch.py
+test_file: data/test_data/real_session_r500x_curated_qa.txt
+
+[load] real_session_r500x_curated_qa.txt: 18 cases
+
+============================================================
+Running 26 test cases...
+============================================================
+
+[PASS] #  1 U1001 intent                        | expect: U1001,春夏通勤鞋
+[PASS] #  2 U1001 product                       | expect: U1001,P2001,通勤
+[PASS] #  3 U1002 product                       | expect: U1002,P2002,婴儿湿巾
+[PASS] #  4 U1003 product                       | expect: U1003,P2003,机械键盘
+[PASS] #  5 U1007 intent                        | expect: U1007,宠物用品周期补货
+[PASS] #  6 U1008 product                       | expect: U1008,P2008,缓震跑鞋
+[PASS] #  7 Real session revenue                | expect: 是否成交
+[PASS] #  8 Real session action                 | expect: 运营动作
+[FAIL] #  9 R5001这次访问最终成交了吗？                    | expect: 5001,这次访问已经成交,属于成交意图强的真实会话
+        got: 真实会话R5001是否成交=是。
+[FAIL] # 10 R5003为什么不应该判断为成交？                   | expect: 5003,是否成交,跳出率和退出率较高
+        got: R5003机械键盘，因为它符合游戏外设、桌面升级和新品参数比较行为。
+[FAIL] # 11 R5006未成交但为什么仍然值得召回？                 | expect: 5006,商品页较多,停留时间很长
+        got: 问：R5006未成交但为什么仍然值 召回？答：R5006户U1006关注容量、功率、能耗、清洗便利性、真实评价和保修政策。
+
+问：用户U1006的推荐策略是什么
+[FAIL] # 12 R5007处于什么会话阶段？                      | expect: 5007,处于浏览探索阶段,适合推荐热门商品和类目导航
+        got: R5007时要提示香型、颗粒大小和粉尘感受，避免与用户家中猫咪偏好不匹配。
+[FAIL] # 13 R5008的运营判断是什么？                      | expect: 5008,是成交会话,运营判断是成交意图强
+        got: 用户U1008近期目标是准备半程马拉松训练，因此关注缓震跑鞋、运动腰包、能量胶和运动手表。
+[FAIL] # 14 R5014成交了吗？适合什么动作？                   | expect: 5014,没有成交,处于浏览探索阶段
+        got: 因为真实会话R5014处于浏览探索阶段，商品页较少且页面价值为0。
+
+专项绑定：会话=R5018；是否成交=否；运营动作=跳出风险高，适合简化路
+[FAIL] # 15 R5017为什么要简化路径？                      | expect: 5017,商品页极少,停留时间为
+        got: 因为真实会话R5017跳出风险高，适合简化路径或展示更明确卖点。
+[PASS] # 16 R5018这次访问有没有成交？                     | expect: 5018,这次访问没有成交,属于跳出风险高的真实会话
+[FAIL] # 17 R5020是成交会话还是未成交会话？                  | expect: 5020,是成交会话,商品页停留很长
+        got: R5020是成交会话。
+[PASS] # 18 R5021适合做什么运营？                       | expect: 5021,适合推荐热门商品和类目导航,因为它仍处于浏览探索阶段
+[PASS] # 19 R5026为什么适合优惠券？                      | expect: 5026,商品页较多,停留时间很长
+[FAIL] # 20 R5028是否成交？依据是什么？                    | expect: 5028,是否成交,依据是商品页较多
+        got: 因为用户U1008近期最可能购买缓震跑鞋、运动腰包、能量胶和运动手表。
+[FAIL] # 21 R5029应该做商品对比提醒吗？                    | expect: 应该,5029,比较意图强但暂未成交
+        got: 可以。商品预约。
+[FAIL] # 22 R5032为什么不是跳出风险高？                    | expect: 5032,商品页较多,停留较长
+        got: R5032这次访问没有成交。
+[FAIL] # 23 真实会话成交意图强的常见信号是什么？                  | expect: 常见信号包括页面价值为正或很高,跳出率低,退出率低
+        got: R5009这次访问已经成交。
+[FAIL] # 24 真实会话跳出风险高的常见信号是什么？                  | expect: 常见信号包括商品页极少,停留时间很短,跳出率高
+        got: R5002这次访问已经成交。
+[PASS] # 25 真实会话比较意图强但暂未成交时应该怎么运营？              | expect: 适合优惠券,商品对比提醒,收藏召回和价格提醒
+[FAIL] # 26 真实会话浏览探索阶段应该怎么运营？                   | expect: 适合推荐热门商品,类目导航,低门槛推荐和更清晰的商品入口
+        got: 真实会话比较意图强但未成交适合优惠券、商品对比提醒、收藏召回和价格提醒。
+
+专项绑定：会话=R5009；是否成交=是；运营动作=成交意图强，已经
+
+============================================================
+summary: 12/26 passed (46%)
+failed (14): R5001这次访问最终成交了吗？, R5003为什么不应该判断为成交？, R5006未成交但为什么仍然值得召回？, R5007处于什么会话阶段？, R5008的运营判断是什么？, R5014成交了吗？适合什么动作？, R5017为什么要简化路径？, R5020是成交会话还是未成交会话？, R5028是否成交？依据是什么？, R5029应该做商品对比提醒吗？
+timing: total_sec=47.5, avg_case_sec=1.8
+============================================================
+
+===== ALL EXTENDED TEST LOSS =====
+=== log metadata ===
+agent: Codex
+task_summary: Torch Char 重训后 all_test_extended_qa 语言模型 loss 评估
+started_at: 2026-05-31 19:37:07 +0800
+model: checkpoints/mini_transformer_torch.pt
+test_data: data/test_data/all_test_extended_qa.txt
+
+test_loss: 6.8978 | time: 0.4s

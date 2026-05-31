@@ -1,0 +1,15 @@
+=== log metadata ===
+agent: Codex
+task_summary: 拉取公开电商 API 语料并转换为训练/测试集
+started_at: 2026-05-31 20:00:43 +0800
+sources: DummyJSON Products/Carts; Fake Store API Products/Carts; Platzi Fake Store Products
+raw_dir: data/raw/public_ecommerce
+
+train product/cart blocks: 145
+test blocks: 39
+written:
+ - data/train_data/ecommerce_public_api_products_qa.txt
+ - data/train_data/ecommerce_public_api_carts_qa.txt
+ - data/test_data/public_ecommerce_api_curated_qa.txt
+
+[sanitize] Removed unused FakeStore users raw file from project and stripped DummyJSON reviewerName/reviewerEmail from raw products JSON.

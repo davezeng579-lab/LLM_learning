@@ -1,0 +1,77 @@
+=== log metadata ===
+agent: Codex
+task_summary: plain generate vs retrieval-context generate on public ecommerce holdout
+model: checkpoints/mini_transformer_torch_v16_scale.pt
+test_file: data/test_data/public_ecommerce_api_curated_qa.txt
+cases: 64
+
+[#01] plain=FAIL context=PASS extractive=PASS | 公开商品DP2001来自 DummyJSON，它属于什么类目？
+[#02] plain=PASS context=PASS extractive=PASS | 公开商品DP2001的价格和评分是多少？
+[#03] plain=FAIL context=PASS extractive=PASS | 公开商品DP2002来自 DummyJSON，它属于什么类目？
+[#04] plain=PASS context=PASS extractive=PASS | 公开商品DP2002的价格和评分是多少？
+[#05] plain=FAIL context=PASS extractive=PASS | 公开商品DP2003来自 DummyJSON，它属于什么类目？
+[#06] plain=PASS context=PASS extractive=PASS | 公开商品DP2003的价格和评分是多少？
+[#07] plain=FAIL context=PASS extractive=PASS | 公开商品DP2004来自 DummyJSON，它属于什么类目？
+[#08] plain=PASS context=PASS extractive=PASS | 公开商品DP2004的价格和评分是多少？
+[#09] plain=FAIL context=PASS extractive=PASS | 公开商品DP2005来自 DummyJSON，它属于什么类目？
+[#10] plain=FAIL context=PASS extractive=PASS | 公开商品DP2005的价格和评分是多少？
+[#11] plain=FAIL context=PASS extractive=PASS | 公开商品DP2006来自 DummyJSON，它属于什么类目？
+[#12] plain=PASS context=PASS extractive=PASS | 公开商品DP2006的价格和评分是多少？
+[#13] plain=FAIL context=PASS extractive=PASS | 公开商品DP2007来自 DummyJSON，它属于什么类目？
+[#14] plain=PASS context=PASS extractive=PASS | 公开商品DP2007的价格和评分是多少？
+[#15] plain=FAIL context=PASS extractive=PASS | 公开商品DP2008来自 DummyJSON，它属于什么类目？
+[#16] plain=PASS context=PASS extractive=PASS | 公开商品DP2008的价格和评分是多少？
+[#17] plain=FAIL context=PASS extractive=PASS | 公开商品DP2009来自 DummyJSON，它属于什么类目？
+[#18] plain=FAIL context=PASS extractive=PASS | 公开商品DP2009的价格和评分是多少？
+[#19] plain=FAIL context=PASS extractive=PASS | 公开商品DP2010来自 DummyJSON，它属于什么类目？
+[#20] plain=FAIL context=PASS extractive=PASS | 公开商品DP2010的价格和评分是多少？
+[#21] plain=FAIL context=PASS extractive=PASS | 公开商品DP2011来自 DummyJSON，它属于什么类目？
+[#22] plain=FAIL context=PASS extractive=PASS | 公开商品DP2011的价格和评分是多少？
+[#23] plain=FAIL context=PASS extractive=PASS | 公开商品DP2012来自 DummyJSON，它属于什么类目？
+[#24] plain=FAIL context=PASS extractive=PASS | 公开商品DP2012的价格和评分是多少？
+[#25] plain=FAIL context=PASS extractive=PASS | 公开商品DP2013来自 DummyJSON，它属于什么类目？
+[#26] plain=FAIL context=PASS extractive=PASS | 公开商品DP2013的价格和评分是多少？
+[#27] plain=FAIL context=PASS extractive=PASS | 公开商品DP2014来自 DummyJSON，它属于什么类目？
+[#28] plain=FAIL context=PASS extractive=PASS | 公开商品DP2014的价格和评分是多少？
+[#29] plain=FAIL context=PASS extractive=PASS | 公开商品DP2015来自 DummyJSON，它属于什么类目？
+[#30] plain=FAIL context=PASS extractive=PASS | 公开商品DP2015的价格和评分是多少？
+[#31] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2001属于什么类目？
+[#32] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2002属于什么类目？
+[#33] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2003属于什么类目？
+[#34] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2004属于什么类目？
+[#35] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2005属于什么类目？
+[#36] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2006属于什么类目？
+[#37] plain=FAIL context=PASS extractive=PASS | Platzi公开商品EP2007属于什么类目？
+[#38] plain=PASS context=PASS extractive=PASS | FakeStore商品FS2001属于什么类目？
+[#39] plain=PASS context=PASS extractive=PASS | FakeStore商品FS2002属于什么类目？
+[#40] plain=PASS context=PASS extractive=PASS | FakeStore商品FS2003属于什么类目？
+[#41] plain=PASS context=PASS extractive=PASS | FakeStore商品FS2004属于什么类目？
+[#42] plain=PASS context=PASS extractive=PASS | FakeStore商品FS2005属于什么类目？
+[#43] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2001的商品种类和总件数是多少？
+[#44] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2001适合什么运营动作？
+[#45] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2002的商品种类和总件数是多少？
+[#46] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2002适合什么运营动作？
+[#47] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2003的商品种类和总件数是多少？
+[#48] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2003适合什么运营动作？
+[#49] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2004的商品种类和总件数是多少？
+[#50] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2004适合什么运营动作？
+[#51] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2005的商品种类和总件数是多少？
+[#52] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2005适合什么运营动作？
+[#53] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2006的商品种类和总件数是多少？
+[#54] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2006适合什么运营动作？
+[#55] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2007的商品种类和总件数是多少？
+[#56] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2007适合什么运营动作？
+[#57] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2008的商品种类和总件数是多少？
+[#58] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2008适合什么运营动作？
+[#59] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2009的商品种类和总件数是多少？
+[#60] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2009适合什么运营动作？
+[#61] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2010的商品种类和总件数是多少？
+[#62] plain=FAIL context=PASS extractive=PASS | DummyJSON购物车DC2010适合什么运营动作？
+[#63] plain=FAIL context=PASS extractive=PASS | FakeStore购物车FC2001总件数是多少？
+[#64] plain=FAIL context=PASS extractive=PASS | FakeStore购物车FC2002总件数是多少？
+
+=== summary ===
+plain_generate: 12/64
+context_generate: 64/64
+extractive_context: 64/64
+timing: total_sec=276.9
